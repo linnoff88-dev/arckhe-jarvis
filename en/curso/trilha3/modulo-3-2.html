@@ -4,31 +4,31 @@
 <head>
 <meta charset="utf-8"/>
 <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
-<meta content="jarvis" name="inema-course"/>
-<title>Module 3.2 — Identity: memory, persona, and who it is | Jarvis · INEMA.CLUB</title>
+<meta content="jarvis" name="ARCKHÉ-course"/>
+<title>Module 3.2 — Identity: memory, persona, and who it is | Jarvis · ARCKHÉ AI</title>
 <meta content="The soul of Jarvis: SOUL.md, AGENTS.md, owner profile, lasting memory (files + SQLite), identity as authentication, and interchangeable personas." name="description"/>
 <!-- ANTI-FOUC: bloqueante, ANTES do Tailwind. Default dark no erro. -->
 <script>
   (function () {
     try {
       var html = document.documentElement;
-      var DEF = { theme: 'inema-dark', font: 'inter', fontScale: 100, lineWidth: 68, leading: 1.7, accent: 'emerald' };
+      var DEF = { theme: 'ARCKHÉ-dark', font: 'inter', fontScale: 100, lineWidth: 68, leading: 1.7, accent: 'emerald' };
       function clone(o){var r={};for(var x in o)r[x]=o[x];return r;}
       var p = clone(DEF);
       try {
-        var raw = localStorage.getItem('inema.prefs');
+        var raw = localStorage.getItem('ARCKHÉ.prefs');
         if (raw) { var parsed = JSON.parse(raw); if (parsed && typeof parsed==='object'){ for (var k in DEF) if (parsed[k]!=null) p[k]=parsed[k]; } }
-        else { var legacy = localStorage.getItem('theme'); if (legacy==='light') p.theme='claro'; else if (legacy==='dark') p.theme='inema-dark'; }
+        else { var legacy = localStorage.getItem('theme'); if (legacy==='light') p.theme='claro'; else if (legacy==='dark') p.theme='ARCKHÉ-dark'; }
       } catch (e) { p = clone(DEF); }
-      var THEMES = { 'inema-dark':{dark:true,attr:null,cs:'dark'},'claro':{dark:false,attr:null,cs:'light'},'sepia':{dark:false,attr:'sepia',cs:'light'},'foco':{dark:null,attr:'foco',cs:null},'contraste':{dark:true,attr:'contraste',cs:'dark'} };
-      var t = THEMES[p.theme] || THEMES['inema-dark'];
+      var THEMES = { 'ARCKHÉ-dark':{dark:true,attr:null,cs:'dark'},'claro':{dark:false,attr:null,cs:'light'},'sepia':{dark:false,attr:'sepia',cs:'light'},'foco':{dark:null,attr:'foco',cs:null},'contraste':{dark:true,attr:'contraste',cs:'dark'} };
+      var t = THEMES[p.theme] || THEMES['ARCKHÉ-dark'];
       if (t.dark===true) html.classList.add('dark'); else if (t.dark===false) html.classList.remove('dark');
       if (t.attr) html.setAttribute('data-theme', t.attr); else html.removeAttribute('data-theme');
       html.style.colorScheme = (t.cs ? t.cs : (html.classList.contains('dark') ? 'dark' : 'light'));
       html.setAttribute('data-font', p.font || 'inter');
       html.setAttribute('data-accent', p.accent || 'emerald');
       var s = html.style, scale = (+p.fontScale || 100);
-      s.setProperty('--inema-font-scale', (scale/100).toString());
+      s.setProperty('--ARCKHÉ-font-scale', (scale/100).toString());
       s.setProperty('font-size', scale + '%');
       s.setProperty('--measure', (+p.lineWidth || 68) + 'ch');
       s.setProperty('--lh-body', (+p.leading || 1.7).toString());
@@ -42,7 +42,7 @@
   })();
   </script>
 <!-- MANIFESTO do curso (IDENTICO em TODA pagina) -->
-<script data-inema-manifest="" type="application/json">
+<script data-ARCKHÉ-manifest="" type="application/json">
   {
     "course": "jarvis",
     "tracks": [
@@ -211,8 +211,8 @@
       .wf-a:nth-child(4){animation-delay:.75s} .wf-a:nth-child(5){animation-delay:1s}
     }
   </style>
-<link href="https://inematds.github.io/jarvis/curso/trilha3/modulo-3-2.html" hreflang="pt-BR" rel="alternate"/><link href="https://inematds.github.io/jarvis/en/curso/trilha3/modulo-3-2.html" hreflang="en" rel="alternate"/><link href="https://inematds.github.io/jarvis/es/curso/trilha3/modulo-3-2.html" hreflang="es" rel="alternate"/></head>
-<body class="bg-dark-900 text-neutral-100 min-h-screen"><div class="inema-lang" style="position:fixed;right:14px;bottom:14px;z-index:9999;display:flex;gap:2px;padding:4px;border-radius:10px;background:rgba(12,12,16,.82);border:1px solid rgba(226,162,59,.45);font:600 12px/1 Sora,Inter,system-ui,sans-serif;backdrop-filter:blur(8px)" translate="no"><a href="../../../curso/trilha3/modulo-3-2.html" hreflang="pt-BR" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#e9e9ee">PT</a><a href="modulo-3-2.html" hreflang="en" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#1a1206;background:#E2A23B">EN</a><a href="../../../es/curso/trilha3/modulo-3-2.html" hreflang="es" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#e9e9ee">ES</a></div>
+<link href="https://linnoff88-dev.github.io/arckhe-/curso/trilha3/modulo-3-2.html" hreflang="pt-BR" rel="alternate"/><link href="https://linnoff88-dev.github.io/arckhe-/en/curso/trilha3/modulo-3-2.html" hreflang="en" rel="alternate"/><link href="https://linnoff88-dev.github.io/arckhe-/es/curso/trilha3/modulo-3-2.html" hreflang="es" rel="alternate"/></head>
+<body class="bg-dark-900 text-neutral-100 min-h-screen"><div class="ARCKHÉ-lang" style="position:fixed;right:14px;bottom:14px;z-index:9999;display:flex;gap:2px;padding:4px;border-radius:10px;background:rgba(12,12,16,.82);border:1px solid rgba(226,162,59,.45);font:600 12px/1 Sora,Inter,system-ui,sans-serif;backdrop-filter:blur(8px)" translate="no"><a href="../../../curso/trilha3/modulo-3-2.html" hreflang="pt-BR" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#e9e9ee">PT</a><a href="modulo-3-2.html" hreflang="en" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#1a1206;background:#E2A23B">EN</a><a href="../../../es/curso/trilha3/modulo-3-2.html" hreflang="es" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#e9e9ee">ES</a></div>
 <a class="skip sr-only focus:not-sr-only focus:absolute focus:z-50 focus:top-2 focus:left-2 focus:px-4 focus:py-2 focus:bg-primary focus:text-dark-900 focus:rounded-lg" href="#conteudo">Skip to content</a>
 <!-- NAVIGATION (completo, identico em todas as paginas) -->
 <nav class="sticky top-0 z-50 bg-dark-900/95 backdrop-blur-sm border-b border-dark-600">
@@ -224,7 +224,7 @@
 <span class="font-bold text-lg hidden sm:inline">Jarvis</span>
 </a>
 <span class="text-neutral-600">|</span>
-<a class="text-sky-400 hover:text-sky-300 text-sm font-medium" href="https://inema.club" rel="noopener" target="_blank">INEMA.CLUB</a>
+<a class="text-sky-400 hover:text-sky-300 text-sm font-medium" href="https://ARCKHÉ AI" rel="noopener" target="_blank">ARCKHÉ AI</a>
 </div>
 <div class="flex items-center space-x-1 sm:space-x-2">
 <a class="px-3 py-1.5 rounded-lg text-sm font-semibold text-neutral-400 hover:text-emerald-400 hover:bg-emerald-500/10 transition-colors" href="../trilha1/index.html" id="nav-t1">
@@ -245,57 +245,57 @@
 <a class="px-3 py-1.5 rounded-lg text-sm font-semibold text-neutral-400 hover:text-rose-400 hover:bg-rose-500/10 transition-colors" href="../trilha6/index.html" id="nav-t6">
 <span class="sm:hidden">T6</span><span class="hidden sm:inline">Children</span>
 </a>
-<button class="inline-flex items-center gap-1.5 px-2.5 py-1.5 rounded-lg text-neutral-300 hover:text-neutral-100 hover:bg-dark-700 transition-colors text-sm" data-inema-journey-open="" title="My journey" type="button">
+<button class="inline-flex items-center gap-1.5 px-2.5 py-1.5 rounded-lg text-neutral-300 hover:text-neutral-100 hover:bg-dark-700 transition-colors text-sm" data-ARCKHÉ-journey-open="" title="My journey" type="button">
 <span aria-hidden="true">◷</span><span class="hidden md:inline">Journey</span>
-<span class="inema-journey-badge hidden" data-count="0" data-inema-journey-badge=""></span>
+<span class="ARCKHÉ-journey-badge hidden" data-count="0" data-ARCKHÉ-journey-badge=""></span>
 </button>
 <div class="relative">
-<button aria-expanded="false" class="inline-flex items-center gap-1.5 px-2.5 py-1.5 rounded-lg text-neutral-300 hover:text-neutral-100 hover:bg-dark-700 transition-colors text-sm" data-inema-appearance-toggle="[data-inema-appearance]" title="Appearance" type="button">
+<button aria-expanded="false" class="inline-flex items-center gap-1.5 px-2.5 py-1.5 rounded-lg text-neutral-300 hover:text-neutral-100 hover:bg-dark-700 transition-colors text-sm" data-ARCKHÉ-appearance-toggle="[data-ARCKHÉ-appearance]" title="Appearance" type="button">
 <span aria-hidden="true">◑</span><span class="hidden md:inline">Appearance</span>
 </button>
-<div class="inema-appearance-pop hidden absolute right-0 mt-2 w-72 p-4 rounded-xl bg-dark-800 border border-dark-600 shadow-2xl z-50 space-y-3 text-left" data-inema-appearance="">
+<div class="ARCKHÉ-appearance-pop hidden absolute right-0 mt-2 w-72 p-4 rounded-xl bg-dark-800 border border-dark-600 shadow-2xl z-50 space-y-3 text-left" data-ARCKHÉ-appearance="">
 <div>
 <p class="text-xs text-neutral-400 mb-1.5">Theme</p>
-<div class="inema-segment flex flex-wrap gap-1.5">
-<button class="px-2.5 py-1 rounded-md bg-dark-700 border border-dark-600 text-xs" data-inema-set-theme="inema-dark">Dark</button>
-<button class="px-2.5 py-1 rounded-md bg-dark-700 border border-dark-600 text-xs" data-inema-set-theme="claro">Clear</button>
-<button class="px-2.5 py-1 rounded-md bg-dark-700 border border-dark-600 text-xs" data-inema-set-theme="sepia">Sepia</button>
-<button class="px-2.5 py-1 rounded-md bg-dark-700 border border-dark-600 text-xs" data-inema-set-theme="foco">Focus</button>
-<button class="px-2.5 py-1 rounded-md bg-dark-700 border border-dark-600 text-xs" data-inema-set-theme="contraste">High contrast</button>
+<div class="ARCKHÉ-segment flex flex-wrap gap-1.5">
+<button class="px-2.5 py-1 rounded-md bg-dark-700 border border-dark-600 text-xs" data-ARCKHÉ-set-theme="ARCKHÉ-dark">Dark</button>
+<button class="px-2.5 py-1 rounded-md bg-dark-700 border border-dark-600 text-xs" data-ARCKHÉ-set-theme="claro">Clear</button>
+<button class="px-2.5 py-1 rounded-md bg-dark-700 border border-dark-600 text-xs" data-ARCKHÉ-set-theme="sepia">Sepia</button>
+<button class="px-2.5 py-1 rounded-md bg-dark-700 border border-dark-600 text-xs" data-ARCKHÉ-set-theme="foco">Focus</button>
+<button class="px-2.5 py-1 rounded-md bg-dark-700 border border-dark-600 text-xs" data-ARCKHÉ-set-theme="contraste">High contrast</button>
 </div>
 </div>
 <div>
 <p class="text-xs text-neutral-400 mb-1.5">Source</p>
-<div class="inema-segment flex flex-wrap gap-1.5">
-<button class="px-2.5 py-1 rounded-md bg-dark-700 border border-dark-600 text-xs" data-inema-set-font="inter">Inter</button>
-<button class="px-2.5 py-1 rounded-md bg-dark-700 border border-dark-600 text-xs" data-inema-set-font="system">System</button>
-<button class="px-2.5 py-1 rounded-md bg-dark-700 border border-dark-600 text-xs" data-inema-set-font="leitura">Reading</button>
+<div class="ARCKHÉ-segment flex flex-wrap gap-1.5">
+<button class="px-2.5 py-1 rounded-md bg-dark-700 border border-dark-600 text-xs" data-ARCKHÉ-set-font="inter">Inter</button>
+<button class="px-2.5 py-1 rounded-md bg-dark-700 border border-dark-600 text-xs" data-ARCKHÉ-set-font="system">System</button>
+<button class="px-2.5 py-1 rounded-md bg-dark-700 border border-dark-600 text-xs" data-ARCKHÉ-set-font="leitura">Reading</button>
 </div>
 </div>
 <div>
 <p class="text-xs text-neutral-400 mb-1.5">Size</p>
-<div class="inema-segment flex flex-wrap gap-1.5">
-<button class="px-2.5 py-1 rounded-md bg-dark-700 border border-dark-600 text-xs" data-inema-set-fontscale="100">A</button>
-<button class="px-2.5 py-1 rounded-md bg-dark-700 border border-dark-600 text-xs" data-inema-set-fontscale="112">A+</button>
-<button class="px-2.5 py-1 rounded-md bg-dark-700 border border-dark-600 text-xs" data-inema-set-fontscale="125">A++</button>
+<div class="ARCKHÉ-segment flex flex-wrap gap-1.5">
+<button class="px-2.5 py-1 rounded-md bg-dark-700 border border-dark-600 text-xs" data-ARCKHÉ-set-fontscale="100">A</button>
+<button class="px-2.5 py-1 rounded-md bg-dark-700 border border-dark-600 text-xs" data-ARCKHÉ-set-fontscale="112">A+</button>
+<button class="px-2.5 py-1 rounded-md bg-dark-700 border border-dark-600 text-xs" data-ARCKHÉ-set-fontscale="125">A++</button>
 </div>
 </div>
 <div>
 <p class="text-xs text-neutral-400 mb-1.5">Subtext</p>
-<div class="inema-segment flex flex-wrap gap-1.5">
-<button class="px-2.5 py-1 rounded-md bg-dark-700 border border-dark-600 text-xs" data-inema-set-leading="1.45">Compact</button>
-<button class="px-2.5 py-1 rounded-md bg-dark-700 border border-dark-600 text-xs" data-inema-set-leading="1.7">Comfortable</button>
+<div class="ARCKHÉ-segment flex flex-wrap gap-1.5">
+<button class="px-2.5 py-1 rounded-md bg-dark-700 border border-dark-600 text-xs" data-ARCKHÉ-set-leading="1.45">Compact</button>
+<button class="px-2.5 py-1 rounded-md bg-dark-700 border border-dark-600 text-xs" data-ARCKHÉ-set-leading="1.7">Comfortable</button>
 </div>
 </div>
 <div>
 <p class="text-xs text-neutral-400 mb-1.5">Accent</p>
-<div class="inema-accent-grid flex flex-wrap gap-2">
-<button class="w-6 h-6 rounded-full bg-emerald-500 border border-dark-600" data-inema-set-accent="emerald" title="Emerald"></button>
-<button class="w-6 h-6 rounded-full bg-blue-500 border border-dark-600" data-inema-set-accent="blue" title="Blue"></button>
-<button class="w-6 h-6 rounded-full bg-purple-500 border border-dark-600" data-inema-set-accent="purple" title="Purple"></button>
-<button class="w-6 h-6 rounded-full bg-amber-500 border border-dark-600" data-inema-set-accent="amber" title="Amber"></button>
-<button class="w-6 h-6 rounded-full bg-teal-500 border border-dark-600" data-inema-set-accent="teal" title="Teal"></button>
-<button class="w-6 h-6 rounded-full bg-rose-500 border border-dark-600" data-inema-set-accent="rose" title="Rose"></button>
+<div class="ARCKHÉ-accent-grid flex flex-wrap gap-2">
+<button class="w-6 h-6 rounded-full bg-emerald-500 border border-dark-600" data-ARCKHÉ-set-accent="emerald" title="Emerald"></button>
+<button class="w-6 h-6 rounded-full bg-blue-500 border border-dark-600" data-ARCKHÉ-set-accent="blue" title="Blue"></button>
+<button class="w-6 h-6 rounded-full bg-purple-500 border border-dark-600" data-ARCKHÉ-set-accent="purple" title="Purple"></button>
+<button class="w-6 h-6 rounded-full bg-amber-500 border border-dark-600" data-ARCKHÉ-set-accent="amber" title="Amber"></button>
+<button class="w-6 h-6 rounded-full bg-teal-500 border border-dark-600" data-ARCKHÉ-set-accent="teal" title="Teal"></button>
+<button class="w-6 h-6 rounded-full bg-rose-500 border border-dark-600" data-ARCKHÉ-set-accent="rose" title="Rose"></button>
 </div>
 </div>
 </div>
@@ -331,31 +331,31 @@
 <div class="lg:flex lg:gap-10">
 <!-- TOC sticky -->
 <aside class="lg:w-56 lg:flex-shrink-0 mb-8 lg:mb-0">
-<nav aria-label="Page index" class="lg:sticky lg:top-20" data-inema-toc="">
-<p class="text-sm text-neutral-400 mb-2">Section <span class="inema-toc-pos" data-inema-section-counter="">1</span> out of 6</p>
+<nav aria-label="Page index" class="lg:sticky lg:top-20" data-ARCKHÉ-toc="">
+<p class="text-sm text-neutral-400 mb-2">Section <span class="ARCKHÉ-toc-pos" data-ARCKHÉ-section-counter="">1</span> out of 6</p>
 <ol class="space-y-1 text-sm">
-<li><a class="inema-toc-link block py-1 px-2 rounded text-neutral-400 hover:text-purple-400" href="#topico-1">1. SOUL.md, the soul</a></li>
-<li><a class="inema-toc-link block py-1 px-2 rounded text-neutral-400 hover:text-purple-400" href="#topico-2">2. AGENTS.md, the contract</a></li>
-<li><a class="inema-toc-link block py-1 px-2 rounded text-neutral-400 hover:text-purple-400" href="#topico-3">3. USER / profile</a></li>
-<li><a class="inema-toc-link block py-1 px-2 rounded text-neutral-400 hover:text-purple-400" href="#topico-4">4. Memory that lasts</a></li>
-<li><a class="inema-toc-link block py-1 px-2 rounded text-neutral-400 hover:text-purple-400" href="#topico-5">5. Identity = authentication</a></li>
-<li><a class="inema-toc-link block py-1 px-2 rounded text-neutral-400 hover:text-purple-400" href="#topico-6">6. Interchangeable personas</a></li>
+<li><a class="ARCKHÉ-toc-link block py-1 px-2 rounded text-neutral-400 hover:text-purple-400" href="#topico-1">1. SOUL.md, the soul</a></li>
+<li><a class="ARCKHÉ-toc-link block py-1 px-2 rounded text-neutral-400 hover:text-purple-400" href="#topico-2">2. AGENTS.md, the contract</a></li>
+<li><a class="ARCKHÉ-toc-link block py-1 px-2 rounded text-neutral-400 hover:text-purple-400" href="#topico-3">3. USER / profile</a></li>
+<li><a class="ARCKHÉ-toc-link block py-1 px-2 rounded text-neutral-400 hover:text-purple-400" href="#topico-4">4. Memory that lasts</a></li>
+<li><a class="ARCKHÉ-toc-link block py-1 px-2 rounded text-neutral-400 hover:text-purple-400" href="#topico-5">5. Identity = authentication</a></li>
+<li><a class="ARCKHÉ-toc-link block py-1 px-2 rounded text-neutral-400 hover:text-purple-400" href="#topico-6">6. Interchangeable personas</a></li>
 </ol>
-<div aria-label="Module 3.2 progress" aria-valuemax="100" aria-valuemin="0" class="mt-4" data-inema-meter="modulo:3-2" role="progressbar">
-<div class="inema-bar h-1.5 rounded-full bg-dark-700 overflow-hidden mb-1"><div class="inema-bar__fill h-full bg-purple-500" data-inema-meter-fill="" style="width:0%"></div></div>
-<span class="text-xs text-neutral-500"><span data-inema-meter-frac="">0 of 6</span> · <span data-inema-meter-pct="">0%</span></span>
+<div aria-label="Module 3.2 progress" aria-valuemax="100" aria-valuemin="0" class="mt-4" data-ARCKHÉ-meter="modulo:3-2" role="progressbar">
+<div class="ARCKHÉ-bar h-1.5 rounded-full bg-dark-700 overflow-hidden mb-1"><div class="ARCKHÉ-bar__fill h-full bg-purple-500" data-ARCKHÉ-meter-fill="" style="width:0%"></div></div>
+<span class="text-xs text-neutral-500"><span data-ARCKHÉ-meter-frac="">0 of 6</span> · <span data-ARCKHÉ-meter-pct="">0%</span></span>
 </div>
 </nav>
 </aside>
-<div class="lg:flex-1 min-w-0 inema-prose">
+<div class="lg:flex-1 min-w-0 ARCKHÉ-prose">
 <!-- TOPICO 1 -->
-<section class="mb-16" data-inema-topic="modulo-3-2#topico-1" id="topico-1">
+<section class="mb-16" data-ARCKHÉ-topic="modulo-3-2#topico-1" id="topico-1">
 <div class="flex items-center space-x-4 mb-6">
 <span class="flex items-center justify-center w-12 h-12 rounded-full bg-purple-500/20 text-purple-400 font-bold text-xl flex-shrink-0">1</span>
 <h2 class="text-2xl font-bold">🌟 SOUL.md, the soul</h2>
 </div>
-<p class="text-neutral-300 mb-6 leading-relaxed" data-inema-block="m32-t1-p1">Imagine you’re introducing a new assistant to a colleague. You’d say: “They’re direct, don’t ramble, value privacy, prefer bullet points to huge paragraphs, and call you by name.” This <strong>character sheet</strong> really exists: it's a text file called <strong class="text-purple-400">SOUL.md</strong> (in some projects, <code class="text-purple-400">CLAUDE.md</code>). Inside it, you write the owner’s personality, values, tone of voice, and priorities in plain language.</p>
-<p class="text-neutral-300 mb-6 leading-relaxed" data-inema-block="m32-t1-p2">The mechanics are simple and powerful: this text is <strong>ALWAYS injected into the system prompt</strong> — in other words, it comes in at the start of every conversation, before you even type. That’s why Jarvis never “forgets” who it is. Without this file, the whole architecture—channels, tools, memory—is left without a soul. As the ecosystem puts it: <em>"without brain rewire, the architecture is just a folder"</em>. SOUL.md is "reconnecting the brain."</p>
+<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHÉ-block="m32-t1-p1">Imagine you’re introducing a new assistant to a colleague. You’d say: “They’re direct, don’t ramble, value privacy, prefer bullet points to huge paragraphs, and call you by name.” This <strong>character sheet</strong> really exists: it's a text file called <strong class="text-purple-400">SOUL.md</strong> (in some projects, <code class="text-purple-400">CLAUDE.md</code>). Inside it, you write the owner’s personality, values, tone of voice, and priorities in plain language.</p>
+<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHÉ-block="m32-t1-p2">The mechanics are simple and powerful: this text is <strong>ALWAYS injected into the system prompt</strong> — in other words, it comes in at the start of every conversation, before you even type. That’s why Jarvis never “forgets” who it is. Without this file, the whole architecture—channels, tools, memory—is left without a soul. As the ecosystem puts it: <em>"without brain rewire, the architecture is just a folder"</em>. SOUL.md is "reconnecting the brain."</p>
 <div class="bg-primary/10 rounded-xl border border-primary/30 p-5 mb-6">
 <p class="text-sm text-neutral-300"><strong class="text-primary">New here?</strong> O <strong>system prompt</strong> and an invisible instruction that goes with every message to the model, defining its "role" before you ask anything. <strong>SOUL.md</strong> and it’s just a text file (Markdown format, the <code>.md</code>) whose contents are pasted into this system prompt. You edit Jarvis’s character by editing a file—no programming required.</p>
 </div>
@@ -407,20 +407,20 @@ Meu nome e &lt;Jax&gt;. Sou o assistente pessoal de &lt;seu-nome&gt;.
 <div class="bg-dark-800 rounded-lg border border-dark-600 p-4"><span class="text-purple-400 font-semibold text-sm">Markdown (.md)</span><p class="text-sm text-neutral-400 mt-1">Plain text format, readable by humans and machines.</p></div>
 </div>
 <div class="flex justify-start">
-<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-purple-500/20 border border-purple-500/30 text-purple-400 hover:bg-purple-500/30 transition-colors" data-inema-read-toggle="" type="button">
-<span aria-hidden="true" class="inema-ico-todo">○</span><span aria-hidden="true" class="inema-ico-done">●</span>
-<span class="inema-label-todo">Mark as read</span><span class="inema-label-done">Read ✓</span>
+<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-purple-500/20 border border-purple-500/30 text-purple-400 hover:bg-purple-500/30 transition-colors" data-ARCKHÉ-read-toggle="" type="button">
+<span aria-hidden="true" class="ARCKHÉ-ico-todo">○</span><span aria-hidden="true" class="ARCKHÉ-ico-done">●</span>
+<span class="ARCKHÉ-label-todo">Mark as read</span><span class="ARCKHÉ-label-done">Read ✓</span>
 </button>
 </div>
 </section>
 <!-- TOPICO 2 -->
-<section class="mb-16" data-inema-topic="modulo-3-2#topico-2" id="topico-2">
+<section class="mb-16" data-ARCKHÉ-topic="modulo-3-2#topico-2" id="topico-2">
 <div class="flex items-center space-x-4 mb-6">
 <span class="flex items-center justify-center w-12 h-12 rounded-full bg-purple-500/20 text-purple-400 font-bold text-xl flex-shrink-0">2</span>
 <h2 class="text-2xl font-bold">📜 AGENTS.md, the contract</h2>
 </div>
-<p class="text-neutral-300 mb-6 leading-relaxed" data-inema-block="m32-t2-p1">If SOUL.md answers “who it is,” the <strong class="text-purple-400">AGENTS.md</strong> answers "what it DOES and what it NEVER does." It's a <strong>contract</strong> of behavior, written as two clear lists: <strong>ALWAYS</strong> e <strong>NEVER</strong>. The golden rule here is: <em>explicit rules beat waiting for the model to guess</em>. The model can’t read your mind — if you don’t write "never delete files without confirmation," at some point it may decide that deleting is the useful thing to do.</p>
-<p class="text-neutral-300 mb-6 leading-relaxed" data-inema-block="m32-t2-p2">Think of AGENTS.md as the new employee's handbook. You don't expect them to "sense" the house rules—you write them down. The more sensitive the actions Jarvis can take (sending email, spending money, running commands), the more the contract matters. In many projects, the <code class="text-purple-400">AGENTS.md</code>/<code class="text-purple-400">CLAUDE.md</code> also works as a <strong>router</strong>: it's the first file read at the start of a session, and it points to where the other rules and memories are.</p>
+<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHÉ-block="m32-t2-p1">If SOUL.md answers “who it is,” the <strong class="text-purple-400">AGENTS.md</strong> answers "what it DOES and what it NEVER does." It's a <strong>contract</strong> of behavior, written as two clear lists: <strong>ALWAYS</strong> e <strong>NEVER</strong>. The golden rule here is: <em>explicit rules beat waiting for the model to guess</em>. The model can’t read your mind — if you don’t write "never delete files without confirmation," at some point it may decide that deleting is the useful thing to do.</p>
+<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHÉ-block="m32-t2-p2">Think of AGENTS.md as the new employee's handbook. You don't expect them to "sense" the house rules—you write them down. The more sensitive the actions Jarvis can take (sending email, spending money, running commands), the more the contract matters. In many projects, the <code class="text-purple-400">AGENTS.md</code>/<code class="text-purple-400">CLAUDE.md</code> also works as a <strong>router</strong>: it's the first file read at the start of a session, and it points to where the other rules and memories are.</p>
 <!-- COPY-RUN 2 -->
 <div class="codebox rounded-2xl border border-purple-500/30 bg-dark-900/40 overflow-hidden mb-6">
 <div class="flex items-center justify-between px-4 py-2 border-b border-dark-600 bg-dark-800/60">
@@ -473,20 +473,20 @@ Meu nome e &lt;Jax&gt;. Sou o assistente pessoal de &lt;seu-nome&gt;.
 <div class="bg-dark-800 rounded-lg border border-dark-600 p-4"><span class="text-purple-400 font-semibold text-sm">Router</span><p class="text-sm text-neutral-400 mt-1">The first file read in the session, which points to the rest.</p></div>
 </div>
 <div class="flex justify-start">
-<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-purple-500/20 border border-purple-500/30 text-purple-400 hover:bg-purple-500/30 transition-colors" data-inema-read-toggle="" type="button">
-<span aria-hidden="true" class="inema-ico-todo">○</span><span aria-hidden="true" class="inema-ico-done">●</span>
-<span class="inema-label-todo">Mark as read</span><span class="inema-label-done">Read ✓</span>
+<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-purple-500/20 border border-purple-500/30 text-purple-400 hover:bg-purple-500/30 transition-colors" data-ARCKHÉ-read-toggle="" type="button">
+<span aria-hidden="true" class="ARCKHÉ-ico-todo">○</span><span aria-hidden="true" class="ARCKHÉ-ico-done">●</span>
+<span class="ARCKHÉ-label-todo">Mark as read</span><span class="ARCKHÉ-label-done">Read ✓</span>
 </button>
 </div>
 </section>
 <!-- TOPICO 3 -->
-<section class="mb-16" data-inema-topic="modulo-3-2#topico-3" id="topico-3">
+<section class="mb-16" data-ARCKHÉ-topic="modulo-3-2#topico-3" id="topico-3">
 <div class="flex items-center space-x-4 mb-6">
 <span class="flex items-center justify-center w-12 h-12 rounded-full bg-purple-500/20 text-purple-400 font-bold text-xl flex-shrink-0">3</span>
 <h2 class="text-2xl font-bold">👤 USER / profile — who you are</h2>
 </div>
-<p class="text-neutral-300 mb-6 leading-relaxed" data-inema-block="m32-t3-p1">SOUL.md says who the <em>Jarvis</em> and. AGENTS.md says what it <em>does</em>. One piece of the identity is missing: <strong>who YOU are</strong>. And the file <strong class="text-purple-400">USER.md</strong> (or a “profile of the owner” block). Without it, Jarvis treats you like any stranger — it has to ask your name every time, doesn’t know your time zone, and doesn’t know you hate long answers. With it, the conversation starts at step two, not zero.</p>
-<p class="text-neutral-300 mb-6 leading-relaxed" data-inema-block="m32-t3-p2">The profile brings together stable facts about you: your name, what you prefer to be called, language, time zone, context (work, projects), and preferences (response format, level of detail). It’s what turns “respond like a stranger” into “respond like someone who knows you.” In the ecosystem, this trio <strong>SOUL / AGENTS / USER</strong> is the foundation of identity — three text files, not a single line of code.</p>
+<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHÉ-block="m32-t3-p1">SOUL.md says who the <em>Jarvis</em> and. AGENTS.md says what it <em>does</em>. One piece of the identity is missing: <strong>who YOU are</strong>. And the file <strong class="text-purple-400">USER.md</strong> (or a “profile of the owner” block). Without it, Jarvis treats you like any stranger — it has to ask your name every time, doesn’t know your time zone, and doesn’t know you hate long answers. With it, the conversation starts at step two, not zero.</p>
+<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHÉ-block="m32-t3-p2">The profile brings together stable facts about you: your name, what you prefer to be called, language, time zone, context (work, projects), and preferences (response format, level of detail). It’s what turns “respond like a stranger” into “respond like someone who knows you.” In the ecosystem, this trio <strong>SOUL / AGENTS / USER</strong> is the foundation of identity — three text files, not a single line of code.</p>
 <div class="bg-blue-900/20 rounded-xl border border-blue-500/30 p-6 mb-6">
 <h3 class="text-lg font-semibold text-blue-400 mb-3 flex items-center"><span class="mr-2">📊</span> The identity trio, side by side</h3>
 <ul class="space-y-2 text-neutral-300 text-sm">
@@ -532,20 +532,20 @@ Meu nome e &lt;Jax&gt;. Sou o assistente pessoal de &lt;seu-nome&gt;.
 <div class="bg-dark-800 rounded-lg border border-dark-600 p-4"><span class="text-purple-400 font-semibold text-sm">Preferences</span><p class="text-sm text-neutral-400 mt-1">Format and level of detail you like in responses.</p></div>
 </div>
 <div class="flex justify-start">
-<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-purple-500/20 border border-purple-500/30 text-purple-400 hover:bg-purple-500/30 transition-colors" data-inema-read-toggle="" type="button">
-<span aria-hidden="true" class="inema-ico-todo">○</span><span aria-hidden="true" class="inema-ico-done">●</span>
-<span class="inema-label-todo">Mark as read</span><span class="inema-label-done">Read ✓</span>
+<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-purple-500/20 border border-purple-500/30 text-purple-400 hover:bg-purple-500/30 transition-colors" data-ARCKHÉ-read-toggle="" type="button">
+<span aria-hidden="true" class="ARCKHÉ-ico-todo">○</span><span aria-hidden="true" class="ARCKHÉ-ico-done">●</span>
+<span class="ARCKHÉ-label-todo">Mark as read</span><span class="ARCKHÉ-label-done">Read ✓</span>
 </button>
 </div>
 </section>
 <!-- TOPICO 4 -->
-<section class="mb-16" data-inema-topic="modulo-3-2#topico-4" id="topico-4">
+<section class="mb-16" data-ARCKHÉ-topic="modulo-3-2#topico-4" id="topico-4">
 <div class="flex items-center space-x-4 mb-6">
 <span class="flex items-center justify-center w-12 h-12 rounded-full bg-purple-500/20 text-purple-400 font-bold text-xl flex-shrink-0">4</span>
 <h2 class="text-2xl font-bold">🧠 Memory that lasts</h2>
 </div>
-<p class="text-neutral-300 mb-6 leading-relaxed" data-inema-block="m32-t4-p1">Here’s a surprising truth for newcomers: by default, Jarvis <strong>forgets everything when you close the conversation</strong>. The context window (the model’s “working memory,” which we saw in Track 1) is like a computer’s RAM: limited and volatile—power off, data gone. For the assistant to remember your birthday, last week’s decision, or how you like your coffee, we need <strong class="text-purple-400">persistent memory</strong>: something that survives a restart.</p>
-<p class="text-neutral-300 mb-6 leading-relaxed" data-inema-block="m32-t4-p2">The ecosystem’s solution is elegant and tough: <strong>files <code>.md</code> + a search index</strong>. The facts become readable text in files (the “truth” lives there). To find the right fact quickly, you use an index. There are two families of search, and it’s worth knowing both:</p>
+<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHÉ-block="m32-t4-p1">Here’s a surprising truth for newcomers: by default, Jarvis <strong>forgets everything when you close the conversation</strong>. The context window (the model’s “working memory,” which we saw in Track 1) is like a computer’s RAM: limited and volatile—power off, data gone. For the assistant to remember your birthday, last week’s decision, or how you like your coffee, we need <strong class="text-purple-400">persistent memory</strong>: something that survives a restart.</p>
+<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHÉ-block="m32-t4-p2">The ecosystem’s solution is elegant and tough: <strong>files <code>.md</code> + a search index</strong>. The facts become readable text in files (the “truth” lives there). To find the right fact quickly, you use an index. There are two families of search, and it’s worth knowing both:</p>
 <div class="grid grid-cols-1 md:grid-cols-2 gap-6 mb-6">
 <div class="bg-purple-900/20 rounded-xl border border-purple-500/30 p-6">
 <h4 class="font-bold text-purple-400 mb-3">🔤 Word search (FTS5/BM25)</h4>
@@ -580,20 +580,20 @@ Meu nome e &lt;Jax&gt;. Sou o assistente pessoal de &lt;seu-nome&gt;.
 <div class="bg-dark-800 rounded-lg border border-dark-600 p-4"><span class="text-purple-400 font-semibold text-sm">The archive = truth</span><p class="text-sm text-neutral-400 mt-1">The .md files are the source; the index is a rebuildable shortcut.</p></div>
 </div>
 <div class="flex justify-start">
-<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-purple-500/20 border border-purple-500/30 text-purple-400 hover:bg-purple-500/30 transition-colors" data-inema-read-toggle="" type="button">
-<span aria-hidden="true" class="inema-ico-todo">○</span><span aria-hidden="true" class="inema-ico-done">●</span>
-<span class="inema-label-todo">Mark as read</span><span class="inema-label-done">Read ✓</span>
+<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-purple-500/20 border border-purple-500/30 text-purple-400 hover:bg-purple-500/30 transition-colors" data-ARCKHÉ-read-toggle="" type="button">
+<span aria-hidden="true" class="ARCKHÉ-ico-todo">○</span><span aria-hidden="true" class="ARCKHÉ-ico-done">●</span>
+<span class="ARCKHÉ-label-todo">Mark as read</span><span class="ARCKHÉ-label-done">Read ✓</span>
 </button>
 </div>
 </section>
 <!-- TOPICO 5 -->
-<section class="mb-16" data-inema-topic="modulo-3-2#topico-5" id="topico-5">
+<section class="mb-16" data-ARCKHÉ-topic="modulo-3-2#topico-5" id="topico-5">
 <div class="flex items-center space-x-4 mb-6">
 <span class="flex items-center justify-center w-12 h-12 rounded-full bg-purple-500/20 text-purple-400 font-bold text-xl flex-shrink-0">5</span>
 <h2 class="text-2xl font-bold">🔐 Identity = authentication, too</h2>
 </div>
-<p class="text-neutral-300 mb-6 leading-relaxed" data-inema-block="m32-t5-p1">Identity isn’t just personality — it’s also <strong>who it serves</strong>. A Jarvis that responds to anyone who messages it isn’t your assistant: it’s a public assistant, exposed to the world. That’s why “who it is” includes a security guardrail: the <strong class="text-purple-400">whitelist</strong> (allowlist). So YOUR ID is served; any other ID is silently ignored.</p>
-<p class="text-neutral-300 mb-6 leading-relaxed" data-inema-block="m32-t5-p2">The second part is where the <strong>secrets</strong>. API keys, Telegram tokens, passwords—none of that is scattered through the code or SOUL.md. It all goes into a file <code class="text-purple-400">.env</code> (for “environment”), which is never shared or publicly versioned. Think of the <code>.env</code> like the vault: Jarvis uses the keys, but they never appear in the conversation or leak in a screenshot.</p>
+<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHÉ-block="m32-t5-p1">Identity isn’t just personality — it’s also <strong>who it serves</strong>. A Jarvis that responds to anyone who messages it isn’t your assistant: it’s a public assistant, exposed to the world. That’s why “who it is” includes a security guardrail: the <strong class="text-purple-400">whitelist</strong> (allowlist). So YOUR ID is served; any other ID is silently ignored.</p>
+<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHÉ-block="m32-t5-p2">The second part is where the <strong>secrets</strong>. API keys, Telegram tokens, passwords—none of that is scattered through the code or SOUL.md. It all goes into a file <code class="text-purple-400">.env</code> (for “environment”), which is never shared or publicly versioned. Think of the <code>.env</code> like the vault: Jarvis uses the keys, but they never appear in the conversation or leak in a screenshot.</p>
 <div class="bg-red-900/20 rounded-xl border border-red-500/30 p-6 mb-6">
 <h3 class="text-lg font-semibold text-red-400 mb-3 flex items-center"><span class="mr-2">⚠️</span> The classic vulnerability (a real lesson from the ecosystem)</h3>
 <p class="text-neutral-300 text-sm mb-3">One of the largest personal AI systems had <strong>42,665 instances exposed on the internet, 93.4% with no authentication</strong>. Translation: tens of thousands of “personal assistants” that any stranger could control. The root cause wasn’t an exotic bug — it was the lack of the most basic guardrail: whitelist + no open port.</p>
@@ -624,20 +624,20 @@ Meu nome e &lt;Jax&gt;. Sou o assistente pessoal de &lt;seu-nome&gt;.
 <div class="bg-dark-800 rounded-lg border border-dark-600 p-4"><span class="text-purple-400 font-semibold text-sm">Single-owner</span><p class="text-sm text-neutral-400 mt-1">One owner only — no public server exposed.</p></div>
 </div>
 <div class="flex justify-start">
-<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-purple-500/20 border border-purple-500/30 text-purple-400 hover:bg-purple-500/30 transition-colors" data-inema-read-toggle="" type="button">
-<span aria-hidden="true" class="inema-ico-todo">○</span><span aria-hidden="true" class="inema-ico-done">●</span>
-<span class="inema-label-todo">Mark as read</span><span class="inema-label-done">Read ✓</span>
+<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-purple-500/20 border border-purple-500/30 text-purple-400 hover:bg-purple-500/30 transition-colors" data-ARCKHÉ-read-toggle="" type="button">
+<span aria-hidden="true" class="ARCKHÉ-ico-todo">○</span><span aria-hidden="true" class="ARCKHÉ-ico-done">●</span>
+<span class="ARCKHÉ-label-todo">Mark as read</span><span class="ARCKHÉ-label-done">Read ✓</span>
 </button>
 </div>
 </section>
 <!-- TOPICO 6 -->
-<section class="mb-16" data-inema-topic="modulo-3-2#topico-6" id="topico-6">
+<section class="mb-16" data-ARCKHÉ-topic="modulo-3-2#topico-6" id="topico-6">
 <div class="flex items-center space-x-4 mb-6">
 <span class="flex items-center justify-center w-12 h-12 rounded-full bg-purple-500/20 text-purple-400 font-bold text-xl flex-shrink-0">6</span>
 <h2 class="text-2xl font-bold">🎭 Interchangeable personas</h2>
 </div>
-<p class="text-neutral-300 mb-6 leading-relaxed" data-inema-block="m32-t6-p1">The last idea in this layer is the most fun: the same Jarvis can have <strong>multiple modes</strong>. During the day, “work mode”—direct, focused, no beating around the bush. At night, “storytime mode”—warm, slow, full of imagination for the child. It’s the same brain, the same memory, the same channels. What changes is the <strong class="text-purple-400">active persona</strong>: which SOUL/profile is in the system prompt at that moment.</p>
-<p class="text-neutral-300 mb-6 leading-relaxed" data-inema-block="m32-t6-p2">In practice, you keep several soul files — <code>soul-trabalho.md</code>, <code>soul-estudo.md</code>, <code>soul-historinha.md</code> — and switches which one is loaded. Changing persona = changing the active SOUL.md. This connects directly to Path 6, where Jarvis becomes a tutor for children with “homework mode” and “story mode,” and Path 4, where you build the switching mechanism.</p>
+<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHÉ-block="m32-t6-p1">The last idea in this layer is the most fun: the same Jarvis can have <strong>multiple modes</strong>. During the day, “work mode”—direct, focused, no beating around the bush. At night, “storytime mode”—warm, slow, full of imagination for the child. It’s the same brain, the same memory, the same channels. What changes is the <strong class="text-purple-400">active persona</strong>: which SOUL/profile is in the system prompt at that moment.</p>
+<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHÉ-block="m32-t6-p2">In practice, you keep several soul files — <code>soul-trabalho.md</code>, <code>soul-estudo.md</code>, <code>soul-historinha.md</code> — and switches which one is loaded. Changing persona = changing the active SOUL.md. This connects directly to Path 6, where Jarvis becomes a tutor for children with “homework mode” and “story mode,” and Path 4, where you build the switching mechanism.</p>
 <!-- SVG 2: persona switch -->
 <div class="rounded-2xl border border-purple-500/30 bg-dark-900/40 p-3 sm:p-4 mb-6 overflow-hidden">
 <svg aria-label="The same Jarvis core (brain, memory, and channels) can run one of several personas: work, study, or storytelling" class="w-full h-auto" role="img" viewbox="0 0 980 210">
@@ -675,14 +675,14 @@ Meu nome e &lt;Jax&gt;. Sou o assistente pessoal de &lt;seu-nome&gt;.
 </ul>
 </div>
 <!-- CHECAGEM LEVE -->
-<div class="inema-check mt-8 bg-dark-800 border border-dark-600 rounded-xl p-6" data-inema-check="modulo-3-2#q1">
+<div class="ARCKHÉ-check mt-8 bg-dark-800 border border-dark-600 rounded-xl p-6" data-ARCKHÉ-check="modulo-3-2#q1">
 <p class="font-medium mb-4">Self-check (optional): what’s the most accurate way to describe Jarvis’s “identity”?</p>
-<div class="inema-check-options space-y-2">
-<button class="block w-full text-left px-4 py-2 rounded-lg bg-dark-700 border border-dark-600 hover:bg-dark-600 transition-colors text-sm" data-inema-check-option="0" type="button">A more intelligent model, trained especially for you.</button>
-<button class="block w-full text-left px-4 py-2 rounded-lg bg-dark-700 border border-dark-600 hover:bg-dark-600 transition-colors text-sm" data-inema-check-option="1" type="button">Text files (SOUL/AGENTS/USER) injected into the system prompt + persistent memory + who it serves (whitelist).</button>
-<button class="block w-full text-left px-4 py-2 rounded-lg bg-dark-700 border border-dark-600 hover:bg-dark-600 transition-colors text-sm" data-inema-check-option="2" type="button">A user account with a login and password on the provider's website.</button>
+<div class="ARCKHÉ-check-options space-y-2">
+<button class="block w-full text-left px-4 py-2 rounded-lg bg-dark-700 border border-dark-600 hover:bg-dark-600 transition-colors text-sm" data-ARCKHÉ-check-option="0" type="button">A more intelligent model, trained especially for you.</button>
+<button class="block w-full text-left px-4 py-2 rounded-lg bg-dark-700 border border-dark-600 hover:bg-dark-600 transition-colors text-sm" data-ARCKHÉ-check-option="1" type="button">Text files (SOUL/AGENTS/USER) injected into the system prompt + persistent memory + who it serves (whitelist).</button>
+<button class="block w-full text-left px-4 py-2 rounded-lg bg-dark-700 border border-dark-600 hover:bg-dark-600 transition-colors text-sm" data-ARCKHÉ-check-option="2" type="button">A user account with a login and password on the provider's website.</button>
 </div>
-<div aria-live="polite" class="mt-4 text-sm" data-inema-check-feedback="" role="status"></div>
+<div aria-live="polite" class="mt-4 text-sm" data-ARCKHÉ-check-feedback="" role="status"></div>
 </div>
 <h3 class="text-sm font-semibold text-neutral-400 uppercase tracking-wide mb-3 mt-8">Key concepts</h3>
 <div class="grid sm:grid-cols-2 gap-3 mb-6">
@@ -692,9 +692,9 @@ Meu nome e &lt;Jax&gt;. Sou o assistente pessoal de &lt;seu-nome&gt;.
 <div class="bg-dark-800 rounded-lg border border-dark-600 p-4"><span class="text-purple-400 font-semibold text-sm">Change = edit a file</span><p class="text-sm text-neutral-400 mt-1">Changing modes means switching which soul file gets loaded.</p></div>
 </div>
 <div class="flex justify-start">
-<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-purple-500/20 border border-purple-500/30 text-purple-400 hover:bg-purple-500/30 transition-colors" data-inema-read-toggle="" type="button">
-<span aria-hidden="true" class="inema-ico-todo">○</span><span aria-hidden="true" class="inema-ico-done">●</span>
-<span class="inema-label-todo">Mark as read</span><span class="inema-label-done">Read ✓</span>
+<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-purple-500/20 border border-purple-500/30 text-purple-400 hover:bg-purple-500/30 transition-colors" data-ARCKHÉ-read-toggle="" type="button">
+<span aria-hidden="true" class="ARCKHÉ-ico-todo">○</span><span aria-hidden="true" class="ARCKHÉ-ico-done">●</span>
+<span class="ARCKHÉ-label-todo">Mark as read</span><span class="ARCKHÉ-label-done">Read ✓</span>
 </button>
 </div>
 </section>
@@ -727,7 +727,7 @@ Meu nome e &lt;Jax&gt;. Sou o assistente pessoal de &lt;seu-nome&gt;.
 <footer class="border-t border-dark-600 py-8 mt-8">
 <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 text-center text-neutral-500 text-sm space-y-2">
 <p>🤖 Jarvis — Your AI Operating System</p>
-<p>Open course · <a class="text-sky-400 hover:text-sky-300" href="https://inema.club" rel="noopener" target="_blank">INEMA.CLUB</a> · 2026</p>
+<p>Open course · <a class="text-sky-400 hover:text-sky-300" href="https://ARCKHÉ AI" rel="noopener" target="_blank">ARCKHÉ AI</a> · 2026</p>
 </div>
 </footer>
 <!-- Scripts nucleo v1 -->
@@ -744,7 +744,7 @@ Meu nome e &lt;Jax&gt;. Sou o assistente pessoal de &lt;seu-nome&gt;.
       const tt=document.getElementById('theme-toggle'), di=document.getElementById('theme-toggle-dark-icon'), li=document.getElementById('theme-toggle-light-icon'), html=document.documentElement;
       function sync(){ if(html.classList.contains('dark')){ li.classList.remove('hidden'); di.classList.add('hidden'); } else { di.classList.remove('hidden'); li.classList.add('hidden'); } }
       sync();
-      if(tt) tt.addEventListener('click', ()=>{ html.classList.toggle('dark'); localStorage.setItem('theme', html.classList.contains('dark')?'dark':'light'); if(window.INEMA&&INEMA.setPref){ INEMA.setPref('theme', html.classList.contains('dark')?'inema-dark':'claro'); } sync(); });
+      if(tt) tt.addEventListener('click', ()=>{ html.classList.toggle('dark'); localStorage.setItem('theme', html.classList.contains('dark')?'dark':'light'); if(window.ARCKHÉ&&ARCKHÉ.setPref){ ARCKHÉ.setPref('theme', html.classList.contains('dark')?'ARCKHÉ-dark':'claro'); } sync(); });
     })();
     function openModal(id){ const m=document.getElementById(id); if(m){ m.classList.remove('hidden'); document.body.style.overflow='hidden'; } }
     function closeModal(){ document.querySelectorAll('.modal').forEach(m=>m.classList.add('hidden')); document.body.style.overflow='auto'; }
@@ -753,14 +753,14 @@ Meu nome e &lt;Jax&gt;. Sou o assistente pessoal de &lt;seu-nome&gt;.
 <!-- Camada de aprendizagem -->
 <script src="../../../assets/learn.js"></script>
 <script>
-    if (window.INEMA && typeof window.INEMA.init === 'function') { window.INEMA.init(); }
+    if (window.ARCKHÉ && typeof window.ARCKHÉ.init === 'function') { window.ARCKHÉ.init(); }
     document.addEventListener('click', function(e){
-      var r = e.target.closest('[data-inema-resume]');
-      if (r && window.INEMA && INEMA.resume) { e.preventDefault(); INEMA.resume(); }
+      var r = e.target.closest('[data-ARCKHÉ-resume]');
+      if (r && window.ARCKHÉ && ARCKHÉ.resume) { e.preventDefault(); ARCKHÉ.resume(); }
     });
     document.addEventListener('DOMContentLoaded', function(){
-      if (window.INEMA && INEMA.registerCheck) {
-        INEMA.registerCheck('modulo-3-2#q1', {
+      if (window.ARCKHÉ && ARCKHÉ.registerCheck) {
+        ARCKHÉ.registerCheck('modulo-3-2#q1', {
           answer: 1,
           explain: {
             0: 'Nao — o modelo (cerebro) e o mesmo. A identidade vem de arquivos de texto por cima dele, nao de um treino especial.',

@@ -4,31 +4,31 @@
 <head>
 <meta charset="utf-8"/>
 <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
-<meta content="jarvis" name="inema-course"/>
-<title>Módulo 3.5 — Agentes: el loop que trabaja solo | Jarvis · INEMA.CLUB</title>
+<meta content="jarvis" name="ARCKHÉ-course"/>
+<title>Módulo 3.5 — Agentes: el loop que trabaja solo | Jarvis · ARCKHÉ AI</title>
 <meta content="Qué convierte a Jarvis en un agente: el loop autónomo, los subagentes, el sistema multiagente, la cadencia (heartbeat/cron), los límites de seguridad y el salto de reactivo a proactivo." name="description"/>
 <!-- ANTI-FOUC: bloqueante, ANTES do Tailwind. Default dark no erro. -->
 <script>
   (function () {
     try {
       var html = document.documentElement;
-      var DEF = { theme: 'inema-dark', font: 'inter', fontScale: 100, lineWidth: 68, leading: 1.7, accent: 'emerald' };
+      var DEF = { theme: 'ARCKHÉ-dark', font: 'inter', fontScale: 100, lineWidth: 68, leading: 1.7, accent: 'emerald' };
       function clone(o){var r={};for(var x in o)r[x]=o[x];return r;}
       var p = clone(DEF);
       try {
-        var raw = localStorage.getItem('inema.prefs');
+        var raw = localStorage.getItem('ARCKHÉ.prefs');
         if (raw) { var parsed = JSON.parse(raw); if (parsed && typeof parsed==='object'){ for (var k in DEF) if (parsed[k]!=null) p[k]=parsed[k]; } }
-        else { var legacy = localStorage.getItem('theme'); if (legacy==='light') p.theme='claro'; else if (legacy==='dark') p.theme='inema-dark'; }
+        else { var legacy = localStorage.getItem('theme'); if (legacy==='light') p.theme='claro'; else if (legacy==='dark') p.theme='ARCKHÉ-dark'; }
       } catch (e) { p = clone(DEF); }
-      var THEMES = { 'inema-dark':{dark:true,attr:null,cs:'dark'},'claro':{dark:false,attr:null,cs:'light'},'sepia':{dark:false,attr:'sepia',cs:'light'},'foco':{dark:null,attr:'foco',cs:null},'contraste':{dark:true,attr:'contraste',cs:'dark'} };
-      var t = THEMES[p.theme] || THEMES['inema-dark'];
+      var THEMES = { 'ARCKHÉ-dark':{dark:true,attr:null,cs:'dark'},'claro':{dark:false,attr:null,cs:'light'},'sepia':{dark:false,attr:'sepia',cs:'light'},'foco':{dark:null,attr:'foco',cs:null},'contraste':{dark:true,attr:'contraste',cs:'dark'} };
+      var t = THEMES[p.theme] || THEMES['ARCKHÉ-dark'];
       if (t.dark===true) html.classList.add('dark'); else if (t.dark===false) html.classList.remove('dark');
       if (t.attr) html.setAttribute('data-theme', t.attr); else html.removeAttribute('data-theme');
       html.style.colorScheme = (t.cs ? t.cs : (html.classList.contains('dark') ? 'dark' : 'light'));
       html.setAttribute('data-font', p.font || 'inter');
       html.setAttribute('data-accent', p.accent || 'emerald');
       var s = html.style, scale = (+p.fontScale || 100);
-      s.setProperty('--inema-font-scale', (scale/100).toString());
+      s.setProperty('--ARCKHÉ-font-scale', (scale/100).toString());
       s.setProperty('font-size', scale + '%');
       s.setProperty('--measure', (+p.lineWidth || 68) + 'ch');
       s.setProperty('--lh-body', (+p.leading || 1.7).toString());
@@ -42,7 +42,7 @@
   })();
   </script>
 <!-- MANIFESTO do curso (IDENTICO em TODA pagina) -->
-<script data-inema-manifest="" type="application/json">
+<script data-ARCKHÉ-manifest="" type="application/json">
   {
     "course": "jarvis",
     "tracks": [
@@ -204,8 +204,8 @@
       .wf-a:nth-child(4){animation-delay:.75s} .wf-a:nth-child(5){animation-delay:1s}
     }
   </style>
-<link href="https://inematds.github.io/jarvis/curso/trilha3/modulo-3-5.html" hreflang="pt-BR" rel="alternate"/><link href="https://inematds.github.io/jarvis/en/curso/trilha3/modulo-3-5.html" hreflang="en" rel="alternate"/><link href="https://inematds.github.io/jarvis/es/curso/trilha3/modulo-3-5.html" hreflang="es" rel="alternate"/></head>
-<body class="bg-dark-900 text-neutral-100 min-h-screen"><div class="inema-lang" style="position:fixed;right:14px;bottom:14px;z-index:9999;display:flex;gap:2px;padding:4px;border-radius:10px;background:rgba(12,12,16,.82);border:1px solid rgba(226,162,59,.45);font:600 12px/1 Sora,Inter,system-ui,sans-serif;backdrop-filter:blur(8px)" translate="no"><a href="../../../curso/trilha3/modulo-3-5.html" hreflang="pt-BR" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#e9e9ee">PT</a><a href="../../../en/curso/trilha3/modulo-3-5.html" hreflang="en" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#e9e9ee">EN</a><a href="modulo-3-5.html" hreflang="es" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#1a1206;background:#E2A23B">ES</a></div>
+<link href="https://linnoff88-dev.github.io/arckhe-/curso/trilha3/modulo-3-5.html" hreflang="pt-BR" rel="alternate"/><link href="https://linnoff88-dev.github.io/arckhe-/en/curso/trilha3/modulo-3-5.html" hreflang="en" rel="alternate"/><link href="https://linnoff88-dev.github.io/arckhe-/es/curso/trilha3/modulo-3-5.html" hreflang="es" rel="alternate"/></head>
+<body class="bg-dark-900 text-neutral-100 min-h-screen"><div class="ARCKHÉ-lang" style="position:fixed;right:14px;bottom:14px;z-index:9999;display:flex;gap:2px;padding:4px;border-radius:10px;background:rgba(12,12,16,.82);border:1px solid rgba(226,162,59,.45);font:600 12px/1 Sora,Inter,system-ui,sans-serif;backdrop-filter:blur(8px)" translate="no"><a href="../../../curso/trilha3/modulo-3-5.html" hreflang="pt-BR" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#e9e9ee">PT</a><a href="../../../en/curso/trilha3/modulo-3-5.html" hreflang="en" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#e9e9ee">EN</a><a href="modulo-3-5.html" hreflang="es" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#1a1206;background:#E2A23B">ES</a></div>
 <a class="skip sr-only focus:not-sr-only focus:absolute focus:z-50 focus:top-2 focus:left-2 focus:px-4 focus:py-2 focus:bg-primary focus:text-dark-900 focus:rounded-lg" href="#conteudo">Saltar al contenido</a>
 <!-- NAVIGATION (completo, identico em todas as paginas) -->
 <nav class="sticky top-0 z-50 bg-dark-900/95 backdrop-blur-sm border-b border-dark-600">
@@ -217,7 +217,7 @@
 <span class="font-bold text-lg hidden sm:inline">Jarvis</span>
 </a>
 <span class="text-neutral-600">|</span>
-<a class="text-sky-400 hover:text-sky-300 text-sm font-medium" href="https://inema.club" rel="noopener" target="_blank">INEMA.CLUB</a>
+<a class="text-sky-400 hover:text-sky-300 text-sm font-medium" href="https://ARCKHÉ AI" rel="noopener" target="_blank">ARCKHÉ AI</a>
 </div>
 <div class="flex items-center space-x-1 sm:space-x-2">
 <a class="px-3 py-1.5 rounded-lg text-sm font-semibold text-neutral-400 hover:text-emerald-400 hover:bg-emerald-500/10 transition-colors" href="../trilha1/index.html" id="nav-t1">
@@ -238,57 +238,57 @@
 <a class="px-3 py-1.5 rounded-lg text-sm font-semibold text-neutral-400 hover:text-rose-400 hover:bg-rose-500/10 transition-colors" href="../trilha6/index.html" id="nav-t6">
 <span class="sm:hidden">T6</span><span class="hidden sm:inline">Niños</span>
 </a>
-<button class="inline-flex items-center gap-1.5 px-2.5 py-1.5 rounded-lg text-neutral-300 hover:text-neutral-100 hover:bg-dark-700 transition-colors text-sm" data-inema-journey-open="" title="Mi recorrido" type="button">
+<button class="inline-flex items-center gap-1.5 px-2.5 py-1.5 rounded-lg text-neutral-300 hover:text-neutral-100 hover:bg-dark-700 transition-colors text-sm" data-ARCKHÉ-journey-open="" title="Mi recorrido" type="button">
 <span aria-hidden="true">◷</span><span class="hidden md:inline">Trayectoria</span>
-<span class="inema-journey-badge hidden" data-count="0" data-inema-journey-badge=""></span>
+<span class="ARCKHÉ-journey-badge hidden" data-count="0" data-ARCKHÉ-journey-badge=""></span>
 </button>
 <div class="relative">
-<button aria-expanded="false" class="inline-flex items-center gap-1.5 px-2.5 py-1.5 rounded-lg text-neutral-300 hover:text-neutral-100 hover:bg-dark-700 transition-colors text-sm" data-inema-appearance-toggle="[data-inema-appearance]" title="Apariencia" type="button">
+<button aria-expanded="false" class="inline-flex items-center gap-1.5 px-2.5 py-1.5 rounded-lg text-neutral-300 hover:text-neutral-100 hover:bg-dark-700 transition-colors text-sm" data-ARCKHÉ-appearance-toggle="[data-ARCKHÉ-appearance]" title="Apariencia" type="button">
 <span aria-hidden="true">◑</span><span class="hidden md:inline">Apariencia</span>
 </button>
-<div class="inema-appearance-pop hidden absolute right-0 mt-2 w-72 p-4 rounded-xl bg-dark-800 border border-dark-600 shadow-2xl z-50 space-y-3 text-left" data-inema-appearance="">
+<div class="ARCKHÉ-appearance-pop hidden absolute right-0 mt-2 w-72 p-4 rounded-xl bg-dark-800 border border-dark-600 shadow-2xl z-50 space-y-3 text-left" data-ARCKHÉ-appearance="">
 <div>
 <p class="text-xs text-neutral-400 mb-1.5">Tema</p>
-<div class="inema-segment flex flex-wrap gap-1.5">
-<button class="px-2.5 py-1 rounded-md bg-dark-700 border border-dark-600 text-xs" data-inema-set-theme="inema-dark">Oscuro</button>
-<button class="px-2.5 py-1 rounded-md bg-dark-700 border border-dark-600 text-xs" data-inema-set-theme="claro">Claro</button>
-<button class="px-2.5 py-1 rounded-md bg-dark-700 border border-dark-600 text-xs" data-inema-set-theme="sepia">Sepia</button>
-<button class="px-2.5 py-1 rounded-md bg-dark-700 border border-dark-600 text-xs" data-inema-set-theme="foco">Enfoque</button>
-<button class="px-2.5 py-1 rounded-md bg-dark-700 border border-dark-600 text-xs" data-inema-set-theme="contraste">Alto contraste</button>
+<div class="ARCKHÉ-segment flex flex-wrap gap-1.5">
+<button class="px-2.5 py-1 rounded-md bg-dark-700 border border-dark-600 text-xs" data-ARCKHÉ-set-theme="ARCKHÉ-dark">Oscuro</button>
+<button class="px-2.5 py-1 rounded-md bg-dark-700 border border-dark-600 text-xs" data-ARCKHÉ-set-theme="claro">Claro</button>
+<button class="px-2.5 py-1 rounded-md bg-dark-700 border border-dark-600 text-xs" data-ARCKHÉ-set-theme="sepia">Sepia</button>
+<button class="px-2.5 py-1 rounded-md bg-dark-700 border border-dark-600 text-xs" data-ARCKHÉ-set-theme="foco">Enfoque</button>
+<button class="px-2.5 py-1 rounded-md bg-dark-700 border border-dark-600 text-xs" data-ARCKHÉ-set-theme="contraste">Alto contraste</button>
 </div>
 </div>
 <div>
 <p class="text-xs text-neutral-400 mb-1.5">Fuente</p>
-<div class="inema-segment flex flex-wrap gap-1.5">
-<button class="px-2.5 py-1 rounded-md bg-dark-700 border border-dark-600 text-xs" data-inema-set-font="inter">Inter</button>
-<button class="px-2.5 py-1 rounded-md bg-dark-700 border border-dark-600 text-xs" data-inema-set-font="system">Sistema</button>
-<button class="px-2.5 py-1 rounded-md bg-dark-700 border border-dark-600 text-xs" data-inema-set-font="leitura">Lectura</button>
+<div class="ARCKHÉ-segment flex flex-wrap gap-1.5">
+<button class="px-2.5 py-1 rounded-md bg-dark-700 border border-dark-600 text-xs" data-ARCKHÉ-set-font="inter">Inter</button>
+<button class="px-2.5 py-1 rounded-md bg-dark-700 border border-dark-600 text-xs" data-ARCKHÉ-set-font="system">Sistema</button>
+<button class="px-2.5 py-1 rounded-md bg-dark-700 border border-dark-600 text-xs" data-ARCKHÉ-set-font="leitura">Lectura</button>
 </div>
 </div>
 <div>
 <p class="text-xs text-neutral-400 mb-1.5">Tamaño</p>
-<div class="inema-segment flex flex-wrap gap-1.5">
-<button class="px-2.5 py-1 rounded-md bg-dark-700 border border-dark-600 text-xs" data-inema-set-fontscale="100">A</button>
-<button class="px-2.5 py-1 rounded-md bg-dark-700 border border-dark-600 text-xs" data-inema-set-fontscale="112">A+</button>
-<button class="px-2.5 py-1 rounded-md bg-dark-700 border border-dark-600 text-xs" data-inema-set-fontscale="125">A++</button>
+<div class="ARCKHÉ-segment flex flex-wrap gap-1.5">
+<button class="px-2.5 py-1 rounded-md bg-dark-700 border border-dark-600 text-xs" data-ARCKHÉ-set-fontscale="100">A</button>
+<button class="px-2.5 py-1 rounded-md bg-dark-700 border border-dark-600 text-xs" data-ARCKHÉ-set-fontscale="112">A+</button>
+<button class="px-2.5 py-1 rounded-md bg-dark-700 border border-dark-600 text-xs" data-ARCKHÉ-set-fontscale="125">A++</button>
 </div>
 </div>
 <div>
 <p class="text-xs text-neutral-400 mb-1.5">Entre líneas</p>
-<div class="inema-segment flex flex-wrap gap-1.5">
-<button class="px-2.5 py-1 rounded-md bg-dark-700 border border-dark-600 text-xs" data-inema-set-leading="1.45">Compacto</button>
-<button class="px-2.5 py-1 rounded-md bg-dark-700 border border-dark-600 text-xs" data-inema-set-leading="1.7">Cómodo</button>
+<div class="ARCKHÉ-segment flex flex-wrap gap-1.5">
+<button class="px-2.5 py-1 rounded-md bg-dark-700 border border-dark-600 text-xs" data-ARCKHÉ-set-leading="1.45">Compacto</button>
+<button class="px-2.5 py-1 rounded-md bg-dark-700 border border-dark-600 text-xs" data-ARCKHÉ-set-leading="1.7">Cómodo</button>
 </div>
 </div>
 <div>
 <p class="text-xs text-neutral-400 mb-1.5">Acento</p>
-<div class="inema-accent-grid flex flex-wrap gap-2">
-<button class="w-6 h-6 rounded-full bg-emerald-500 border border-dark-600" data-inema-set-accent="emerald" title="Esmeralda"></button>
-<button class="w-6 h-6 rounded-full bg-blue-500 border border-dark-600" data-inema-set-accent="blue" title="Blue"></button>
-<button class="w-6 h-6 rounded-full bg-purple-500 border border-dark-600" data-inema-set-accent="purple" title="Purple"></button>
-<button class="w-6 h-6 rounded-full bg-amber-500 border border-dark-600" data-inema-set-accent="amber" title="Amber"></button>
-<button class="w-6 h-6 rounded-full bg-teal-500 border border-dark-600" data-inema-set-accent="teal" title="Verde azulado"></button>
-<button class="w-6 h-6 rounded-full bg-rose-500 border border-dark-600" data-inema-set-accent="rose" title="Rose"></button>
+<div class="ARCKHÉ-accent-grid flex flex-wrap gap-2">
+<button class="w-6 h-6 rounded-full bg-emerald-500 border border-dark-600" data-ARCKHÉ-set-accent="emerald" title="Esmeralda"></button>
+<button class="w-6 h-6 rounded-full bg-blue-500 border border-dark-600" data-ARCKHÉ-set-accent="blue" title="Blue"></button>
+<button class="w-6 h-6 rounded-full bg-purple-500 border border-dark-600" data-ARCKHÉ-set-accent="purple" title="Purple"></button>
+<button class="w-6 h-6 rounded-full bg-amber-500 border border-dark-600" data-ARCKHÉ-set-accent="amber" title="Amber"></button>
+<button class="w-6 h-6 rounded-full bg-teal-500 border border-dark-600" data-ARCKHÉ-set-accent="teal" title="Verde azulado"></button>
+<button class="w-6 h-6 rounded-full bg-rose-500 border border-dark-600" data-ARCKHÉ-set-accent="rose" title="Rose"></button>
 </div>
 </div>
 </div>
@@ -324,34 +324,34 @@
 <div class="lg:flex lg:gap-10">
 <!-- TOC sticky -->
 <aside class="lg:w-56 lg:flex-shrink-0 mb-8 lg:mb-0">
-<nav aria-label="Índice de la página" class="lg:sticky lg:top-20" data-inema-toc="">
-<p class="text-sm text-neutral-400 mb-2">Sección <span class="inema-toc-pos" data-inema-section-counter="">1</span> de 6</p>
+<nav aria-label="Índice de la página" class="lg:sticky lg:top-20" data-ARCKHÉ-toc="">
+<p class="text-sm text-neutral-400 mb-2">Sección <span class="ARCKHÉ-toc-pos" data-ARCKHÉ-section-counter="">1</span> de 6</p>
 <ol class="space-y-1 text-sm">
-<li><a class="inema-toc-link block py-1 px-2 rounded text-neutral-400 hover:text-purple-400" href="#topico-1">1. Bucle + autonomía</a></li>
-<li><a class="inema-toc-link block py-1 px-2 rounded text-neutral-400 hover:text-purple-400" href="#topico-2">2. Subagentes</a></li>
-<li><a class="inema-toc-link block py-1 px-2 rounded text-neutral-400 hover:text-purple-400" href="#topico-3">3. Multiagente</a></li>
-<li><a class="inema-toc-link block py-1 px-2 rounded text-neutral-400 hover:text-purple-400" href="#topico-4">4. Cadencia</a></li>
-<li><a class="inema-toc-link block py-1 px-2 rounded text-neutral-400 hover:text-purple-400" href="#topico-5">5. Límites y seguridad</a></li>
-<li><a class="inema-toc-link block py-1 px-2 rounded text-neutral-400 hover:text-purple-400" href="#topico-6">6. Proactivo vs. reactivo</a></li>
+<li><a class="ARCKHÉ-toc-link block py-1 px-2 rounded text-neutral-400 hover:text-purple-400" href="#topico-1">1. Bucle + autonomía</a></li>
+<li><a class="ARCKHÉ-toc-link block py-1 px-2 rounded text-neutral-400 hover:text-purple-400" href="#topico-2">2. Subagentes</a></li>
+<li><a class="ARCKHÉ-toc-link block py-1 px-2 rounded text-neutral-400 hover:text-purple-400" href="#topico-3">3. Multiagente</a></li>
+<li><a class="ARCKHÉ-toc-link block py-1 px-2 rounded text-neutral-400 hover:text-purple-400" href="#topico-4">4. Cadencia</a></li>
+<li><a class="ARCKHÉ-toc-link block py-1 px-2 rounded text-neutral-400 hover:text-purple-400" href="#topico-5">5. Límites y seguridad</a></li>
+<li><a class="ARCKHÉ-toc-link block py-1 px-2 rounded text-neutral-400 hover:text-purple-400" href="#topico-6">6. Proactivo vs. reactivo</a></li>
 </ol>
-<div aria-label="Progreso del módulo 3.5" aria-valuemax="100" aria-valuemin="0" class="mt-4" data-inema-meter="modulo:3-5" role="progressbar">
-<div class="inema-bar h-1.5 rounded-full bg-dark-700 overflow-hidden mb-1"><div class="inema-bar__fill h-full bg-purple-500" data-inema-meter-fill="" style="width:0%"></div></div>
-<span class="text-xs text-neutral-500"><span data-inema-meter-frac="">0 de 6</span> · <span data-inema-meter-pct="">0%</span></span>
+<div aria-label="Progreso del módulo 3.5" aria-valuemax="100" aria-valuemin="0" class="mt-4" data-ARCKHÉ-meter="modulo:3-5" role="progressbar">
+<div class="ARCKHÉ-bar h-1.5 rounded-full bg-dark-700 overflow-hidden mb-1"><div class="ARCKHÉ-bar__fill h-full bg-purple-500" data-ARCKHÉ-meter-fill="" style="width:0%"></div></div>
+<span class="text-xs text-neutral-500"><span data-ARCKHÉ-meter-frac="">0 de 6</span> · <span data-ARCKHÉ-meter-pct="">0%</span></span>
 </div>
 </nav>
 </aside>
-<div class="lg:flex-1 min-w-0 inema-prose">
+<div class="lg:flex-1 min-w-0 ARCKHÉ-prose">
 <!-- TOPICO 1 -->
-<section class="mb-16" data-inema-topic="modulo-3-5#topico-1" id="topico-1">
+<section class="mb-16" data-ARCKHÉ-topic="modulo-3-5#topico-1" id="topico-1">
 <div class="flex items-center space-x-4 mb-6">
 <span class="flex items-center justify-center w-12 h-12 rounded-full bg-purple-500/20 text-purple-400 font-bold text-xl flex-shrink-0">1</span>
 <h2 class="text-2xl font-bold">🔁 Agente = loop + autonomía</h2>
 </div>
-<p class="text-neutral-300 mb-6 leading-relaxed" data-inema-block="m35-t1-p1">Un chatbot común hace una sola cosa: preguntas, responde y listo. Un <strong class="text-purple-400">agente</strong> y es diferente: no se detiene en la primera respuesta. Recibe una solicitud, <strong>piensa</strong> sobre qué hacer, <strong>usa una herramienta</strong> (busca en la web, lee un archivo, envía un correo electrónico), <strong>lee el resultado</strong> de esta herramienta, y decide si ya terminó o si necesita dar un paso más. Ese ir y venir que se repite por sí solo hasta que la tarea está lista es lo que llamamos <strong class="text-purple-400">bucle agéntico</strong>.</p>
+<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHÉ-block="m35-t1-p1">Un chatbot común hace una sola cosa: preguntas, responde y listo. Un <strong class="text-purple-400">agente</strong> y es diferente: no se detiene en la primera respuesta. Recibe una solicitud, <strong>piensa</strong> sobre qué hacer, <strong>usa una herramienta</strong> (busca en la web, lee un archivo, envía un correo electrónico), <strong>lee el resultado</strong> de esta herramienta, y decide si ya terminó o si necesita dar un paso más. Ese ir y venir que se repite por sí solo hasta que la tarea está lista es lo que llamamos <strong class="text-purple-400">bucle agéntico</strong>.</p>
 <div class="bg-primary/10 rounded-xl border border-primary/30 p-5 mb-6">
 <p class="text-sm text-neutral-300"><strong class="text-primary">¿Eres nuevo aquí?</strong> Uno <strong>agente</strong> y un modelo de IA (el «cerebro» de texto que viste en la Trilha 1) que obtuvo <strong>manos</strong> — las herramientas y el permiso para usarlas en un ciclo. «Loop» es solo la palabra para «repetir un ciclo». «Autonomía» aquí no significa que haga lo que quiera; significa que encadena varios pasos sin que tengas que escribir en cada uno.</p>
 </div>
-<p class="text-neutral-300 mb-6 leading-relaxed" data-inema-block="m35-t1-p2">En la Trilha 1 viste este loop por primera vez como una <em>idea</em>. Aquí se convierte en una <strong>capa de la anatomía</strong>: la pieza que transforma «modelo + herramientas» en un asistente que ejecuta. Sin el loop, tendrías que orquestar cada llamada a mano («ahora busca», «ahora resume», «ahora envía»). Con el loop, indicas el objetivo y él mismo descubre la secuencia de pasos.</p>
+<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHÉ-block="m35-t1-p2">En la Trilha 1 viste este loop por primera vez como una <em>idea</em>. Aquí se convierte en una <strong>capa de la anatomía</strong>: la pieza que transforma «modelo + herramientas» en un asistente que ejecuta. Sin el loop, tendrías que orquestar cada llamada a mano («ahora busca», «ahora resume», «ahora envía»). Con el loop, indicas el objetivo y él mismo descubre la secuencia de pasos.</p>
 <div class="rounded-2xl border border-purple-500/30 bg-dark-900/40 p-3 sm:p-4 mb-6 overflow-hidden">
 <svg aria-label="El bucle agéntico: entra una solicitud, el agente piensa, llama a una herramienta, lee el resultado y decide si repite el proceso o responde; un contador limita las vueltas" class="w-full h-auto" role="img" viewbox="0 0 980 240">
 <defs>
@@ -387,19 +387,19 @@
 <div class="bg-dark-800 rounded-lg border border-dark-600 p-4"><span class="text-purple-400 font-semibold text-sm">Delegar &gt; preguntar</span><p class="text-sm text-neutral-400 mt-1">Dices el objetivo; él descubre la secuencia.</p></div>
 </div>
 <div class="flex justify-start">
-<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-purple-500/20 border border-purple-500/30 text-purple-400 hover:bg-purple-500/30 transition-colors" data-inema-read-toggle="" type="button">
-<span aria-hidden="true" class="inema-ico-todo">○</span><span aria-hidden="true" class="inema-ico-done">●</span>
-<span class="inema-label-todo">Marcar como leído</span><span class="inema-label-done">Leído ✓</span>
+<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-purple-500/20 border border-purple-500/30 text-purple-400 hover:bg-purple-500/30 transition-colors" data-ARCKHÉ-read-toggle="" type="button">
+<span aria-hidden="true" class="ARCKHÉ-ico-todo">○</span><span aria-hidden="true" class="ARCKHÉ-ico-done">●</span>
+<span class="ARCKHÉ-label-todo">Marcar como leído</span><span class="ARCKHÉ-label-done">Leído ✓</span>
 </button>
 </div>
 </section>
 <!-- TOPICO 2 -->
-<section class="mb-16" data-inema-topic="modulo-3-5#topico-2" id="topico-2">
+<section class="mb-16" data-ARCKHÉ-topic="modulo-3-5#topico-2" id="topico-2">
 <div class="flex items-center space-x-4 mb-6">
 <span class="flex items-center justify-center w-12 h-12 rounded-full bg-purple-500/20 text-purple-400 font-bold text-xl flex-shrink-0">2</span>
 <h2 class="text-2xl font-bold">🧑‍🚀 Subagentes: delegar y volver con menos carga</h2>
 </div>
-<p class="text-neutral-300 mb-6 leading-relaxed" data-inema-block="m35-t2-p1">Toda conversación de Jarvis vive dentro de una <strong>ventana de contexto</strong> — su memoria de trabajo, limitada, como la RAM de una computadora (lo viste en la Ruta 1). Si una tarea es grande — leer 30 páginas, recorrer un repositorio entero, investigar 15 fuentes — ella <strong>atasca</strong> esta ventana con texto sin procesar, y el agente principal se vuelve lento, confuso y caro. La solución elegante es el <strong class="text-purple-400">subagente</strong>.</p>
+<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHÉ-block="m35-t2-p1">Toda conversación de Jarvis vive dentro de una <strong>ventana de contexto</strong> — su memoria de trabajo, limitada, como la RAM de una computadora (lo viste en la Ruta 1). Si una tarea es grande — leer 30 páginas, recorrer un repositorio entero, investigar 15 fuentes — ella <strong>atasca</strong> esta ventana con texto sin procesar, y el agente principal se vuelve lento, confuso y caro. La solución elegante es el <strong class="text-purple-400">subagente</strong>.</p>
 <div class="bg-primary/10 rounded-xl border border-primary/30 p-5 mb-6">
 <p class="text-sm text-neutral-300"><strong class="text-primary">¿Eres nuevo aquí?</strong> Uno <strong>subagente</strong> y un segundo agente que crea el agente principal solo para una tarea pesada. Abre la <em>propia</em> ventana de contexto, hace el trabajo sucio (lo lee todo, lo procesa, descarta lo que sobra) y devuelve solo la <strong>respuesta limpia</strong>. El desorden queda en su cabeza; el agente principal solo recibe el resumen.</p>
 </div>
@@ -438,19 +438,19 @@
 <div class="bg-dark-800 rounded-lg border border-dark-600 p-4"><span class="text-purple-400 font-semibold text-sm">Respuesta destilada</span><p class="text-sm text-neutral-400 mt-1">Solo vuelve lo esencial: ahorro de contexto y de costos.</p></div>
 </div>
 <div class="flex justify-start">
-<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-purple-500/20 border border-purple-500/30 text-purple-400 hover:bg-purple-500/30 transition-colors" data-inema-read-toggle="" type="button">
-<span aria-hidden="true" class="inema-ico-todo">○</span><span aria-hidden="true" class="inema-ico-done">●</span>
-<span class="inema-label-todo">Marcar como leído</span><span class="inema-label-done">Leído ✓</span>
+<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-purple-500/20 border border-purple-500/30 text-purple-400 hover:bg-purple-500/30 transition-colors" data-ARCKHÉ-read-toggle="" type="button">
+<span aria-hidden="true" class="ARCKHÉ-ico-todo">○</span><span aria-hidden="true" class="ARCKHÉ-ico-done">●</span>
+<span class="ARCKHÉ-label-todo">Marcar como leído</span><span class="ARCKHÉ-label-done">Leído ✓</span>
 </button>
 </div>
 </section>
 <!-- TOPICO 3 -->
-<section class="mb-16" data-inema-topic="modulo-3-5#topico-3" id="topico-3">
+<section class="mb-16" data-ARCKHÉ-topic="modulo-3-5#topico-3" id="topico-3">
 <div class="flex items-center space-x-4 mb-6">
 <span class="flex items-center justify-center w-12 h-12 rounded-full bg-purple-500/20 text-purple-400 font-bold text-xl flex-shrink-0">3</span>
 <h2 class="text-2xl font-bold">🐝 Multiagente: un equipo de especialistas</h2>
 </div>
-<p class="text-neutral-300 mb-6 leading-relaxed" data-inema-block="m35-t3-p1">Si un subagente es un pasante, el <strong class="text-purple-400">multiagente</strong> y todo un equipo. En lugar de tener un agente que haga todo, montas varios <strong>especialistas</strong> — uno que solo investiga, uno que solo escribe, uno que solo revisa — y un <strong>orquestador</strong> que distribuye las partes y reúne el resultado. Cada especialista tiene su propio contexto, su propio enfoque e incluso puede usar un cerebro diferente (un modelo barato para la búsqueda, uno potente para la redacción).</p>
+<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHÉ-block="m35-t3-p1">Si un subagente es un pasante, el <strong class="text-purple-400">multiagente</strong> y todo un equipo. En lugar de tener un agente que haga todo, montas varios <strong>especialistas</strong> — uno que solo investiga, uno que solo escribe, uno que solo revisa — y un <strong>orquestador</strong> que distribuye las partes y reúne el resultado. Cada especialista tiene su propio contexto, su propio enfoque e incluso puede usar un cerebro diferente (un modelo barato para la búsqueda, uno potente para la redacción).</p>
 <div class="rounded-2xl border border-purple-500/30 bg-dark-900/40 p-3 sm:p-4 mb-6 overflow-hidden">
 <svg aria-label="Patrón multiagente: un orquestador en el centro distribuye partes de la tarea a tres especialistas (investigación, escritura, revisión) y reúne las respuestas en un resultado final" class="w-full h-auto" role="img" viewbox="0 0 980 270">
 <defs>
@@ -489,19 +489,19 @@
 <div class="bg-dark-800 rounded-lg border border-dark-600 p-4"><span class="text-purple-400 font-semibold text-sm">Costo de coordinación</span><p class="text-sm text-neutral-400 mt-1">Más agentes = más piezas que coordinar y más fallas posibles.</p></div>
 </div>
 <div class="flex justify-start">
-<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-purple-500/20 border border-purple-500/30 text-purple-400 hover:bg-purple-500/30 transition-colors" data-inema-read-toggle="" type="button">
-<span aria-hidden="true" class="inema-ico-todo">○</span><span aria-hidden="true" class="inema-ico-done">●</span>
-<span class="inema-label-todo">Marcar como leído</span><span class="inema-label-done">Leído ✓</span>
+<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-purple-500/20 border border-purple-500/30 text-purple-400 hover:bg-purple-500/30 transition-colors" data-ARCKHÉ-read-toggle="" type="button">
+<span aria-hidden="true" class="ARCKHÉ-ico-todo">○</span><span aria-hidden="true" class="ARCKHÉ-ico-done">●</span>
+<span class="ARCKHÉ-label-todo">Marcar como leído</span><span class="ARCKHÉ-label-done">Leído ✓</span>
 </button>
 </div>
 </section>
 <!-- TOPICO 4 -->
-<section class="mb-16" data-inema-topic="modulo-3-5#topico-4" id="topico-4">
+<section class="mb-16" data-ARCKHÉ-topic="modulo-3-5#topico-4" id="topico-4">
 <div class="flex items-center space-x-4 mb-6">
 <span class="flex items-center justify-center w-12 h-12 rounded-full bg-purple-500/20 text-purple-400 font-bold text-xl flex-shrink-0">4</span>
 <h2 class="text-2xl font-bold">⏰ Cadencia: se despierta por su cuenta</h2>
 </div>
-<p class="text-neutral-300 mb-6 leading-relaxed" data-inema-block="m35-t4-p1">Hasta ahora, el agente solo actúa cuando le hablas. La <strong class="text-purple-400">cadencia</strong> cambia esto: hace que Jarvis actúe <strong>en el horario adecuado, sin que nadie lo llame</strong>. A las 7 h, prepara el resumen de tu día; cada 30 minutos, revisa tu bandeja de entrada; todos los viernes, organiza tus notas. Todo esto mientras duermes, trabajas o —como dicen los creadores de estos sistemas— «con la laptop cerrada».</p>
+<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHÉ-block="m35-t4-p1">Hasta ahora, el agente solo actúa cuando le hablas. La <strong class="text-purple-400">cadencia</strong> cambia esto: hace que Jarvis actúe <strong>en el horario adecuado, sin que nadie lo llame</strong>. A las 7 h, prepara el resumen de tu día; cada 30 minutos, revisa tu bandeja de entrada; todos los viernes, organiza tus notas. Todo esto mientras duermes, trabajas o —como dicen los creadores de estos sistemas— «con la laptop cerrada».</p>
 <div class="bg-primary/10 rounded-xl border border-primary/30 p-5 mb-6">
 <p class="text-sm text-neutral-300"><strong class="text-primary">¿Eres nuevo aquí?</strong> <strong>Cron</strong> y es un programador de tareas que existe desde hace décadas en las computadoras: escribes «ejecuta esto todos los días a las 7 h» y obedece. <strong>Heartbeat</strong> ("latido del corazón") es el mismo principio aplicado al agente: un pulso regular que lo despierta cada cierto tiempo para comprobar si hay algo que hacer. <strong>Routines</strong> y es solo el nombre amigable que algunos sistemas dan a estas tareas programadas.</p>
 </div>
@@ -535,19 +535,19 @@
 <div class="bg-dark-800 rounded-lg border border-dark-600 p-4"><span class="text-purple-400 font-semibold text-sm">Routines</span><p class="text-sm text-neutral-400 mt-1">Tareas programadas con un nombre sencillo (resumen de las 7 h, etc.).</p></div>
 </div>
 <div class="flex justify-start">
-<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-purple-500/20 border border-purple-500/30 text-purple-400 hover:bg-purple-500/30 transition-colors" data-inema-read-toggle="" type="button">
-<span aria-hidden="true" class="inema-ico-todo">○</span><span aria-hidden="true" class="inema-ico-done">●</span>
-<span class="inema-label-todo">Marcar como leído</span><span class="inema-label-done">Leído ✓</span>
+<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-purple-500/20 border border-purple-500/30 text-purple-400 hover:bg-purple-500/30 transition-colors" data-ARCKHÉ-read-toggle="" type="button">
+<span aria-hidden="true" class="ARCKHÉ-ico-todo">○</span><span aria-hidden="true" class="ARCKHÉ-ico-done">●</span>
+<span class="ARCKHÉ-label-todo">Marcar como leído</span><span class="ARCKHÉ-label-done">Leído ✓</span>
 </button>
 </div>
 </section>
 <!-- TOPICO 5 -->
-<section class="mb-16" data-inema-topic="modulo-3-5#topico-5" id="topico-5">
+<section class="mb-16" data-ARCKHÉ-topic="modulo-3-5#topico-5" id="topico-5">
 <div class="flex items-center space-x-4 mb-6">
 <span class="flex items-center justify-center w-12 h-12 rounded-full bg-purple-500/20 text-purple-400 font-bold text-xl flex-shrink-0">5</span>
 <h2 class="text-2xl font-bold">🛡️ Límites y seguridad del loop</h2>
 </div>
-<p class="text-neutral-300 mb-6 leading-relaxed" data-inema-block="m35-t5-p1">Un agente que actúa por su cuenta es poderoso, y por eso mismo necesita frenos. Sin límites, el ciclo puede girar para siempre (y costar una fortuna) o ejecutar una acción peligrosa sin que nadie se dé cuenta. Tres frenos resuelven la mayor parte de esto: un <strong class="text-purple-400">límite de iteraciones</strong>, <strong class="text-purple-400">gates de aprobación</strong> y un <strong class="text-purple-400">registro de auditoría</strong>.</p>
+<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHÉ-block="m35-t5-p1">Un agente que actúa por su cuenta es poderoso, y por eso mismo necesita frenos. Sin límites, el ciclo puede girar para siempre (y costar una fortuna) o ejecutar una acción peligrosa sin que nadie se dé cuenta. Tres frenos resuelven la mayor parte de esto: un <strong class="text-purple-400">límite de iteraciones</strong>, <strong class="text-purple-400">gates de aprobación</strong> y un <strong class="text-purple-400">registro de auditoría</strong>.</p>
 <div class="bg-primary/10 rounded-xl border border-primary/30 p-5 mb-6">
 <p class="text-sm text-neutral-300"><strong class="text-primary">¿Eres nuevo aquí?</strong> <strong>Límite (o tope) de iteraciones</strong> y un número máximo de vueltas que puede dar el loop antes de detenerse (p. ej., «como máximo 15»). <strong>Paso de aprobación</strong> y una solicitud de «¿confirmas?» antes de una acción arriesgada. <strong>Audit log</strong> y un diario que registra cada paso que dio el agente: una «memoria forense» para que luego revises qué hizo y por qué.</p>
 </div>
@@ -578,19 +578,19 @@
 <div class="bg-dark-800 rounded-lg border border-dark-600 p-4"><span class="text-purple-400 font-semibold text-sm">Prompt injection</span><p class="text-sm text-neutral-400 mt-1">Texto malicioso que intenta darle órdenes encubiertas al agente.</p></div>
 </div>
 <div class="flex justify-start">
-<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-purple-500/20 border border-purple-500/30 text-purple-400 hover:bg-purple-500/30 transition-colors" data-inema-read-toggle="" type="button">
-<span aria-hidden="true" class="inema-ico-todo">○</span><span aria-hidden="true" class="inema-ico-done">●</span>
-<span class="inema-label-todo">Marcar como leído</span><span class="inema-label-done">Leído ✓</span>
+<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-purple-500/20 border border-purple-500/30 text-purple-400 hover:bg-purple-500/30 transition-colors" data-ARCKHÉ-read-toggle="" type="button">
+<span aria-hidden="true" class="ARCKHÉ-ico-todo">○</span><span aria-hidden="true" class="ARCKHÉ-ico-done">●</span>
+<span class="ARCKHÉ-label-todo">Marcar como leído</span><span class="ARCKHÉ-label-done">Leído ✓</span>
 </button>
 </div>
 </section>
 <!-- TOPICO 6 -->
-<section class="mb-16" data-inema-topic="modulo-3-5#topico-6" id="topico-6">
+<section class="mb-16" data-ARCKHÉ-topic="modulo-3-5#topico-6" id="topico-6">
 <div class="flex items-center space-x-4 mb-6">
 <span class="flex items-center justify-center w-12 h-12 rounded-full bg-purple-500/20 text-purple-400 font-bold text-xl flex-shrink-0">6</span>
 <h2 class="text-2xl font-bold">🚀 Proactivo vs. reactivo: de asistente a aliado</h2>
 </div>
-<p class="text-neutral-300 mb-6 leading-relaxed" data-inema-block="m35-t6-p1">Une todo lo de este módulo —el loop, los subagentes, la cadencia— y llegarás al mayor salto de todos: Jarvis deja de ser <strong class="text-purple-400">reactivo</strong> (solo responde cuando lo llamas) y pasa a ser <strong class="text-purple-400">proactivo</strong> (te avisa <em>antes</em> de que se lo pidas). En vez de preguntar «¿hay algo importante en mi agenda hoy?», te escribe a las 7h: «tienes una reunión a las 10h y el informe vence mañana; ¿quieres que prepare un borrador?».</p>
+<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHÉ-block="m35-t6-p1">Une todo lo de este módulo —el loop, los subagentes, la cadencia— y llegarás al mayor salto de todos: Jarvis deja de ser <strong class="text-purple-400">reactivo</strong> (solo responde cuando lo llamas) y pasa a ser <strong class="text-purple-400">proactivo</strong> (te avisa <em>antes</em> de que se lo pidas). En vez de preguntar «¿hay algo importante en mi agenda hoy?», te escribe a las 7h: «tienes una reunión a las 10h y el informe vence mañana; ¿quieres que prepare un borrador?».</p>
 <div class="grid grid-cols-1 md:grid-cols-2 gap-6 mb-6">
 <div class="bg-dark-800 rounded-xl border border-dark-600 p-6">
 <h4 class="font-bold text-neutral-300 mb-4">😐 Reactivo (el asistente)</h4>
@@ -615,14 +615,14 @@
 <p class="text-neutral-400 text-xs">Cuidado con el equilibrio: un agente demasiado proactivo se vuelve molesto e interrumpe todo el tiempo. La buena proactividad es selectiva: avisa de lo importante y se queda quieto el resto del tiempo.</p>
 </div>
 <!-- CHECAGEM LEVE -->
-<div class="inema-check mt-8 bg-dark-800 border border-dark-600 rounded-xl p-6" data-inema-check="modulo-3-5#q1">
+<div class="ARCKHÉ-check mt-8 bg-dark-800 border border-dark-600 rounded-xl p-6" data-ARCKHÉ-check="modulo-3-5#q1">
 <p class="font-medium mb-4">Autoevaluación (opcional): ¿cuál es la mejor descripción de un subagente?</p>
-<div class="inema-check-options space-y-2">
-<button class="block w-full text-left px-4 py-2 rounded-lg bg-dark-700 border border-dark-600 hover:bg-dark-600 transition-colors text-sm" data-inema-check-option="0" type="button">Un segundo cerebro/modelo que vota junto con el principal para dar la mejor respuesta.</button>
-<button class="block w-full text-left px-4 py-2 rounded-lg bg-dark-700 border border-dark-600 hover:bg-dark-600 transition-colors text-sm" data-inema-check-option="1" type="button">Un agente auxiliar que hace la tarea pesada en su propia ventana de contexto y devuelve solo la respuesta destilada.</button>
-<button class="block w-full text-left px-4 py-2 rounded-lg bg-dark-700 border border-dark-600 hover:bg-dark-600 transition-colors text-sm" data-inema-check-option="2" type="button">Un planificador que hace que Jarvis actúe a las 7 de la mañana.</button>
+<div class="ARCKHÉ-check-options space-y-2">
+<button class="block w-full text-left px-4 py-2 rounded-lg bg-dark-700 border border-dark-600 hover:bg-dark-600 transition-colors text-sm" data-ARCKHÉ-check-option="0" type="button">Un segundo cerebro/modelo que vota junto con el principal para dar la mejor respuesta.</button>
+<button class="block w-full text-left px-4 py-2 rounded-lg bg-dark-700 border border-dark-600 hover:bg-dark-600 transition-colors text-sm" data-ARCKHÉ-check-option="1" type="button">Un agente auxiliar que hace la tarea pesada en su propia ventana de contexto y devuelve solo la respuesta destilada.</button>
+<button class="block w-full text-left px-4 py-2 rounded-lg bg-dark-700 border border-dark-600 hover:bg-dark-600 transition-colors text-sm" data-ARCKHÉ-check-option="2" type="button">Un planificador que hace que Jarvis actúe a las 7 de la mañana.</button>
 </div>
-<div aria-live="polite" class="mt-4 text-sm" data-inema-check-feedback="" role="status"></div>
+<div aria-live="polite" class="mt-4 text-sm" data-ARCKHÉ-check-feedback="" role="status"></div>
 </div>
 <h3 class="text-sm font-semibold text-neutral-400 uppercase tracking-wide mb-3 mt-8">Conceptos clave</h3>
 <div class="grid sm:grid-cols-2 gap-3 mb-6">
@@ -632,9 +632,9 @@
 <div class="bg-dark-800 rounded-lg border border-dark-600 p-4"><span class="text-purple-400 font-semibold text-sm">Proactividad selectiva</span><p class="text-sm text-neutral-400 mt-1">Avisarte de lo que importa y guardar silencio el resto del tiempo.</p></div>
 </div>
 <div class="flex justify-start mt-6">
-<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-purple-500/20 border border-purple-500/30 text-purple-400 hover:bg-purple-500/30 transition-colors" data-inema-read-toggle="" type="button">
-<span aria-hidden="true" class="inema-ico-todo">○</span><span aria-hidden="true" class="inema-ico-done">●</span>
-<span class="inema-label-todo">Marcar como leído</span><span class="inema-label-done">Leído ✓</span>
+<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-purple-500/20 border border-purple-500/30 text-purple-400 hover:bg-purple-500/30 transition-colors" data-ARCKHÉ-read-toggle="" type="button">
+<span aria-hidden="true" class="ARCKHÉ-ico-todo">○</span><span aria-hidden="true" class="ARCKHÉ-ico-done">●</span>
+<span class="ARCKHÉ-label-todo">Marcar como leído</span><span class="ARCKHÉ-label-done">Leído ✓</span>
 </button>
 </div>
 </section>
@@ -667,7 +667,7 @@
 <footer class="border-t border-dark-600 py-8 mt-8">
 <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 text-center text-neutral-500 text-sm space-y-2">
 <p>🤖 Jarvis — Tu sistema operativo de IA</p>
-<p>Curso abierto · <a class="text-sky-400 hover:text-sky-300" href="https://inema.club" rel="noopener" target="_blank">INEMA.CLUB</a> · 2026</p>
+<p>Curso abierto · <a class="text-sky-400 hover:text-sky-300" href="https://ARCKHÉ AI" rel="noopener" target="_blank">ARCKHÉ AI</a> · 2026</p>
 </div>
 </footer>
 <!-- Scripts nucleo v1 -->
@@ -684,7 +684,7 @@
       const tt=document.getElementById('theme-toggle'), di=document.getElementById('theme-toggle-dark-icon'), li=document.getElementById('theme-toggle-light-icon'), html=document.documentElement;
       function sync(){ if(html.classList.contains('dark')){ li.classList.remove('hidden'); di.classList.add('hidden'); } else { di.classList.remove('hidden'); li.classList.add('hidden'); } }
       sync();
-      if(tt) tt.addEventListener('click', ()=>{ html.classList.toggle('dark'); localStorage.setItem('theme', html.classList.contains('dark')?'dark':'light'); if(window.INEMA&&INEMA.setPref){ INEMA.setPref('theme', html.classList.contains('dark')?'inema-dark':'claro'); } sync(); });
+      if(tt) tt.addEventListener('click', ()=>{ html.classList.toggle('dark'); localStorage.setItem('theme', html.classList.contains('dark')?'dark':'light'); if(window.ARCKHÉ&&ARCKHÉ.setPref){ ARCKHÉ.setPref('theme', html.classList.contains('dark')?'ARCKHÉ-dark':'claro'); } sync(); });
     })();
     function openModal(id){ const m=document.getElementById(id); if(m){ m.classList.remove('hidden'); document.body.style.overflow='hidden'; } }
     function closeModal(){ document.querySelectorAll('.modal').forEach(m=>m.classList.add('hidden')); document.body.style.overflow='auto'; }
@@ -693,14 +693,14 @@
 <!-- Camada de aprendizagem -->
 <script src="../../../assets/learn.js"></script>
 <script>
-    if (window.INEMA && typeof window.INEMA.init === 'function') { window.INEMA.init(); }
+    if (window.ARCKHÉ && typeof window.ARCKHÉ.init === 'function') { window.ARCKHÉ.init(); }
     document.addEventListener('click', function(e){
-      var r = e.target.closest('[data-inema-resume]');
-      if (r && window.INEMA && INEMA.resume) { e.preventDefault(); INEMA.resume(); }
+      var r = e.target.closest('[data-ARCKHÉ-resume]');
+      if (r && window.ARCKHÉ && ARCKHÉ.resume) { e.preventDefault(); ARCKHÉ.resume(); }
     });
     document.addEventListener('DOMContentLoaded', function(){
-      if (window.INEMA && INEMA.registerCheck) {
-        INEMA.registerCheck('modulo-3-5#q1', {
+      if (window.ARCKHÉ && ARCKHÉ.registerCheck) {
+        ARCKHÉ.registerCheck('modulo-3-5#q1', {
           answer: 1,
           explain: {
             0: 'Esse e o mito do "conselho de modelos" — sub-agente nao e votacao de cerebros. Veremos isso no modulo 3-6.',

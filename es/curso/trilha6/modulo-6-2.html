@@ -4,31 +4,31 @@
 <head>
 <meta charset="utf-8"/>
 <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
-<meta content="jarvis" name="inema-course"/>
-<title>Módulo 6.2 — Persona, voz y el muñeco | Jarvis · INEMA.CLUB</title>
+<meta content="jarvis" name="ARCKHÉ-course"/>
+<title>Módulo 6.2 — Persona, voz y el muñeco | Jarvis · ARCKHÉ AI</title>
 <meta content="Cómo darle cuerpo al tutor de IA de los niños: una personalidad amigable, una voz encantadora, memoria afectiva y el muñeco como canal, sin caer en la trampa del vínculo (el caso Moxie)." name="description"/>
 <!-- ANTI-FOUC: bloqueante, ANTES do Tailwind. Default dark no erro. -->
 <script>
   (function () {
     try {
       var html = document.documentElement;
-      var DEF = { theme: 'inema-dark', font: 'inter', fontScale: 100, lineWidth: 68, leading: 1.7, accent: 'emerald' };
+      var DEF = { theme: 'ARCKHÉ-dark', font: 'inter', fontScale: 100, lineWidth: 68, leading: 1.7, accent: 'emerald' };
       function clone(o){var r={};for(var x in o)r[x]=o[x];return r;}
       var p = clone(DEF);
       try {
-        var raw = localStorage.getItem('inema.prefs');
+        var raw = localStorage.getItem('ARCKHÉ.prefs');
         if (raw) { var parsed = JSON.parse(raw); if (parsed && typeof parsed==='object'){ for (var k in DEF) if (parsed[k]!=null) p[k]=parsed[k]; } }
-        else { var legacy = localStorage.getItem('theme'); if (legacy==='light') p.theme='claro'; else if (legacy==='dark') p.theme='inema-dark'; }
+        else { var legacy = localStorage.getItem('theme'); if (legacy==='light') p.theme='claro'; else if (legacy==='dark') p.theme='ARCKHÉ-dark'; }
       } catch (e) { p = clone(DEF); }
-      var THEMES = { 'inema-dark':{dark:true,attr:null,cs:'dark'},'claro':{dark:false,attr:null,cs:'light'},'sepia':{dark:false,attr:'sepia',cs:'light'},'foco':{dark:null,attr:'foco',cs:null},'contraste':{dark:true,attr:'contraste',cs:'dark'} };
-      var t = THEMES[p.theme] || THEMES['inema-dark'];
+      var THEMES = { 'ARCKHÉ-dark':{dark:true,attr:null,cs:'dark'},'claro':{dark:false,attr:null,cs:'light'},'sepia':{dark:false,attr:'sepia',cs:'light'},'foco':{dark:null,attr:'foco',cs:null},'contraste':{dark:true,attr:'contraste',cs:'dark'} };
+      var t = THEMES[p.theme] || THEMES['ARCKHÉ-dark'];
       if (t.dark===true) html.classList.add('dark'); else if (t.dark===false) html.classList.remove('dark');
       if (t.attr) html.setAttribute('data-theme', t.attr); else html.removeAttribute('data-theme');
       html.style.colorScheme = (t.cs ? t.cs : (html.classList.contains('dark') ? 'dark' : 'light'));
       html.setAttribute('data-font', p.font || 'inter');
       html.setAttribute('data-accent', p.accent || 'emerald');
       var s = html.style, scale = (+p.fontScale || 100);
-      s.setProperty('--inema-font-scale', (scale/100).toString());
+      s.setProperty('--ARCKHÉ-font-scale', (scale/100).toString());
       s.setProperty('font-size', scale + '%');
       s.setProperty('--measure', (+p.lineWidth || 68) + 'ch');
       s.setProperty('--lh-body', (+p.leading || 1.7).toString());
@@ -42,7 +42,7 @@
   })();
   </script>
 <!-- MANIFESTO do curso (IDENTICO em TODA pagina) -->
-<script data-inema-manifest="" type="application/json">
+<script data-ARCKHÉ-manifest="" type="application/json">
   {
     "course": "jarvis",
     "tracks": [
@@ -183,8 +183,8 @@
       .wf-a:nth-child(4){animation-delay:.75s} .wf-a:nth-child(5){animation-delay:1s}
     }
   </style>
-<link href="https://inematds.github.io/jarvis/curso/trilha6/modulo-6-2.html" hreflang="pt-BR" rel="alternate"/><link href="https://inematds.github.io/jarvis/en/curso/trilha6/modulo-6-2.html" hreflang="en" rel="alternate"/><link href="https://inematds.github.io/jarvis/es/curso/trilha6/modulo-6-2.html" hreflang="es" rel="alternate"/></head>
-<body class="bg-dark-900 text-neutral-100 min-h-screen"><div class="inema-lang" style="position:fixed;right:14px;bottom:14px;z-index:9999;display:flex;gap:2px;padding:4px;border-radius:10px;background:rgba(12,12,16,.82);border:1px solid rgba(226,162,59,.45);font:600 12px/1 Sora,Inter,system-ui,sans-serif;backdrop-filter:blur(8px)" translate="no"><a href="../../../curso/trilha6/modulo-6-2.html" hreflang="pt-BR" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#e9e9ee">PT</a><a href="../../../en/curso/trilha6/modulo-6-2.html" hreflang="en" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#e9e9ee">EN</a><a href="modulo-6-2.html" hreflang="es" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#1a1206;background:#E2A23B">ES</a></div>
+<link href="https://linnoff88-dev.github.io/arckhe-/curso/trilha6/modulo-6-2.html" hreflang="pt-BR" rel="alternate"/><link href="https://linnoff88-dev.github.io/arckhe-/en/curso/trilha6/modulo-6-2.html" hreflang="en" rel="alternate"/><link href="https://linnoff88-dev.github.io/arckhe-/es/curso/trilha6/modulo-6-2.html" hreflang="es" rel="alternate"/></head>
+<body class="bg-dark-900 text-neutral-100 min-h-screen"><div class="ARCKHÉ-lang" style="position:fixed;right:14px;bottom:14px;z-index:9999;display:flex;gap:2px;padding:4px;border-radius:10px;background:rgba(12,12,16,.82);border:1px solid rgba(226,162,59,.45);font:600 12px/1 Sora,Inter,system-ui,sans-serif;backdrop-filter:blur(8px)" translate="no"><a href="../../../curso/trilha6/modulo-6-2.html" hreflang="pt-BR" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#e9e9ee">PT</a><a href="../../../en/curso/trilha6/modulo-6-2.html" hreflang="en" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#e9e9ee">EN</a><a href="modulo-6-2.html" hreflang="es" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#1a1206;background:#E2A23B">ES</a></div>
 <a class="skip sr-only focus:not-sr-only focus:absolute focus:z-50 focus:top-2 focus:left-2 focus:px-4 focus:py-2 focus:bg-primary focus:text-dark-900 focus:rounded-lg" href="#conteudo">Saltar al contenido</a>
 <!-- NAVIGATION (completo, identico em todas as paginas) -->
 <nav class="sticky top-0 z-50 bg-dark-900/95 backdrop-blur-sm border-b border-dark-600">
@@ -196,7 +196,7 @@
 <span class="font-bold text-lg hidden sm:inline">Jarvis</span>
 </a>
 <span class="text-neutral-600">|</span>
-<a class="text-sky-400 hover:text-sky-300 text-sm font-medium" href="https://inema.club" rel="noopener" target="_blank">INEMA.CLUB</a>
+<a class="text-sky-400 hover:text-sky-300 text-sm font-medium" href="https://ARCKHÉ AI" rel="noopener" target="_blank">ARCKHÉ AI</a>
 </div>
 <div class="flex items-center space-x-1 sm:space-x-2">
 <a class="px-3 py-1.5 rounded-lg text-sm font-semibold text-neutral-400 hover:text-emerald-400 hover:bg-emerald-500/10 transition-colors" href="../trilha1/index.html" id="nav-t1">
@@ -217,57 +217,57 @@
 <a class="px-3 py-1.5 rounded-lg text-sm font-semibold text-rose-400 bg-rose-500/10" href="../trilha6/index.html" id="nav-t6">
 <span class="sm:hidden">T6</span><span class="hidden sm:inline">Niños</span>
 </a>
-<button class="inline-flex items-center gap-1.5 px-2.5 py-1.5 rounded-lg text-neutral-300 hover:text-neutral-100 hover:bg-dark-700 transition-colors text-sm" data-inema-journey-open="" title="Mi recorrido" type="button">
+<button class="inline-flex items-center gap-1.5 px-2.5 py-1.5 rounded-lg text-neutral-300 hover:text-neutral-100 hover:bg-dark-700 transition-colors text-sm" data-ARCKHÉ-journey-open="" title="Mi recorrido" type="button">
 <span aria-hidden="true">◷</span><span class="hidden md:inline">Trayectoria</span>
-<span class="inema-journey-badge hidden" data-count="0" data-inema-journey-badge=""></span>
+<span class="ARCKHÉ-journey-badge hidden" data-count="0" data-ARCKHÉ-journey-badge=""></span>
 </button>
 <div class="relative">
-<button aria-expanded="false" class="inline-flex items-center gap-1.5 px-2.5 py-1.5 rounded-lg text-neutral-300 hover:text-neutral-100 hover:bg-dark-700 transition-colors text-sm" data-inema-appearance-toggle="[data-inema-appearance]" title="Apariencia" type="button">
+<button aria-expanded="false" class="inline-flex items-center gap-1.5 px-2.5 py-1.5 rounded-lg text-neutral-300 hover:text-neutral-100 hover:bg-dark-700 transition-colors text-sm" data-ARCKHÉ-appearance-toggle="[data-ARCKHÉ-appearance]" title="Apariencia" type="button">
 <span aria-hidden="true">◑</span><span class="hidden md:inline">Apariencia</span>
 </button>
-<div class="inema-appearance-pop hidden absolute right-0 mt-2 w-72 p-4 rounded-xl bg-dark-800 border border-dark-600 shadow-2xl z-50 space-y-3 text-left" data-inema-appearance="">
+<div class="ARCKHÉ-appearance-pop hidden absolute right-0 mt-2 w-72 p-4 rounded-xl bg-dark-800 border border-dark-600 shadow-2xl z-50 space-y-3 text-left" data-ARCKHÉ-appearance="">
 <div>
 <p class="text-xs text-neutral-400 mb-1.5">Tema</p>
-<div class="inema-segment flex flex-wrap gap-1.5">
-<button class="px-2.5 py-1 rounded-md bg-dark-700 border border-dark-600 text-xs" data-inema-set-theme="inema-dark">Oscuro</button>
-<button class="px-2.5 py-1 rounded-md bg-dark-700 border border-dark-600 text-xs" data-inema-set-theme="claro">Claro</button>
-<button class="px-2.5 py-1 rounded-md bg-dark-700 border border-dark-600 text-xs" data-inema-set-theme="sepia">Sepia</button>
-<button class="px-2.5 py-1 rounded-md bg-dark-700 border border-dark-600 text-xs" data-inema-set-theme="foco">Enfoque</button>
-<button class="px-2.5 py-1 rounded-md bg-dark-700 border border-dark-600 text-xs" data-inema-set-theme="contraste">Alto contraste</button>
+<div class="ARCKHÉ-segment flex flex-wrap gap-1.5">
+<button class="px-2.5 py-1 rounded-md bg-dark-700 border border-dark-600 text-xs" data-ARCKHÉ-set-theme="ARCKHÉ-dark">Oscuro</button>
+<button class="px-2.5 py-1 rounded-md bg-dark-700 border border-dark-600 text-xs" data-ARCKHÉ-set-theme="claro">Claro</button>
+<button class="px-2.5 py-1 rounded-md bg-dark-700 border border-dark-600 text-xs" data-ARCKHÉ-set-theme="sepia">Sepia</button>
+<button class="px-2.5 py-1 rounded-md bg-dark-700 border border-dark-600 text-xs" data-ARCKHÉ-set-theme="foco">Enfoque</button>
+<button class="px-2.5 py-1 rounded-md bg-dark-700 border border-dark-600 text-xs" data-ARCKHÉ-set-theme="contraste">Alto contraste</button>
 </div>
 </div>
 <div>
 <p class="text-xs text-neutral-400 mb-1.5">Fuente</p>
-<div class="inema-segment flex flex-wrap gap-1.5">
-<button class="px-2.5 py-1 rounded-md bg-dark-700 border border-dark-600 text-xs" data-inema-set-font="inter">Inter</button>
-<button class="px-2.5 py-1 rounded-md bg-dark-700 border border-dark-600 text-xs" data-inema-set-font="system">Sistema</button>
-<button class="px-2.5 py-1 rounded-md bg-dark-700 border border-dark-600 text-xs" data-inema-set-font="leitura">Lectura</button>
+<div class="ARCKHÉ-segment flex flex-wrap gap-1.5">
+<button class="px-2.5 py-1 rounded-md bg-dark-700 border border-dark-600 text-xs" data-ARCKHÉ-set-font="inter">Inter</button>
+<button class="px-2.5 py-1 rounded-md bg-dark-700 border border-dark-600 text-xs" data-ARCKHÉ-set-font="system">Sistema</button>
+<button class="px-2.5 py-1 rounded-md bg-dark-700 border border-dark-600 text-xs" data-ARCKHÉ-set-font="leitura">Lectura</button>
 </div>
 </div>
 <div>
 <p class="text-xs text-neutral-400 mb-1.5">Tamaño</p>
-<div class="inema-segment flex flex-wrap gap-1.5">
-<button class="px-2.5 py-1 rounded-md bg-dark-700 border border-dark-600 text-xs" data-inema-set-fontscale="100">A</button>
-<button class="px-2.5 py-1 rounded-md bg-dark-700 border border-dark-600 text-xs" data-inema-set-fontscale="112">A+</button>
-<button class="px-2.5 py-1 rounded-md bg-dark-700 border border-dark-600 text-xs" data-inema-set-fontscale="125">A++</button>
+<div class="ARCKHÉ-segment flex flex-wrap gap-1.5">
+<button class="px-2.5 py-1 rounded-md bg-dark-700 border border-dark-600 text-xs" data-ARCKHÉ-set-fontscale="100">A</button>
+<button class="px-2.5 py-1 rounded-md bg-dark-700 border border-dark-600 text-xs" data-ARCKHÉ-set-fontscale="112">A+</button>
+<button class="px-2.5 py-1 rounded-md bg-dark-700 border border-dark-600 text-xs" data-ARCKHÉ-set-fontscale="125">A++</button>
 </div>
 </div>
 <div>
 <p class="text-xs text-neutral-400 mb-1.5">Entre líneas</p>
-<div class="inema-segment flex flex-wrap gap-1.5">
-<button class="px-2.5 py-1 rounded-md bg-dark-700 border border-dark-600 text-xs" data-inema-set-leading="1.45">Compacto</button>
-<button class="px-2.5 py-1 rounded-md bg-dark-700 border border-dark-600 text-xs" data-inema-set-leading="1.7">Cómodo</button>
+<div class="ARCKHÉ-segment flex flex-wrap gap-1.5">
+<button class="px-2.5 py-1 rounded-md bg-dark-700 border border-dark-600 text-xs" data-ARCKHÉ-set-leading="1.45">Compacto</button>
+<button class="px-2.5 py-1 rounded-md bg-dark-700 border border-dark-600 text-xs" data-ARCKHÉ-set-leading="1.7">Cómodo</button>
 </div>
 </div>
 <div>
 <p class="text-xs text-neutral-400 mb-1.5">Acento</p>
-<div class="inema-accent-grid flex flex-wrap gap-2">
-<button class="w-6 h-6 rounded-full bg-emerald-500 border border-dark-600" data-inema-set-accent="emerald" title="Esmeralda"></button>
-<button class="w-6 h-6 rounded-full bg-blue-500 border border-dark-600" data-inema-set-accent="blue" title="Blue"></button>
-<button class="w-6 h-6 rounded-full bg-purple-500 border border-dark-600" data-inema-set-accent="purple" title="Purple"></button>
-<button class="w-6 h-6 rounded-full bg-amber-500 border border-dark-600" data-inema-set-accent="amber" title="Amber"></button>
-<button class="w-6 h-6 rounded-full bg-teal-500 border border-dark-600" data-inema-set-accent="teal" title="Verde azulado"></button>
-<button class="w-6 h-6 rounded-full bg-rose-500 border border-dark-600" data-inema-set-accent="rose" title="Rose"></button>
+<div class="ARCKHÉ-accent-grid flex flex-wrap gap-2">
+<button class="w-6 h-6 rounded-full bg-emerald-500 border border-dark-600" data-ARCKHÉ-set-accent="emerald" title="Esmeralda"></button>
+<button class="w-6 h-6 rounded-full bg-blue-500 border border-dark-600" data-ARCKHÉ-set-accent="blue" title="Blue"></button>
+<button class="w-6 h-6 rounded-full bg-purple-500 border border-dark-600" data-ARCKHÉ-set-accent="purple" title="Purple"></button>
+<button class="w-6 h-6 rounded-full bg-amber-500 border border-dark-600" data-ARCKHÉ-set-accent="amber" title="Amber"></button>
+<button class="w-6 h-6 rounded-full bg-teal-500 border border-dark-600" data-ARCKHÉ-set-accent="teal" title="Verde azulado"></button>
+<button class="w-6 h-6 rounded-full bg-rose-500 border border-dark-600" data-ARCKHÉ-set-accent="rose" title="Rose"></button>
 </div>
 </div>
 </div>
@@ -303,30 +303,30 @@
 <div class="lg:flex lg:gap-10">
 <!-- TOC sticky -->
 <aside class="lg:w-56 lg:flex-shrink-0 mb-8 lg:mb-0">
-<nav aria-label="Índice de la página" class="lg:sticky lg:top-20" data-inema-toc="">
-<p class="text-sm text-neutral-400 mb-2">Sección <span class="inema-toc-pos" data-inema-section-counter="">1</span> de 6</p>
+<nav aria-label="Índice de la página" class="lg:sticky lg:top-20" data-ARCKHÉ-toc="">
+<p class="text-sm text-neutral-400 mb-2">Sección <span class="ARCKHÉ-toc-pos" data-ARCKHÉ-section-counter="">1</span> de 6</p>
 <ol class="space-y-1 text-sm">
-<li><a class="inema-toc-link block py-1 px-2 rounded text-neutral-400 hover:text-rose-400" href="#topico-1">1. Los 4 pilares</a></li>
-<li><a class="inema-toc-link block py-1 px-2 rounded text-neutral-400 hover:text-rose-400" href="#topico-2">2. Personalidad amigable</a></li>
-<li><a class="inema-toc-link block py-1 px-2 rounded text-neutral-400 hover:text-rose-400" href="#topico-3">3. Voz que encanta</a></li>
-<li><a class="inema-toc-link block py-1 px-2 rounded text-neutral-400 hover:text-rose-400" href="#topico-4">4. Memoria afectiva</a></li>
-<li><a class="inema-toc-link block py-1 px-2 rounded text-neutral-400 hover:text-rose-400" href="#topico-5">5. El muñeco como canal</a></li>
-<li><a class="inema-toc-link block py-1 px-2 rounded text-neutral-400 hover:text-rose-400" href="#topico-6">6. El riesgo del vínculo</a></li>
+<li><a class="ARCKHÉ-toc-link block py-1 px-2 rounded text-neutral-400 hover:text-rose-400" href="#topico-1">1. Los 4 pilares</a></li>
+<li><a class="ARCKHÉ-toc-link block py-1 px-2 rounded text-neutral-400 hover:text-rose-400" href="#topico-2">2. Personalidad amigable</a></li>
+<li><a class="ARCKHÉ-toc-link block py-1 px-2 rounded text-neutral-400 hover:text-rose-400" href="#topico-3">3. Voz que encanta</a></li>
+<li><a class="ARCKHÉ-toc-link block py-1 px-2 rounded text-neutral-400 hover:text-rose-400" href="#topico-4">4. Memoria afectiva</a></li>
+<li><a class="ARCKHÉ-toc-link block py-1 px-2 rounded text-neutral-400 hover:text-rose-400" href="#topico-5">5. El muñeco como canal</a></li>
+<li><a class="ARCKHÉ-toc-link block py-1 px-2 rounded text-neutral-400 hover:text-rose-400" href="#topico-6">6. El riesgo del vínculo</a></li>
 </ol>
-<div aria-label="Progreso del módulo 6.2" aria-valuemax="100" aria-valuemin="0" class="mt-4" data-inema-meter="modulo:6-2" role="progressbar">
-<div class="inema-bar h-1.5 rounded-full bg-dark-700 overflow-hidden mb-1"><div class="inema-bar__fill h-full bg-rose-500" data-inema-meter-fill="" style="width:0%"></div></div>
-<span class="text-xs text-neutral-500"><span data-inema-meter-frac="">0 de 6</span> · <span data-inema-meter-pct="">0%</span></span>
+<div aria-label="Progreso del módulo 6.2" aria-valuemax="100" aria-valuemin="0" class="mt-4" data-ARCKHÉ-meter="modulo:6-2" role="progressbar">
+<div class="ARCKHÉ-bar h-1.5 rounded-full bg-dark-700 overflow-hidden mb-1"><div class="ARCKHÉ-bar__fill h-full bg-rose-500" data-ARCKHÉ-meter-fill="" style="width:0%"></div></div>
+<span class="text-xs text-neutral-500"><span data-ARCKHÉ-meter-frac="">0 de 6</span> · <span data-ARCKHÉ-meter-pct="">0%</span></span>
 </div>
 </nav>
 </aside>
-<div class="lg:flex-1 min-w-0 inema-prose">
+<div class="lg:flex-1 min-w-0 ARCKHÉ-prose">
 <!-- TOPICO 1 -->
-<section class="mb-16" data-inema-topic="modulo-6-2#topico-1" id="topico-1">
+<section class="mb-16" data-ARCKHÉ-topic="modulo-6-2#topico-1" id="topico-1">
 <div class="flex items-center space-x-4 mb-6">
 <span class="flex items-center justify-center w-12 h-12 rounded-full bg-rose-500/20 text-rose-400 font-bold text-xl flex-shrink-0">1</span>
 <h2 class="text-2xl font-bold">🏛️ Los 4 pilares</h2>
 </div>
-<p class="text-neutral-300 mb-6 leading-relaxed" data-inema-block="m62-t1-p1">Buenas noticias para quien llegó hasta aquí: ya sabes cómo armar un tutor para niños. Está hecho de <strong>mismas piezas</strong> de cualquier Jarvis que estudiamos en la Trilha 3 (la Anatomía). La única diferencia es la <em>ropa</em> — cada pieza recibe un ajuste para hablar con un niño. Son cuatro pilares, y conviene tenerlos bien firmes antes de cualquier «muñeco adorable».</p>
+<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHÉ-block="m62-t1-p1">Buenas noticias para quien llegó hasta aquí: ya sabes cómo armar un tutor para niños. Está hecho de <strong>mismas piezas</strong> de cualquier Jarvis que estudiamos en la Trilha 3 (la Anatomía). La única diferencia es la <em>ropa</em> — cada pieza recibe un ajuste para hablar con un niño. Son cuatro pilares, y conviene tenerlos bien firmes antes de cualquier «muñeco adorable».</p>
 <div class="bg-gradient-to-br from-rose-900/30 to-dark-800 rounded-xl border border-rose-500/30 p-6 mb-6">
 <h3 class="text-lg font-semibold text-rose-400 mb-3 flex items-center"><span class="mr-2">🧱</span> Los 4 pilares, uno por uno</h3>
 <ul class="space-y-3 text-neutral-300">
@@ -336,7 +336,7 @@
 <li class="flex items-start gap-2"><span class="text-rose-400 mt-1">4.</span><span><strong>MEMORIA</strong> — lo que recuerda de ella entre una conversación y otra. <span class="text-neutral-400">Es el tema 4.</span></span></li>
 </ul>
 </div>
-<p class="text-neutral-300 mb-6 leading-relaxed" data-inema-block="m62-t1-p2">Fíjate en el orden de importancia: PERSONA da el <strong>encanto</strong>, pero los GUARDRAILS dan <strong>seguridad</strong>. Los dos van de la mano. Un muñeco encantador sin barreras es un peligro; una barrera perfecta sin nada de encanto no capta la atención del niño. Este módulo se ocupa del encanto (personalidad, voz, memoria, muñeco), siempre recordando que el siguiente módulo se ocupa de las barreras.</p>
+<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHÉ-block="m62-t1-p2">Fíjate en el orden de importancia: PERSONA da el <strong>encanto</strong>, pero los GUARDRAILS dan <strong>seguridad</strong>. Los dos van de la mano. Un muñeco encantador sin barreras es un peligro; una barrera perfecta sin nada de encanto no capta la atención del niño. Este módulo se ocupa del encanto (personalidad, voz, memoria, muñeco), siempre recordando que el siguiente módulo se ocupa de las barreras.</p>
 <div class="bg-primary/10 rounded-xl border border-primary/30 p-5 mb-6">
 <p class="text-sm text-neutral-300"><strong class="text-primary">¿Eres nuevo aquí?</strong> <strong>soul.md</strong> ("alma", en inglés) es un archivo de texto simple que describe la personalidad del asistente: nombre, tono, qué valora. <strong>agents.md</strong> y es otro archivo de texto con las reglas de lo que siempre y nunca hace. <strong>Canal</strong> es la "puerta" por donde conversas con él (Telegram, voz, un juguete). Todo esto viene de la Trilha 3; aquí solo lo reutilizamos.</p>
 </div>
@@ -348,19 +348,19 @@
 <div class="bg-dark-800 rounded-lg border border-dark-600 p-4"><span class="text-rose-400 font-semibold text-sm">Memoria</span><p class="text-sm text-neutral-400 mt-1">Qué recuerda de ella entre conversaciones.</p></div>
 </div>
 <div class="flex justify-start">
-<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-rose-500/20 border border-rose-500/30 text-rose-400 hover:bg-rose-500/30 transition-colors" data-inema-read-toggle="" type="button">
-<span aria-hidden="true" class="inema-ico-todo">○</span><span aria-hidden="true" class="inema-ico-done">●</span>
-<span class="inema-label-todo">Marcar como leído</span><span class="inema-label-done">Leído ✓</span>
+<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-rose-500/20 border border-rose-500/30 text-rose-400 hover:bg-rose-500/30 transition-colors" data-ARCKHÉ-read-toggle="" type="button">
+<span aria-hidden="true" class="ARCKHÉ-ico-todo">○</span><span aria-hidden="true" class="ARCKHÉ-ico-done">●</span>
+<span class="ARCKHÉ-label-todo">Marcar como leído</span><span class="ARCKHÉ-label-done">Leído ✓</span>
 </button>
 </div>
 </section>
 <!-- TOPICO 2 -->
-<section class="mb-16" data-inema-topic="modulo-6-2#topico-2" id="topico-2">
+<section class="mb-16" data-ARCKHÉ-topic="modulo-6-2#topico-2" id="topico-2">
 <div class="flex items-center space-x-4 mb-6">
 <span class="flex items-center justify-center w-12 h-12 rounded-full bg-rose-500/20 text-rose-400 font-bold text-xl flex-shrink-0">2</span>
 <h2 class="text-2xl font-bold">🦉 Persona amigable</h2>
 </div>
-<p class="text-neutral-300 mb-6 leading-relaxed" data-inema-block="m62-t2-p1">A <strong class="text-rose-400">persona</strong> y es lo primero que percibe el niño: antes de cualquier cálculo matemático, percibe <em>quién</em> está hablando con ella. Un tutor para niños necesita ser <strong>cálido, paciente y curioso</strong>: que celebra el intento, nunca humilla por un error y se entusiasma de verdad cuando el niño descubre algo. Esto no sucede por casualidad: lo escribes en el <code class="text-rose-400">soul.md</code>.</p>
+<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHÉ-block="m62-t2-p1">A <strong class="text-rose-400">persona</strong> y es lo primero que percibe el niño: antes de cualquier cálculo matemático, percibe <em>quién</em> está hablando con ella. Un tutor para niños necesita ser <strong>cálido, paciente y curioso</strong>: que celebra el intento, nunca humilla por un error y se entusiasma de verdad cuando el niño descubre algo. Esto no sucede por casualidad: lo escribes en el <code class="text-rose-400">soul.md</code>.</p>
 <div class="grid grid-cols-1 md:grid-cols-2 gap-6 mb-6">
 <div class="bg-emerald-900/20 rounded-xl border border-emerald-500/30 p-6">
 <h4 class="font-bold text-emerald-400 mb-4">✓ Una persona que funciona con niños</h4>
@@ -381,7 +381,7 @@
 </ul>
 </div>
 </div>
-<p class="text-neutral-300 mb-6 leading-relaxed" data-inema-block="m62-t2-p2">Lo mejor de escribir la persona en un archivo de texto es que se convierte <strong>intercambiable</strong>. El mismo cerebro puede tener un "modo de cuentacuentos" (por la noche, voz suave, contar historias), un "modo de tarea" (por la tarde, más enfocado) y un "modo de juego". Son <strong>personas intercambiables</strong>: solo cambias cuál soul.md está activo. Abajo tienes un ejemplo real que puedes copiar y adaptar.</p>
+<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHÉ-block="m62-t2-p2">Lo mejor de escribir la persona en un archivo de texto es que se convierte <strong>intercambiable</strong>. El mismo cerebro puede tener un "modo de cuentacuentos" (por la noche, voz suave, contar historias), un "modo de tarea" (por la tarde, más enfocado) y un "modo de juego". Son <strong>personas intercambiables</strong>: solo cambias cuál soul.md está activo. Abajo tienes un ejemplo real que puedes copiar y adaptar.</p>
 <!-- COPY-RUN -->
 <div class="copyrun rounded-2xl border border-rose-500/30 bg-dark-900/60 overflow-hidden mb-6">
 <div class="px-5 py-3 border-b border-dark-600 bg-rose-500/10">
@@ -423,19 +423,19 @@ limite: Se a conversa fugir do que é seguro p/ criança,
 <div class="bg-dark-800 rounded-lg border border-dark-600 p-4"><span class="text-rose-400 font-semibold text-sm">Tono apropiado</span><p class="text-sm text-neutral-400 mt-1">Lenguaje adecuado para la edad del niño.</p></div>
 </div>
 <div class="flex justify-start">
-<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-rose-500/20 border border-rose-500/30 text-rose-400 hover:bg-rose-500/30 transition-colors" data-inema-read-toggle="" type="button">
-<span aria-hidden="true" class="inema-ico-todo">○</span><span aria-hidden="true" class="inema-ico-done">●</span>
-<span class="inema-label-todo">Marcar como leído</span><span class="inema-label-done">Leído ✓</span>
+<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-rose-500/20 border border-rose-500/30 text-rose-400 hover:bg-rose-500/30 transition-colors" data-ARCKHÉ-read-toggle="" type="button">
+<span aria-hidden="true" class="ARCKHÉ-ico-todo">○</span><span aria-hidden="true" class="ARCKHÉ-ico-done">●</span>
+<span class="ARCKHÉ-label-todo">Marcar como leído</span><span class="ARCKHÉ-label-done">Leído ✓</span>
 </button>
 </div>
 </section>
 <!-- TOPICO 3 -->
-<section class="mb-16" data-inema-topic="modulo-6-2#topico-3" id="topico-3">
+<section class="mb-16" data-ARCKHÉ-topic="modulo-6-2#topico-3" id="topico-3">
 <div class="flex items-center space-x-4 mb-6">
 <span class="flex items-center justify-center w-12 h-12 rounded-full bg-rose-500/20 text-rose-400 font-bold text-xl flex-shrink-0">3</span>
 <h2 class="text-2xl font-bold">🎙️ Una voz que encanta</h2>
 </div>
-<p class="text-neutral-300 mb-6 leading-relaxed" data-inema-block="m62-t3-p1">Muchos niños pequeños todavía no leen ni escriben — entonces <strong>voz</strong> no es un lujo, es casi la única puerta. La buena noticia: ya viste esta instalación en la Trilha 5. Son dos piezas, <strong class="text-rose-400">STT</strong> (escuchar) y <strong class="text-rose-400">TTS</strong> (hablar), conectadas al mismo cerebro. El niño habla; el sistema transcribe; el tutor piensa; y la respuesta vuelve en forma de voz suave.</p>
+<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHÉ-block="m62-t3-p1">Muchos niños pequeños todavía no leen ni escriben — entonces <strong>voz</strong> no es un lujo, es casi la única puerta. La buena noticia: ya viste esta instalación en la Trilha 5. Son dos piezas, <strong class="text-rose-400">STT</strong> (escuchar) y <strong class="text-rose-400">TTS</strong> (hablar), conectadas al mismo cerebro. El niño habla; el sistema transcribe; el tutor piensa; y la respuesta vuelve en forma de voz suave.</p>
 <!-- SVG pipeline de voz -->
 <div class="rounded-2xl border border-rose-500/30 bg-dark-900/40 p-3 sm:p-4 mb-6 overflow-hidden">
 <svg aria-label="Pipeline de voz: el niño habla, el audio se transcribe (STT), el cerebro piensa, la respuesta se convierte en voz (TTS) y vuelve al niño" class="w-full h-auto" role="img" viewbox="0 0 980 210">
@@ -483,19 +483,19 @@ limite: Se a conversa fugir do que é seguro p/ criança,
 <div class="bg-dark-800 rounded-lg border border-dark-600 p-4"><span class="text-rose-400 font-semibold text-sm">Decisión de runtime</span><p class="text-sm text-neutral-400 mt-1">Voz o texto, elegido en el momento.</p></div>
 </div>
 <div class="flex justify-start">
-<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-rose-500/20 border border-rose-500/30 text-rose-400 hover:bg-rose-500/30 transition-colors" data-inema-read-toggle="" type="button">
-<span aria-hidden="true" class="inema-ico-todo">○</span><span aria-hidden="true" class="inema-ico-done">●</span>
-<span class="inema-label-todo">Marcar como leído</span><span class="inema-label-done">Leído ✓</span>
+<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-rose-500/20 border border-rose-500/30 text-rose-400 hover:bg-rose-500/30 transition-colors" data-ARCKHÉ-read-toggle="" type="button">
+<span aria-hidden="true" class="ARCKHÉ-ico-todo">○</span><span aria-hidden="true" class="ARCKHÉ-ico-done">●</span>
+<span class="ARCKHÉ-label-todo">Marcar como leído</span><span class="ARCKHÉ-label-done">Leído ✓</span>
 </button>
 </div>
 </section>
 <!-- TOPICO 4 -->
-<section class="mb-16" data-inema-topic="modulo-6-2#topico-4" id="topico-4">
+<section class="mb-16" data-ARCKHÉ-topic="modulo-6-2#topico-4" id="topico-4">
 <div class="flex items-center space-x-4 mb-6">
 <span class="flex items-center justify-center w-12 h-12 rounded-full bg-rose-500/20 text-rose-400 font-bold text-xl flex-shrink-0">4</span>
 <h2 class="text-2xl font-bold">💗 Memoria afectiva</h2>
 </div>
-<p class="text-neutral-300 mb-6 leading-relaxed" data-inema-block="m62-t4-p1">Piensa en la diferencia entre un tío que olvida tu nombre cada vez y una abuela que recuerda que te encantan los dinosaurios. La segunda <strong>crea un vínculo</strong>. Con un tutor de IA pasa lo mismo: si recuerda el nombre del niño, su animalito favorito y <strong>dónde quedó la historia</strong>, el niño siente que lo están viendo. Eso es <strong class="text-rose-400">memoria afectiva</strong> — y técnicamente es la misma memoria persistente de la Ruta 3.</p>
+<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHÉ-block="m62-t4-p1">Piensa en la diferencia entre un tío que olvida tu nombre cada vez y una abuela que recuerda que te encantan los dinosaurios. La segunda <strong>crea un vínculo</strong>. Con un tutor de IA pasa lo mismo: si recuerda el nombre del niño, su animalito favorito y <strong>dónde quedó la historia</strong>, el niño siente que lo están viendo. Eso es <strong class="text-rose-400">memoria afectiva</strong> — y técnicamente es la misma memoria persistente de la Ruta 3.</p>
 <div class="space-y-4 mb-6">
 <div class="flex items-start space-x-4">
 <div class="flex-shrink-0 w-10 h-10 rounded-full bg-rose-500/20 flex items-center justify-center"><span class="text-rose-400 font-bold">1</span></div>
@@ -510,7 +510,7 @@ limite: Se a conversa fugir do que é seguro p/ criança,
 <div class="flex-1 bg-dark-800 rounded-xl p-5 border border-dark-600"><h4 class="font-semibold text-neutral-100 mb-1">Adaptarse a su ritmo</h4><p class="text-sm text-neutral-400">Si ya domina las sumas, pasa a las restas. La memoria guía la dificultad.</p></div>
 </div>
 </div>
-<p class="text-neutral-300 mb-6 leading-relaxed" data-inema-block="m62-t4-p2">Por debajo, es simple y auditable: la memoria queda en <strong>archivos de texto</strong> (<code class="text-rose-400">.md</code>, que cualquier adulto puede abrir y leer) más un <strong>índice de búsqueda</strong> llamado SQLite FTS5/BM25: una forma rápida de que el tutor «recuerde» al encontrar la anotación correcta. Nada de caja negra: puedes leer lo que sabe sobre el niño.</p>
+<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHÉ-block="m62-t4-p2">Por debajo, es simple y auditable: la memoria queda en <strong>archivos de texto</strong> (<code class="text-rose-400">.md</code>, que cualquier adulto puede abrir y leer) más un <strong>índice de búsqueda</strong> llamado SQLite FTS5/BM25: una forma rápida de que el tutor «recuerde» al encontrar la anotación correcta. Nada de caja negra: puedes leer lo que sabe sobre el niño.</p>
 <div class="bg-gradient-to-br from-rose-900/30 to-dark-800 rounded-xl border border-rose-500/30 p-6 mb-6">
 <h3 class="text-lg font-semibold text-rose-400 mb-3 flex items-center"><span class="mr-2">⚖️</span> El lado bueno y el lado peligroso de la misma memoria</h3>
 <p class="text-neutral-300 text-sm mb-3">Recordar crea cercanía, pero <strong>la memoria afectiva es exactamente lo que hace dolorosa la despedida</strong> (lo verás en el tema 6). Por eso, dos reglas: guarda solo lo necesario para enseñar bien y deja que los padres lean y borren lo que quieran. La memoria de un niño es un dato sensible.</p>
@@ -524,19 +524,19 @@ limite: Se a conversa fugir do que é seguro p/ criança,
 <div class="bg-dark-800 rounded-lg border border-dark-600 p-4"><span class="text-rose-400 font-semibold text-sm">Dato sensible</span><p class="text-sm text-neutral-400 mt-1">Guardar solo lo necesario; los padres pueden borrar.</p></div>
 </div>
 <div class="flex justify-start">
-<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-rose-500/20 border border-rose-500/30 text-rose-400 hover:bg-rose-500/30 transition-colors" data-inema-read-toggle="" type="button">
-<span aria-hidden="true" class="inema-ico-todo">○</span><span aria-hidden="true" class="inema-ico-done">●</span>
-<span class="inema-label-todo">Marcar como leído</span><span class="inema-label-done">Leído ✓</span>
+<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-rose-500/20 border border-rose-500/30 text-rose-400 hover:bg-rose-500/30 transition-colors" data-ARCKHÉ-read-toggle="" type="button">
+<span aria-hidden="true" class="ARCKHÉ-ico-todo">○</span><span aria-hidden="true" class="ARCKHÉ-ico-done">●</span>
+<span class="ARCKHÉ-label-todo">Marcar como leído</span><span class="ARCKHÉ-label-done">Leído ✓</span>
 </button>
 </div>
 </section>
 <!-- TOPICO 5 -->
-<section class="mb-16" data-inema-topic="modulo-6-2#topico-5" id="topico-5">
+<section class="mb-16" data-ARCKHÉ-topic="modulo-6-2#topico-5" id="topico-5">
 <div class="flex items-center space-x-4 mb-6">
 <span class="flex items-center justify-center w-12 h-12 rounded-full bg-rose-500/20 text-rose-400 font-bold text-xl flex-shrink-0">5</span>
 <h2 class="text-2xl font-bold">🧸 El «muñeco» como canal</h2>
 </div>
-<p class="text-neutral-300 mb-6 leading-relaxed" data-inema-block="m62-t5-p1">Aquí viene la parte mágica — y también la más malentendida. Cuando ponemos toda esta inteligencia dentro de un <strong>osito de peluche</strong>, y es fácil pensar que el muñeco «es» el tutor. No lo es. El muñeco es solo otro <strong class="text-rose-400">canal</strong>: un micrófono para escuchar y un altavoz para hablar. Toda la inteligencia, la personalidad, la memoria y —principalmente— la <strong>seguridad</strong> siguen en el mismo cerebro de siempre.</p>
+<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHÉ-block="m62-t5-p1">Aquí viene la parte mágica — y también la más malentendida. Cuando ponemos toda esta inteligencia dentro de un <strong>osito de peluche</strong>, y es fácil pensar que el muñeco «es» el tutor. No lo es. El muñeco es solo otro <strong class="text-rose-400">canal</strong>: un micrófono para escuchar y un altavoz para hablar. Toda la inteligencia, la personalidad, la memoria y —principalmente— la <strong>seguridad</strong> siguen en el mismo cerebro de siempre.</p>
 <!-- SVG: boneco -> cerebro+memoria+guardrails -->
 <div class="rounded-2xl border border-rose-500/30 bg-dark-900/40 p-3 sm:p-4 mb-6 overflow-hidden">
 <svg aria-label="El muñeco es solo un canal (micrófono y altavoz) conectado al mismo cerebro, que lleva la personalidad, la memoria y las barreras de seguridad" class="w-full h-auto" role="img" viewbox="0 0 980 230">
@@ -600,25 +600,25 @@ limite: Se a conversa fugir do que é seguro p/ criança,
 <div class="bg-dark-800 rounded-lg border border-dark-600 p-4"><span class="text-rose-400 font-semibold text-sm">Seguridad heredada</span><p class="text-sm text-neutral-400 mt-1">Los guardrails se aplican a todos los canales.</p></div>
 </div>
 <div class="flex justify-start">
-<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-rose-500/20 border border-rose-500/30 text-rose-400 hover:bg-rose-500/30 transition-colors" data-inema-read-toggle="" type="button">
-<span aria-hidden="true" class="inema-ico-todo">○</span><span aria-hidden="true" class="inema-ico-done">●</span>
-<span class="inema-label-todo">Marcar como leído</span><span class="inema-label-done">Leído ✓</span>
+<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-rose-500/20 border border-rose-500/30 text-rose-400 hover:bg-rose-500/30 transition-colors" data-ARCKHÉ-read-toggle="" type="button">
+<span aria-hidden="true" class="ARCKHÉ-ico-todo">○</span><span aria-hidden="true" class="ARCKHÉ-ico-done">●</span>
+<span class="ARCKHÉ-label-todo">Marcar como leído</span><span class="ARCKHÉ-label-done">Leído ✓</span>
 </button>
 </div>
 </section>
 <!-- TOPICO 6 -->
-<section class="mb-16" data-inema-topic="modulo-6-2#topico-6" id="topico-6">
+<section class="mb-16" data-ARCKHÉ-topic="modulo-6-2#topico-6" id="topico-6">
 <div class="flex items-center space-x-4 mb-6">
 <span class="flex items-center justify-center w-12 h-12 rounded-full bg-rose-500/20 text-rose-400 font-bold text-xl flex-shrink-0">6</span>
 <h2 class="text-2xl font-bold">💔 El riesgo del vínculo (caso Moxie)</h2>
 </div>
-<p class="text-neutral-300 mb-6 leading-relaxed" data-inema-block="m62-t6-p1">Todo lo que acabas de aprender —persona cálida, voz dulce, memoria que recuerda— tiene un efecto secundario poderoso: <strong>el niño se apega de verdad</strong>. Para ella, el muñeco no es una app, es un <strong class="text-rose-400">amigo</strong>. Y es precisamente porque funciona tan bien que requiere cuidado. Los muñecos se vuelven amigos. ¿Qué pasa cuando un amigo deja de hablar de repente?</p>
+<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHÉ-block="m62-t6-p1">Todo lo que acabas de aprender —persona cálida, voz dulce, memoria que recuerda— tiene un efecto secundario poderoso: <strong>el niño se apega de verdad</strong>. Para ella, el muñeco no es una app, es un <strong class="text-rose-400">amigo</strong>. Y es precisamente porque funciona tan bien que requiere cuidado. Los muñecos se vuelven amigos. ¿Qué pasa cuando un amigo deja de hablar de repente?</p>
 <div class="bg-red-900/20 rounded-xl border border-red-500/30 p-6 mb-6">
 <h3 class="text-lg font-semibold text-red-400 mb-3 flex items-center"><span class="mr-2">⚠️</span> Caso real: el Moxie que «murió»</h3>
 <p class="text-neutral-300 text-sm mb-3">O <strong>Moxie</strong> (de Embodied) era un pequeño robot tutor de IA que costaba <strong>US$ 799</strong> y hacía exactamente lo que describe este módulo: una personalidad cariñosa, voz, memoria, vínculo. En <strong>diciembre de 2024</strong>, la empresa quebró. Como el cerebro de Moxie funcionaba en sus servidores, cuando cerró sus puertas, <strong>todos los bots dejaron de funcionar de repente</strong> — se convirtieron en peluches mudos. Muchas familias tuvieron que sentarse con sus hijos y explicarles que su amiguito «había muerto».</p>
 <p class="text-neutral-400 text-xs">La lección no es «no crees un vínculo», sino «diseña sabiendo que el vínculo existe y no hagas que el niño dependa de él de una forma que le haga daño».</p>
 </div>
-<p class="text-neutral-300 mb-6 leading-relaxed" data-inema-block="m62-t6-p2">Moxie enseña dos errores que debes evitar. Primero, <strong>dependencia de un servidor de terceros</strong>: si el cerebro está en la empresa, la vida del juguete depende de que la empresa siga existiendo. Por eso defendemos el <strong>local-first</strong> — un cerebro en casa, en los archivos de la familia, que nadie puede apagar. Segundo, <strong>dependencia emocional peligrosa</strong>: un tutor saludable refuerza los vínculos del mundo real (padres, amigos, profesores), nunca compite con ellos ni se presenta como "el mejor amigo que tiene el niño".</p>
+<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHÉ-block="m62-t6-p2">Moxie enseña dos errores que debes evitar. Primero, <strong>dependencia de un servidor de terceros</strong>: si el cerebro está en la empresa, la vida del juguete depende de que la empresa siga existiendo. Por eso defendemos el <strong>local-first</strong> — un cerebro en casa, en los archivos de la familia, que nadie puede apagar. Segundo, <strong>dependencia emocional peligrosa</strong>: un tutor saludable refuerza los vínculos del mundo real (padres, amigos, profesores), nunca compite con ellos ni se presenta como "el mejor amigo que tiene el niño".</p>
 <div class="grid grid-cols-1 md:grid-cols-2 gap-6 mb-6">
 <div class="bg-emerald-900/20 rounded-xl border border-emerald-500/30 p-6">
 <h4 class="font-bold text-emerald-400 mb-4">✓ Diseñar para un vínculo saludable</h4>
@@ -643,14 +643,14 @@ limite: Se a conversa fugir do que é seguro p/ criança,
 <p class="text-sm text-neutral-300"><strong class="text-primary">¿Eres nuevo aquí?</strong> <strong>Vínculo</strong> y el vínculo afectivo que el niño crea con el muñeco. <strong>Dependencia emocional</strong> y es cuando este vínculo se vuelve demasiado fuerte y el niño empieza a necesitarlo para sentirse bien. <strong>Local-first</strong> ("local primero") significa mantener el cerebro en la computadora de la familia en vez de en un servidor de una empresa; así nadie puede "apagar" al amigo desde afuera.</p>
 </div>
 <!-- CHECAGEM LEVE -->
-<div class="inema-check mt-8 bg-dark-800 border border-dark-600 rounded-xl p-6" data-inema-check="modulo-6-2#q1">
+<div class="ARCKHÉ-check mt-8 bg-dark-800 border border-dark-600 rounded-xl p-6" data-ARCKHÉ-check="modulo-6-2#q1">
 <p class="font-medium mb-4">Autoevaluación (opcional): ¿cuál es la mayor lección del caso Moxie para quien diseña un tutor de peluche?</p>
-<div class="inema-check-options space-y-2">
-<button class="block w-full text-left px-4 py-2 rounded-lg bg-dark-700 border border-dark-600 hover:bg-dark-600 transition-colors text-sm" data-inema-check-option="0" type="button">Nunca dejes que el niño se encariñe con el muñeco.</button>
-<button class="block w-full text-left px-4 py-2 rounded-lg bg-dark-700 border border-dark-600 hover:bg-dark-600 transition-colors text-sm" data-inema-check-option="1" type="button">El vínculo es real y poderoso: diseña con un enfoque local-first y para un apego saludable, sin dependencia peligrosa.</button>
-<button class="block w-full text-left px-4 py-2 rounded-lg bg-dark-700 border border-dark-600 hover:bg-dark-600 transition-colors text-sm" data-inema-check-option="2" type="button">Los peluches de IA caros funcionan mejor y no tienen ese riesgo.</button>
+<div class="ARCKHÉ-check-options space-y-2">
+<button class="block w-full text-left px-4 py-2 rounded-lg bg-dark-700 border border-dark-600 hover:bg-dark-600 transition-colors text-sm" data-ARCKHÉ-check-option="0" type="button">Nunca dejes que el niño se encariñe con el muñeco.</button>
+<button class="block w-full text-left px-4 py-2 rounded-lg bg-dark-700 border border-dark-600 hover:bg-dark-600 transition-colors text-sm" data-ARCKHÉ-check-option="1" type="button">El vínculo es real y poderoso: diseña con un enfoque local-first y para un apego saludable, sin dependencia peligrosa.</button>
+<button class="block w-full text-left px-4 py-2 rounded-lg bg-dark-700 border border-dark-600 hover:bg-dark-600 transition-colors text-sm" data-ARCKHÉ-check-option="2" type="button">Los peluches de IA caros funcionan mejor y no tienen ese riesgo.</button>
 </div>
-<div aria-live="polite" class="mt-4 text-sm" data-inema-check-feedback="" role="status"></div>
+<div aria-live="polite" class="mt-4 text-sm" data-ARCKHÉ-check-feedback="" role="status"></div>
 </div>
 <h3 class="text-sm font-semibold text-neutral-400 uppercase tracking-wide mb-3 mt-8">Conceptos clave</h3>
 <div class="grid sm:grid-cols-2 gap-3 mb-6">
@@ -660,9 +660,9 @@ limite: Se a conversa fugir do que é seguro p/ criança,
 <div class="bg-dark-800 rounded-lg border border-dark-600 p-4"><span class="text-rose-400 font-semibold text-sm">Dependencia emocional</span><p class="text-sm text-neutral-400 mt-1">Diseña para fortalecer vínculos reales, no para reemplazarlos.</p></div>
 </div>
 <div class="flex justify-start mt-6">
-<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-rose-500/20 border border-rose-500/30 text-rose-400 hover:bg-rose-500/30 transition-colors" data-inema-read-toggle="" type="button">
-<span aria-hidden="true" class="inema-ico-todo">○</span><span aria-hidden="true" class="inema-ico-done">●</span>
-<span class="inema-label-todo">Marcar como leído</span><span class="inema-label-done">Leído ✓</span>
+<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-rose-500/20 border border-rose-500/30 text-rose-400 hover:bg-rose-500/30 transition-colors" data-ARCKHÉ-read-toggle="" type="button">
+<span aria-hidden="true" class="ARCKHÉ-ico-todo">○</span><span aria-hidden="true" class="ARCKHÉ-ico-done">●</span>
+<span class="ARCKHÉ-label-todo">Marcar como leído</span><span class="ARCKHÉ-label-done">Leído ✓</span>
 </button>
 </div>
 </section>
@@ -694,7 +694,7 @@ limite: Se a conversa fugir do que é seguro p/ criança,
 <footer class="border-t border-dark-600 py-8 mt-8">
 <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 text-center text-neutral-500 text-sm space-y-2">
 <p>🤖 Jarvis — Tu sistema operativo de IA</p>
-<p>Curso abierto · <a class="text-sky-400 hover:text-sky-300" href="https://inema.club" rel="noopener" target="_blank">INEMA.CLUB</a> · 2026</p>
+<p>Curso abierto · <a class="text-sky-400 hover:text-sky-300" href="https://ARCKHÉ AI" rel="noopener" target="_blank">ARCKHÉ AI</a> · 2026</p>
 </div>
 </footer>
 <!-- Scripts nucleo v1 -->
@@ -711,7 +711,7 @@ limite: Se a conversa fugir do que é seguro p/ criança,
       const tt=document.getElementById('theme-toggle'), di=document.getElementById('theme-toggle-dark-icon'), li=document.getElementById('theme-toggle-light-icon'), html=document.documentElement;
       function sync(){ if(html.classList.contains('dark')){ li.classList.remove('hidden'); di.classList.add('hidden'); } else { di.classList.remove('hidden'); li.classList.add('hidden'); } }
       sync();
-      if(tt) tt.addEventListener('click', ()=>{ html.classList.toggle('dark'); localStorage.setItem('theme', html.classList.contains('dark')?'dark':'light'); if(window.INEMA&&INEMA.setPref){ INEMA.setPref('theme', html.classList.contains('dark')?'inema-dark':'claro'); } sync(); });
+      if(tt) tt.addEventListener('click', ()=>{ html.classList.toggle('dark'); localStorage.setItem('theme', html.classList.contains('dark')?'dark':'light'); if(window.ARCKHÉ&&ARCKHÉ.setPref){ ARCKHÉ.setPref('theme', html.classList.contains('dark')?'ARCKHÉ-dark':'claro'); } sync(); });
     })();
     function openModal(id){ const m=document.getElementById(id); if(m){ m.classList.remove('hidden'); document.body.style.overflow='hidden'; } }
     function closeModal(){ document.querySelectorAll('.modal').forEach(m=>m.classList.add('hidden')); document.body.style.overflow='auto'; }
@@ -720,14 +720,14 @@ limite: Se a conversa fugir do que é seguro p/ criança,
 <!-- Camada de aprendizagem -->
 <script src="../../../assets/learn.js"></script>
 <script>
-    if (window.INEMA && typeof window.INEMA.init === 'function') { window.INEMA.init(); }
+    if (window.ARCKHÉ && typeof window.ARCKHÉ.init === 'function') { window.ARCKHÉ.init(); }
     document.addEventListener('click', function(e){
-      var r = e.target.closest('[data-inema-resume]');
-      if (r && window.INEMA && INEMA.resume) { e.preventDefault(); INEMA.resume(); }
+      var r = e.target.closest('[data-ARCKHÉ-resume]');
+      if (r && window.ARCKHÉ && ARCKHÉ.resume) { e.preventDefault(); ARCKHÉ.resume(); }
     });
     document.addEventListener('DOMContentLoaded', function(){
-      if (window.INEMA && INEMA.registerCheck) {
-        INEMA.registerCheck('modulo-6-2#q1', {
+      if (window.ARCKHÉ && ARCKHÉ.registerCheck) {
+        ARCKHÉ.registerCheck('modulo-6-2#q1', {
           answer: 1,
           explain: {
             0: 'Quase ao contrario — o vinculo VAI existir e ate ajuda a ensinar. O ponto e projeta-lo com saude, nao proibi-lo.',

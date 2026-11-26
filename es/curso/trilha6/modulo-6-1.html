@@ -4,31 +4,31 @@
 <head>
 <meta charset="utf-8"/>
 <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
-<meta content="jarvis" name="inema-course"/>
-<title>Módulo 6.1 — El Jarvis que enseña: el método socrático | Jarvis · INEMA.CLUB</title>
+<meta content="jarvis" name="ARCKHÉ-course"/>
+<title>Módulo 6.1 — El Jarvis que enseña: el método socrático | Jarvis · ARCKHÉ AI</title>
 <meta content="Cómo construir un tutor de IA que enseña haciendo preguntas: el método socrático, el ciclo pregunta-espera-valida-revela, Khanmigo, los modos de aprendizaje y el error como peldaño." name="description"/>
 <!-- ANTI-FOUC: bloqueante, ANTES do Tailwind. Default dark no erro. -->
 <script>
   (function () {
     try {
       var html = document.documentElement;
-      var DEF = { theme: 'inema-dark', font: 'inter', fontScale: 100, lineWidth: 68, leading: 1.7, accent: 'emerald' };
+      var DEF = { theme: 'ARCKHÉ-dark', font: 'inter', fontScale: 100, lineWidth: 68, leading: 1.7, accent: 'emerald' };
       function clone(o){var r={};for(var x in o)r[x]=o[x];return r;}
       var p = clone(DEF);
       try {
-        var raw = localStorage.getItem('inema.prefs');
+        var raw = localStorage.getItem('ARCKHÉ.prefs');
         if (raw) { var parsed = JSON.parse(raw); if (parsed && typeof parsed==='object'){ for (var k in DEF) if (parsed[k]!=null) p[k]=parsed[k]; } }
-        else { var legacy = localStorage.getItem('theme'); if (legacy==='light') p.theme='claro'; else if (legacy==='dark') p.theme='inema-dark'; }
+        else { var legacy = localStorage.getItem('theme'); if (legacy==='light') p.theme='claro'; else if (legacy==='dark') p.theme='ARCKHÉ-dark'; }
       } catch (e) { p = clone(DEF); }
-      var THEMES = { 'inema-dark':{dark:true,attr:null,cs:'dark'},'claro':{dark:false,attr:null,cs:'light'},'sepia':{dark:false,attr:'sepia',cs:'light'},'foco':{dark:null,attr:'foco',cs:null},'contraste':{dark:true,attr:'contraste',cs:'dark'} };
-      var t = THEMES[p.theme] || THEMES['inema-dark'];
+      var THEMES = { 'ARCKHÉ-dark':{dark:true,attr:null,cs:'dark'},'claro':{dark:false,attr:null,cs:'light'},'sepia':{dark:false,attr:'sepia',cs:'light'},'foco':{dark:null,attr:'foco',cs:null},'contraste':{dark:true,attr:'contraste',cs:'dark'} };
+      var t = THEMES[p.theme] || THEMES['ARCKHÉ-dark'];
       if (t.dark===true) html.classList.add('dark'); else if (t.dark===false) html.classList.remove('dark');
       if (t.attr) html.setAttribute('data-theme', t.attr); else html.removeAttribute('data-theme');
       html.style.colorScheme = (t.cs ? t.cs : (html.classList.contains('dark') ? 'dark' : 'light'));
       html.setAttribute('data-font', p.font || 'inter');
       html.setAttribute('data-accent', p.accent || 'emerald');
       var s = html.style, scale = (+p.fontScale || 100);
-      s.setProperty('--inema-font-scale', (scale/100).toString());
+      s.setProperty('--ARCKHÉ-font-scale', (scale/100).toString());
       s.setProperty('font-size', scale + '%');
       s.setProperty('--measure', (+p.lineWidth || 68) + 'ch');
       s.setProperty('--lh-body', (+p.leading || 1.7).toString());
@@ -42,7 +42,7 @@
   })();
   </script>
 <!-- MANIFESTO do curso (IDENTICO em TODA pagina) -->
-<script data-inema-manifest="" type="application/json">
+<script data-ARCKHÉ-manifest="" type="application/json">
   {
     "course": "jarvis",
     "tracks": [
@@ -206,8 +206,8 @@
       .wf-a:nth-child(4){animation-delay:.75s} .wf-a:nth-child(5){animation-delay:1s}
     }
   </style>
-<link href="https://inematds.github.io/jarvis/curso/trilha6/modulo-6-1.html" hreflang="pt-BR" rel="alternate"/><link href="https://inematds.github.io/jarvis/en/curso/trilha6/modulo-6-1.html" hreflang="en" rel="alternate"/><link href="https://inematds.github.io/jarvis/es/curso/trilha6/modulo-6-1.html" hreflang="es" rel="alternate"/></head>
-<body class="bg-dark-900 text-neutral-100 min-h-screen"><div class="inema-lang" style="position:fixed;right:14px;bottom:14px;z-index:9999;display:flex;gap:2px;padding:4px;border-radius:10px;background:rgba(12,12,16,.82);border:1px solid rgba(226,162,59,.45);font:600 12px/1 Sora,Inter,system-ui,sans-serif;backdrop-filter:blur(8px)" translate="no"><a href="../../../curso/trilha6/modulo-6-1.html" hreflang="pt-BR" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#e9e9ee">PT</a><a href="../../../en/curso/trilha6/modulo-6-1.html" hreflang="en" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#e9e9ee">EN</a><a href="modulo-6-1.html" hreflang="es" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#1a1206;background:#E2A23B">ES</a></div>
+<link href="https://linnoff88-dev.github.io/arckhe-/curso/trilha6/modulo-6-1.html" hreflang="pt-BR" rel="alternate"/><link href="https://linnoff88-dev.github.io/arckhe-/en/curso/trilha6/modulo-6-1.html" hreflang="en" rel="alternate"/><link href="https://linnoff88-dev.github.io/arckhe-/es/curso/trilha6/modulo-6-1.html" hreflang="es" rel="alternate"/></head>
+<body class="bg-dark-900 text-neutral-100 min-h-screen"><div class="ARCKHÉ-lang" style="position:fixed;right:14px;bottom:14px;z-index:9999;display:flex;gap:2px;padding:4px;border-radius:10px;background:rgba(12,12,16,.82);border:1px solid rgba(226,162,59,.45);font:600 12px/1 Sora,Inter,system-ui,sans-serif;backdrop-filter:blur(8px)" translate="no"><a href="../../../curso/trilha6/modulo-6-1.html" hreflang="pt-BR" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#e9e9ee">PT</a><a href="../../../en/curso/trilha6/modulo-6-1.html" hreflang="en" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#e9e9ee">EN</a><a href="modulo-6-1.html" hreflang="es" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#1a1206;background:#E2A23B">ES</a></div>
 <a class="skip sr-only focus:not-sr-only focus:absolute focus:z-50 focus:top-2 focus:left-2 focus:px-4 focus:py-2 focus:bg-primary focus:text-dark-900 focus:rounded-lg" href="#conteudo">Saltar al contenido</a>
 <!-- NAVIGATION (completo, identico em todas as paginas) -->
 <nav class="sticky top-0 z-50 bg-dark-900/95 backdrop-blur-sm border-b border-dark-600">
@@ -219,7 +219,7 @@
 <span class="font-bold text-lg hidden sm:inline">Jarvis</span>
 </a>
 <span class="text-neutral-600">|</span>
-<a class="text-sky-400 hover:text-sky-300 text-sm font-medium" href="https://inema.club" rel="noopener" target="_blank">INEMA.CLUB</a>
+<a class="text-sky-400 hover:text-sky-300 text-sm font-medium" href="https://ARCKHÉ AI" rel="noopener" target="_blank">ARCKHÉ AI</a>
 </div>
 <div class="flex items-center space-x-1 sm:space-x-2">
 <a class="px-3 py-1.5 rounded-lg text-sm font-semibold text-neutral-400 hover:text-emerald-400 hover:bg-emerald-500/10 transition-colors" href="../trilha1/index.html" id="nav-t1">
@@ -240,57 +240,57 @@
 <a class="px-3 py-1.5 rounded-lg text-sm font-semibold text-rose-400 bg-rose-500/10" href="../trilha6/index.html" id="nav-t6">
 <span class="sm:hidden">T6</span><span class="hidden sm:inline">Niños</span>
 </a>
-<button class="inline-flex items-center gap-1.5 px-2.5 py-1.5 rounded-lg text-neutral-300 hover:text-neutral-100 hover:bg-dark-700 transition-colors text-sm" data-inema-journey-open="" title="Mi recorrido" type="button">
+<button class="inline-flex items-center gap-1.5 px-2.5 py-1.5 rounded-lg text-neutral-300 hover:text-neutral-100 hover:bg-dark-700 transition-colors text-sm" data-ARCKHÉ-journey-open="" title="Mi recorrido" type="button">
 <span aria-hidden="true">◷</span><span class="hidden md:inline">Trayectoria</span>
-<span class="inema-journey-badge hidden" data-count="0" data-inema-journey-badge=""></span>
+<span class="ARCKHÉ-journey-badge hidden" data-count="0" data-ARCKHÉ-journey-badge=""></span>
 </button>
 <div class="relative">
-<button aria-expanded="false" class="inline-flex items-center gap-1.5 px-2.5 py-1.5 rounded-lg text-neutral-300 hover:text-neutral-100 hover:bg-dark-700 transition-colors text-sm" data-inema-appearance-toggle="[data-inema-appearance]" title="Apariencia" type="button">
+<button aria-expanded="false" class="inline-flex items-center gap-1.5 px-2.5 py-1.5 rounded-lg text-neutral-300 hover:text-neutral-100 hover:bg-dark-700 transition-colors text-sm" data-ARCKHÉ-appearance-toggle="[data-ARCKHÉ-appearance]" title="Apariencia" type="button">
 <span aria-hidden="true">◑</span><span class="hidden md:inline">Apariencia</span>
 </button>
-<div class="inema-appearance-pop hidden absolute right-0 mt-2 w-72 p-4 rounded-xl bg-dark-800 border border-dark-600 shadow-2xl z-50 space-y-3 text-left" data-inema-appearance="">
+<div class="ARCKHÉ-appearance-pop hidden absolute right-0 mt-2 w-72 p-4 rounded-xl bg-dark-800 border border-dark-600 shadow-2xl z-50 space-y-3 text-left" data-ARCKHÉ-appearance="">
 <div>
 <p class="text-xs text-neutral-400 mb-1.5">Tema</p>
-<div class="inema-segment flex flex-wrap gap-1.5">
-<button class="px-2.5 py-1 rounded-md bg-dark-700 border border-dark-600 text-xs" data-inema-set-theme="inema-dark">Oscuro</button>
-<button class="px-2.5 py-1 rounded-md bg-dark-700 border border-dark-600 text-xs" data-inema-set-theme="claro">Claro</button>
-<button class="px-2.5 py-1 rounded-md bg-dark-700 border border-dark-600 text-xs" data-inema-set-theme="sepia">Sepia</button>
-<button class="px-2.5 py-1 rounded-md bg-dark-700 border border-dark-600 text-xs" data-inema-set-theme="foco">Enfoque</button>
-<button class="px-2.5 py-1 rounded-md bg-dark-700 border border-dark-600 text-xs" data-inema-set-theme="contraste">Alto contraste</button>
+<div class="ARCKHÉ-segment flex flex-wrap gap-1.5">
+<button class="px-2.5 py-1 rounded-md bg-dark-700 border border-dark-600 text-xs" data-ARCKHÉ-set-theme="ARCKHÉ-dark">Oscuro</button>
+<button class="px-2.5 py-1 rounded-md bg-dark-700 border border-dark-600 text-xs" data-ARCKHÉ-set-theme="claro">Claro</button>
+<button class="px-2.5 py-1 rounded-md bg-dark-700 border border-dark-600 text-xs" data-ARCKHÉ-set-theme="sepia">Sepia</button>
+<button class="px-2.5 py-1 rounded-md bg-dark-700 border border-dark-600 text-xs" data-ARCKHÉ-set-theme="foco">Enfoque</button>
+<button class="px-2.5 py-1 rounded-md bg-dark-700 border border-dark-600 text-xs" data-ARCKHÉ-set-theme="contraste">Alto contraste</button>
 </div>
 </div>
 <div>
 <p class="text-xs text-neutral-400 mb-1.5">Fuente</p>
-<div class="inema-segment flex flex-wrap gap-1.5">
-<button class="px-2.5 py-1 rounded-md bg-dark-700 border border-dark-600 text-xs" data-inema-set-font="inter">Inter</button>
-<button class="px-2.5 py-1 rounded-md bg-dark-700 border border-dark-600 text-xs" data-inema-set-font="system">Sistema</button>
-<button class="px-2.5 py-1 rounded-md bg-dark-700 border border-dark-600 text-xs" data-inema-set-font="leitura">Lectura</button>
+<div class="ARCKHÉ-segment flex flex-wrap gap-1.5">
+<button class="px-2.5 py-1 rounded-md bg-dark-700 border border-dark-600 text-xs" data-ARCKHÉ-set-font="inter">Inter</button>
+<button class="px-2.5 py-1 rounded-md bg-dark-700 border border-dark-600 text-xs" data-ARCKHÉ-set-font="system">Sistema</button>
+<button class="px-2.5 py-1 rounded-md bg-dark-700 border border-dark-600 text-xs" data-ARCKHÉ-set-font="leitura">Lectura</button>
 </div>
 </div>
 <div>
 <p class="text-xs text-neutral-400 mb-1.5">Tamaño</p>
-<div class="inema-segment flex flex-wrap gap-1.5">
-<button class="px-2.5 py-1 rounded-md bg-dark-700 border border-dark-600 text-xs" data-inema-set-fontscale="100">A</button>
-<button class="px-2.5 py-1 rounded-md bg-dark-700 border border-dark-600 text-xs" data-inema-set-fontscale="112">A+</button>
-<button class="px-2.5 py-1 rounded-md bg-dark-700 border border-dark-600 text-xs" data-inema-set-fontscale="125">A++</button>
+<div class="ARCKHÉ-segment flex flex-wrap gap-1.5">
+<button class="px-2.5 py-1 rounded-md bg-dark-700 border border-dark-600 text-xs" data-ARCKHÉ-set-fontscale="100">A</button>
+<button class="px-2.5 py-1 rounded-md bg-dark-700 border border-dark-600 text-xs" data-ARCKHÉ-set-fontscale="112">A+</button>
+<button class="px-2.5 py-1 rounded-md bg-dark-700 border border-dark-600 text-xs" data-ARCKHÉ-set-fontscale="125">A++</button>
 </div>
 </div>
 <div>
 <p class="text-xs text-neutral-400 mb-1.5">Entre líneas</p>
-<div class="inema-segment flex flex-wrap gap-1.5">
-<button class="px-2.5 py-1 rounded-md bg-dark-700 border border-dark-600 text-xs" data-inema-set-leading="1.45">Compacto</button>
-<button class="px-2.5 py-1 rounded-md bg-dark-700 border border-dark-600 text-xs" data-inema-set-leading="1.7">Cómodo</button>
+<div class="ARCKHÉ-segment flex flex-wrap gap-1.5">
+<button class="px-2.5 py-1 rounded-md bg-dark-700 border border-dark-600 text-xs" data-ARCKHÉ-set-leading="1.45">Compacto</button>
+<button class="px-2.5 py-1 rounded-md bg-dark-700 border border-dark-600 text-xs" data-ARCKHÉ-set-leading="1.7">Cómodo</button>
 </div>
 </div>
 <div>
 <p class="text-xs text-neutral-400 mb-1.5">Acento</p>
-<div class="inema-accent-grid flex flex-wrap gap-2">
-<button class="w-6 h-6 rounded-full bg-emerald-500 border border-dark-600" data-inema-set-accent="emerald" title="Esmeralda"></button>
-<button class="w-6 h-6 rounded-full bg-blue-500 border border-dark-600" data-inema-set-accent="blue" title="Blue"></button>
-<button class="w-6 h-6 rounded-full bg-purple-500 border border-dark-600" data-inema-set-accent="purple" title="Purple"></button>
-<button class="w-6 h-6 rounded-full bg-amber-500 border border-dark-600" data-inema-set-accent="amber" title="Amber"></button>
-<button class="w-6 h-6 rounded-full bg-teal-500 border border-dark-600" data-inema-set-accent="teal" title="Verde azulado"></button>
-<button class="w-6 h-6 rounded-full bg-rose-500 border border-dark-600" data-inema-set-accent="rose" title="Rose"></button>
+<div class="ARCKHÉ-accent-grid flex flex-wrap gap-2">
+<button class="w-6 h-6 rounded-full bg-emerald-500 border border-dark-600" data-ARCKHÉ-set-accent="emerald" title="Esmeralda"></button>
+<button class="w-6 h-6 rounded-full bg-blue-500 border border-dark-600" data-ARCKHÉ-set-accent="blue" title="Blue"></button>
+<button class="w-6 h-6 rounded-full bg-purple-500 border border-dark-600" data-ARCKHÉ-set-accent="purple" title="Purple"></button>
+<button class="w-6 h-6 rounded-full bg-amber-500 border border-dark-600" data-ARCKHÉ-set-accent="amber" title="Amber"></button>
+<button class="w-6 h-6 rounded-full bg-teal-500 border border-dark-600" data-ARCKHÉ-set-accent="teal" title="Verde azulado"></button>
+<button class="w-6 h-6 rounded-full bg-rose-500 border border-dark-600" data-ARCKHÉ-set-accent="rose" title="Rose"></button>
 </div>
 </div>
 </div>
@@ -326,34 +326,34 @@
 <div class="lg:flex lg:gap-10">
 <!-- TOC sticky -->
 <aside class="lg:w-56 lg:flex-shrink-0 mb-8 lg:mb-0">
-<nav aria-label="Índice de la página" class="lg:sticky lg:top-20" data-inema-toc="">
-<p class="text-sm text-neutral-400 mb-2">Sección <span class="inema-toc-pos" data-inema-section-counter="">1</span> de 6</p>
+<nav aria-label="Índice de la página" class="lg:sticky lg:top-20" data-ARCKHÉ-toc="">
+<p class="text-sm text-neutral-400 mb-2">Sección <span class="ARCKHÉ-toc-pos" data-ARCKHÉ-section-counter="">1</span> de 6</p>
 <ol class="space-y-1 text-sm">
-<li><a class="inema-toc-link block py-1 px-2 rounded text-neutral-400 hover:text-rose-400" href="#topico-1">1. Por qué socrático</a></li>
-<li><a class="inema-toc-link block py-1 px-2 rounded text-neutral-400 hover:text-rose-400" href="#topico-2">2. El estándar del "Profesor"</a></li>
-<li><a class="inema-toc-link block py-1 px-2 rounded text-neutral-400 hover:text-rose-400" href="#topico-3">3. El ciclo socrático</a></li>
-<li><a class="inema-toc-link block py-1 px-2 rounded text-neutral-400 hover:text-rose-400" href="#topico-4">4. Khanmigo en la práctica</a></li>
-<li><a class="inema-toc-link block py-1 px-2 rounded text-neutral-400 hover:text-rose-400" href="#topico-5">5. Modos de aprendizaje</a></li>
-<li><a class="inema-toc-link block py-1 px-2 rounded text-neutral-400 hover:text-rose-400" href="#topico-6">6. El error como escalón</a></li>
+<li><a class="ARCKHÉ-toc-link block py-1 px-2 rounded text-neutral-400 hover:text-rose-400" href="#topico-1">1. Por qué socrático</a></li>
+<li><a class="ARCKHÉ-toc-link block py-1 px-2 rounded text-neutral-400 hover:text-rose-400" href="#topico-2">2. El estándar del "Profesor"</a></li>
+<li><a class="ARCKHÉ-toc-link block py-1 px-2 rounded text-neutral-400 hover:text-rose-400" href="#topico-3">3. El ciclo socrático</a></li>
+<li><a class="ARCKHÉ-toc-link block py-1 px-2 rounded text-neutral-400 hover:text-rose-400" href="#topico-4">4. Khanmigo en la práctica</a></li>
+<li><a class="ARCKHÉ-toc-link block py-1 px-2 rounded text-neutral-400 hover:text-rose-400" href="#topico-5">5. Modos de aprendizaje</a></li>
+<li><a class="ARCKHÉ-toc-link block py-1 px-2 rounded text-neutral-400 hover:text-rose-400" href="#topico-6">6. El error como escalón</a></li>
 </ol>
-<div aria-label="Progreso del módulo 6-1" aria-valuemax="100" aria-valuemin="0" class="mt-4" data-inema-meter="modulo:6-1" role="progressbar">
-<div class="inema-bar h-1.5 rounded-full bg-dark-700 overflow-hidden mb-1"><div class="inema-bar__fill h-full bg-rose-500" data-inema-meter-fill="" style="width:0%"></div></div>
-<span class="text-xs text-neutral-500"><span data-inema-meter-frac="">0 de 6</span> · <span data-inema-meter-pct="">0%</span></span>
+<div aria-label="Progreso del módulo 6-1" aria-valuemax="100" aria-valuemin="0" class="mt-4" data-ARCKHÉ-meter="modulo:6-1" role="progressbar">
+<div class="ARCKHÉ-bar h-1.5 rounded-full bg-dark-700 overflow-hidden mb-1"><div class="ARCKHÉ-bar__fill h-full bg-rose-500" data-ARCKHÉ-meter-fill="" style="width:0%"></div></div>
+<span class="text-xs text-neutral-500"><span data-ARCKHÉ-meter-frac="">0 de 6</span> · <span data-ARCKHÉ-meter-pct="">0%</span></span>
 </div>
 </nav>
 </aside>
-<div class="lg:flex-1 min-w-0 inema-prose">
+<div class="lg:flex-1 min-w-0 ARCKHÉ-prose">
 <!-- TOPICO 1 -->
-<section class="mb-16" data-inema-topic="modulo-6-1#topico-1" id="topico-1">
+<section class="mb-16" data-ARCKHÉ-topic="modulo-6-1#topico-1" id="topico-1">
 <div class="flex items-center space-x-4 mb-6">
 <span class="flex items-center justify-center w-12 h-12 rounded-full bg-rose-500/20 text-rose-400 font-bold text-xl flex-shrink-0">1</span>
 <h2 class="text-2xl font-bold">🤔 Por qué socrático: enseñar preguntando</h2>
 </div>
-<p class="text-neutral-300 mb-6 leading-relaxed" data-inema-block="m61-t1-p1">Imagina que un niño pregunta: <em>"¿cuánto es 7 veces 8?"</em>. Un chatbot común responde <strong>"56"</strong> y listo: el niño copia y sigue. Un tutor <strong class="text-rose-400">socrático</strong> hace algo diferente: en vez de dar el número, devuelve otra pregunta: <em>"¿ya sabes cuánto es 7 veces 4? ¿Y si duplicamos eso?"</em>. El niño piensa, arma el razonamiento y <strong>llega sola</strong> al 56. La respuesta fue descubierta, no recibida — y por eso se queda contigo.</p>
+<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHÉ-block="m61-t1-p1">Imagina que un niño pregunta: <em>"¿cuánto es 7 veces 8?"</em>. Un chatbot común responde <strong>"56"</strong> y listo: el niño copia y sigue. Un tutor <strong class="text-rose-400">socrático</strong> hace algo diferente: en vez de dar el número, devuelve otra pregunta: <em>"¿ya sabes cuánto es 7 veces 4? ¿Y si duplicamos eso?"</em>. El niño piensa, arma el razonamiento y <strong>llega sola</strong> al 56. La respuesta fue descubierta, no recibida — y por eso se queda contigo.</p>
 <div class="bg-primary/10 rounded-xl border border-primary/30 p-5 mb-6">
 <p class="text-sm text-neutral-300"><strong class="text-primary">¿Eres nuevo aquí?</strong> O <strong>método socrático</strong> tiene ese nombre por Sócrates, un filósofo de la antigua Grecia que enseñaba solo haciendo preguntas, nunca dando la respuesta servida. Aplicado a un tutor de IA, significa que el bot guía con preguntas hasta que el alumno encuentra la respuesta por su cuenta.</p>
 </div>
-<p class="text-neutral-300 mb-6 leading-relaxed" data-inema-block="m61-t1-p2">Esto no solo suena bonito: hay evidencia. En 2025, el <strong>MIT RAISE</strong> (la iniciativa del MIT para la IA en la educación) publicó resultados que muestran que los tutores de IA guiados con el método socrático mejoran el desempeño tanto en <strong class="text-rose-400">matemáticas</strong> cuánto cuestan las llamadas <strong>competencias digitales</strong> (saber pensar con la tecnología y sobre ella). El beneficio aparece justamente porque el niño ejercita el cerebro en vez de solo recibirlo todo hecho.</p>
+<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHÉ-block="m61-t1-p2">Esto no solo suena bonito: hay evidencia. En 2025, el <strong>MIT RAISE</strong> (la iniciativa del MIT para la IA en la educación) publicó resultados que muestran que los tutores de IA guiados con el método socrático mejoran el desempeño tanto en <strong class="text-rose-400">matemáticas</strong> cuánto cuestan las llamadas <strong>competencias digitales</strong> (saber pensar con la tecnología y sobre ella). El beneficio aparece justamente porque el niño ejercita el cerebro en vez de solo recibirlo todo hecho.</p>
 <div class="bg-gradient-to-br from-rose-900/30 to-dark-800 rounded-xl border border-rose-500/30 p-6 mb-6">
 <h3 class="text-lg font-semibold text-rose-400 mb-3 flex items-center"><span class="mr-2">🎯</span> La diferencia en una frase</h3>
 <p class="text-neutral-300 text-sm mb-4">Un chatbot <strong>termina el pensamiento por ti</strong>. Un tutor socrático <strong>te devuelve el pensamiento</strong> — y solo confirma cuando ya llegaste allí.</p>
@@ -371,19 +371,19 @@
 <div class="bg-dark-800 rounded-lg border border-dark-600 p-4"><span class="text-rose-400 font-semibold text-sm">Autonomía</span><p class="text-sm text-neutral-400 mt-1">La meta es que el alumno dependa cada vez menos del tutor.</p></div>
 </div>
 <div class="flex justify-start">
-<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-rose-500/20 border border-rose-500/30 text-rose-400 hover:bg-rose-500/30 transition-colors" data-inema-read-toggle="" type="button">
-<span aria-hidden="true" class="inema-ico-todo">○</span><span aria-hidden="true" class="inema-ico-done">●</span>
-<span class="inema-label-todo">Marcar como leído</span><span class="inema-label-done">Leído ✓</span>
+<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-rose-500/20 border border-rose-500/30 text-rose-400 hover:bg-rose-500/30 transition-colors" data-ARCKHÉ-read-toggle="" type="button">
+<span aria-hidden="true" class="ARCKHÉ-ico-todo">○</span><span aria-hidden="true" class="ARCKHÉ-ico-done">●</span>
+<span class="ARCKHÉ-label-todo">Marcar como leído</span><span class="ARCKHÉ-label-done">Leído ✓</span>
 </button>
 </div>
 </section>
 <!-- TOPICO 2 -->
-<section class="mb-16" data-inema-topic="modulo-6-1#topico-2" id="topico-2">
+<section class="mb-16" data-ARCKHÉ-topic="modulo-6-1#topico-2" id="topico-2">
 <div class="flex items-center space-x-4 mb-6">
 <span class="flex items-center justify-center w-12 h-12 rounded-full bg-rose-500/20 text-rose-400 font-bold text-xl flex-shrink-0">2</span>
 <h2 class="text-2xl font-bold">👩‍🏫 El patrón del "Profesor" (Animabook)</h2>
 </div>
-<p class="text-neutral-300 mb-6 leading-relaxed" data-inema-block="m61-t2-p1">Existe un patrón didáctico que vale oro para inspirar a un tutor: el del "Profesor" de <strong>Animabook</strong>. La escena es sencilla. Un profesor reúne a un grupo de alumnos: <strong class="text-rose-400">Lumi, Caio y Valen</strong> — y, en vez de dar una conferencia, conversa. Hace una pregunta, los alumnos responden (y se equivocan, y debaten), y cuando aparece un término difícil, entra en escena un pequeño robot llamado <strong class="text-rose-400">PIX-Z</strong> que da la definición con la medida justa: breve, justo cuando hace falta.</p>
+<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHÉ-block="m61-t2-p1">Existe un patrón didáctico que vale oro para inspirar a un tutor: el del "Profesor" de <strong>Animabook</strong>. La escena es sencilla. Un profesor reúne a un grupo de alumnos: <strong class="text-rose-400">Lumi, Caio y Valen</strong> — y, en vez de dar una conferencia, conversa. Hace una pregunta, los alumnos responden (y se equivocan, y debaten), y cuando aparece un término difícil, entra en escena un pequeño robot llamado <strong class="text-rose-400">PIX-Z</strong> que da la definición con la medida justa: breve, justo cuando hace falta.</p>
 <div class="bg-blue-900/20 rounded-xl border border-blue-500/30 p-6 mb-6">
 <h3 class="text-lg font-semibold text-blue-400 mb-3 flex items-center"><span class="mr-2">🎭</span> Los tres papeles de la escena</h3>
 <ul class="space-y-2 text-neutral-300 text-sm">
@@ -392,7 +392,7 @@
 <li class="flex items-start gap-2"><span class="text-blue-400">•</span><span><strong>El PIX-Z (define):</strong> aparece solo cuando un término traba el diálogo, con la definición más breve posible.</span></li>
 </ul>
 </div>
-<p class="text-neutral-300 mb-6 leading-relaxed" data-inema-block="m61-t2-p2">¿Por qué esto es tan útil para construir un Jarvis-tutor? Porque tu bot puede <strong>encarnar todos esos papeles a la vez</strong>. Guía como el Profesor (primero pregunta), acepta el error como los alumnos (sin castigo) y lleva el PIX-Z dentro (define un término solo cuando el niño tropieza con él). La definición llega <strong class="text-rose-400">en el momento de necesidad</strong> — y no en un bloque gigante que nadie lee.</p>
+<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHÉ-block="m61-t2-p2">¿Por qué esto es tan útil para construir un Jarvis-tutor? Porque tu bot puede <strong>encarnar todos esos papeles a la vez</strong>. Guía como el Profesor (primero pregunta), acepta el error como los alumnos (sin castigo) y lleva el PIX-Z dentro (define un término solo cuando el niño tropieza con él). La definición llega <strong class="text-rose-400">en el momento de necesidad</strong> — y no en un bloque gigante que nadie lee.</p>
 <div class="bg-primary/10 rounded-xl border border-primary/30 p-5 mb-6">
 <h3 class="text-base font-semibold text-primary mb-2 flex items-center"><span class="mr-2">💡</span> Consejo de diseño</h3>
 <p class="text-sm text-neutral-300">"Definición a la medida" es una regla de oro: nunca sueltes un párrafo de teoría. Di una frase solo cuando el niño demuestre que la necesita, exactamente como viste con "¿Nuevo aquí?" a lo largo de este curso. Menos texto, en el momento adecuado, enseña más.</p>
@@ -405,19 +405,19 @@
 <div class="bg-dark-800 rounded-lg border border-dark-600 p-4"><span class="text-rose-400 font-semibold text-sm">Un bot, varios roles</span><p class="text-sm text-neutral-400 mt-1">Jarvis guía, acoge el error y define: todo a la vez.</p></div>
 </div>
 <div class="flex justify-start">
-<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-rose-500/20 border border-rose-500/30 text-rose-400 hover:bg-rose-500/30 transition-colors" data-inema-read-toggle="" type="button">
-<span aria-hidden="true" class="inema-ico-todo">○</span><span aria-hidden="true" class="inema-ico-done">●</span>
-<span class="inema-label-todo">Marcar como leído</span><span class="inema-label-done">Leído ✓</span>
+<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-rose-500/20 border border-rose-500/30 text-rose-400 hover:bg-rose-500/30 transition-colors" data-ARCKHÉ-read-toggle="" type="button">
+<span aria-hidden="true" class="ARCKHÉ-ico-todo">○</span><span aria-hidden="true" class="ARCKHÉ-ico-done">●</span>
+<span class="ARCKHÉ-label-todo">Marcar como leído</span><span class="ARCKHÉ-label-done">Leído ✓</span>
 </button>
 </div>
 </section>
 <!-- TOPICO 3 -->
-<section class="mb-16" data-inema-topic="modulo-6-1#topico-3" id="topico-3">
+<section class="mb-16" data-ARCKHÉ-topic="modulo-6-1#topico-3" id="topico-3">
 <div class="flex items-center space-x-4 mb-6">
 <span class="flex items-center justify-center w-12 h-12 rounded-full bg-rose-500/20 text-rose-400 font-bold text-xl flex-shrink-0">3</span>
 <h2 class="text-2xl font-bold">🔄 El ciclo socrático del bot</h2>
 </div>
-<p class="text-neutral-300 mb-6 leading-relaxed" data-inema-block="m61-t3-p1">Todo esto se convierte en un <strong>ciclo</strong> de cuatro pasos que el bot repite con cada pregunta del niño: <strong class="text-rose-400">pregunta → espera → valida → revela</strong>. El secreto está en el orden, y sobre todo en <strong>no saltar</strong> para el «revela» demasiado pronto. Mientras un chatbot común pasa directamente de «pregunta» a «revela», el tutor socrático se contiene en los dos pasos intermedios.</p>
+<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHÉ-block="m61-t3-p1">Todo esto se convierte en un <strong>ciclo</strong> de cuatro pasos que el bot repite con cada pregunta del niño: <strong class="text-rose-400">pregunta → espera → valida → revela</strong>. El secreto está en el orden, y sobre todo en <strong>no saltar</strong> para el «revela» demasiado pronto. Mientras un chatbot común pasa directamente de «pregunta» a «revela», el tutor socrático se contiene en los dos pasos intermedios.</p>
 <div class="rounded-2xl border border-rose-500/30 bg-dark-900/40 p-3 sm:p-4 mb-6 overflow-hidden">
 <svg aria-label="Ciclo socrático del bot en cuatro pasos: pregunta, espera, valida el razonamiento y solo entonces revela la respuesta" class="w-full h-auto" role="img" viewbox="0 0 980 220">
 <defs>
@@ -459,7 +459,7 @@
 </svg>
 <p class="text-xs text-neutral-400 mt-1 px-1">Los pasos <span class="text-rose-400">rosa</span> son los del tutor (preguntar y, al final, revelar); los <span class="text-sky-400">cian</span> son lo que más cuesta: <strong>esperar</strong> e <strong>validar el razonamiento</strong> antes de entregar la respuesta. Saltarse estos dos convierte al tutor de nuevo en un chatbot común.</p>
 </div>
-<p class="text-neutral-300 mb-6 leading-relaxed" data-inema-block="m61-t3-p2">Este comportamiento no ocurre por sí solo: tú lo escribes en el <strong class="text-rose-400">SOUL.md</strong> del bot. El SOUL.md (que viste en la Trilha 3) es el archivo de texto que define el alma del agente — quién es y cómo actúa. Para un tutor, ahí está la regla "explica el razonamiento, no solo la respuesta" y el famoso "nunca des la respuesta directa de entrada".</p>
+<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHÉ-block="m61-t3-p2">Este comportamiento no ocurre por sí solo: tú lo escribes en el <strong class="text-rose-400">SOUL.md</strong> del bot. El SOUL.md (que viste en la Trilha 3) es el archivo de texto que define el alma del agente — quién es y cómo actúa. Para un tutor, ahí está la regla "explica el razonamiento, no solo la respuesta" y el famoso "nunca des la respuesta directa de entrada".</p>
 <!-- COPY-RUN -->
 <div class="bg-dark-900 rounded-xl border border-rose-500/30 overflow-hidden mb-6">
 <div class="px-5 py-3 border-b border-dark-600 bg-rose-500/10 flex items-center gap-2">
@@ -497,19 +497,19 @@ MATERIA: <ex.: 4o="" ano="" do="" matematica="">
 <div class="bg-dark-800 rounded-lg border border-dark-600 p-4"><span class="text-rose-400 font-semibold text-sm">System prompt</span><p class="text-sm text-neutral-400 mt-1">Las instrucciones fijas que se inyectan al inicio de cada conversación.</p></div>
 </div>
 <div class="flex justify-start">
-<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-rose-500/20 border border-rose-500/30 text-rose-400 hover:bg-rose-500/30 transition-colors" data-inema-read-toggle="" type="button">
-<span aria-hidden="true" class="inema-ico-todo">○</span><span aria-hidden="true" class="inema-ico-done">●</span>
-<span class="inema-label-todo">Marcar como leído</span><span class="inema-label-done">Leído ✓</span>
+<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-rose-500/20 border border-rose-500/30 text-rose-400 hover:bg-rose-500/30 transition-colors" data-ARCKHÉ-read-toggle="" type="button">
+<span aria-hidden="true" class="ARCKHÉ-ico-todo">○</span><span aria-hidden="true" class="ARCKHÉ-ico-done">●</span>
+<span class="ARCKHÉ-label-todo">Marcar como leído</span><span class="ARCKHÉ-label-done">Leído ✓</span>
 </button>
 </div>
 </section>
 <!-- TOPICO 4 -->
-<section class="mb-16" data-inema-topic="modulo-6-1#topico-4" id="topico-4">
+<section class="mb-16" data-ARCKHÉ-topic="modulo-6-1#topico-4" id="topico-4">
 <div class="flex items-center space-x-4 mb-6">
 <span class="flex items-center justify-center w-12 h-12 rounded-full bg-rose-500/20 text-rose-400 font-bold text-xl flex-shrink-0">4</span>
 <h2 class="text-2xl font-bold">📈 Khanmigo en la práctica</h2>
 </div>
-<p class="text-neutral-300 mb-6 leading-relaxed" data-inema-block="m61-t4-p1">Todo esto podría ser solo teoría bonita, pero alguien ya lo probó a escala real. El <strong class="text-rose-400">Khanmigo</strong> y es el tutor de IA de la <strong>Khan Academy</strong> (la plataforma de educación gratuita de Sal Khan). Y se construyó sobre exactamente una regla: <strong>nunca dar la respuesta</strong>. Pregunta «¿cuál es la respuesta?» y Khanmigo responde «¿qué has intentado ya?». La misma lógica socrática de este módulo, aplicada a cientos de miles de estudiantes.</p>
+<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHÉ-block="m61-t4-p1">Todo esto podría ser solo teoría bonita, pero alguien ya lo probó a escala real. El <strong class="text-rose-400">Khanmigo</strong> y es el tutor de IA de la <strong>Khan Academy</strong> (la plataforma de educación gratuita de Sal Khan). Y se construyó sobre exactamente una regla: <strong>nunca dar la respuesta</strong>. Pregunta «¿cuál es la respuesta?» y Khanmigo responde «¿qué has intentado ya?». La misma lógica socrática de este módulo, aplicada a cientos de miles de estudiantes.</p>
 <div class="bg-blue-900/20 rounded-xl border border-blue-500/30 p-6 mb-6">
 <h3 class="text-lg font-semibold text-blue-400 mb-3 flex items-center"><span class="mr-2">📊</span> El número que importa</h3>
 <p class="text-neutral-300 text-sm mb-3">La adopción se disparó precisamente porque el método funciona: Khanmigo pasó de cerca de <strong class="text-blue-400">68 mil</strong> para más de <strong class="text-blue-400">700 mil</strong> usuarios. Un crecimiento de más de <strong>10 veces</strong> — con la IA negándose a propósito a entregar la respuesta.</p>
@@ -525,7 +525,7 @@ MATERIA: <ex.: 4o="" ano="" do="" matematica="">
 </div>
 </div>
 </div>
-<p class="text-neutral-300 mb-6 leading-relaxed" data-inema-block="m61-t4-p2">La lección para tu proyecto es directa: el tutor socrático no es una versión «más débil» de un chatbot, sino una versión <strong class="text-rose-400">más valiosa</strong>. Los padres y las escuelas confían más en un tutor que hace pensar al niño que en uno que hace la tarea por él. Paradójicamente, negarse a dar la respuesta fácil fue lo que hizo crecer el producto.</p>
+<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHÉ-block="m61-t4-p2">La lección para tu proyecto es directa: el tutor socrático no es una versión «más débil» de un chatbot, sino una versión <strong class="text-rose-400">más valiosa</strong>. Los padres y las escuelas confían más en un tutor que hace pensar al niño que en uno que hace la tarea por él. Paradójicamente, negarse a dar la respuesta fácil fue lo que hizo crecer el producto.</p>
 <div class="bg-gradient-to-br from-rose-900/30 to-dark-800 rounded-xl border border-rose-500/30 p-6 mb-6">
 <h3 class="text-lg font-semibold text-rose-400 mb-3 flex items-center"><span class="mr-2">🧠</span> Por qué esto convence a los adultos</h3>
 <ul class="space-y-2 text-neutral-300 text-sm">
@@ -542,19 +542,19 @@ MATERIA: <ex.: 4o="" ano="" do="" matematica="">
 <div class="bg-dark-800 rounded-lg border border-dark-600 p-4"><span class="text-rose-400 font-semibold text-sm">Confianza de los padres</span><p class="text-sm text-neutral-400 mt-1">Rechazar la respuesta fácil es lo que hace que los adultos confíen.</p></div>
 </div>
 <div class="flex justify-start">
-<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-rose-500/20 border border-rose-500/30 text-rose-400 hover:bg-rose-500/30 transition-colors" data-inema-read-toggle="" type="button">
-<span aria-hidden="true" class="inema-ico-todo">○</span><span aria-hidden="true" class="inema-ico-done">●</span>
-<span class="inema-label-todo">Marcar como leído</span><span class="inema-label-done">Leído ✓</span>
+<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-rose-500/20 border border-rose-500/30 text-rose-400 hover:bg-rose-500/30 transition-colors" data-ARCKHÉ-read-toggle="" type="button">
+<span aria-hidden="true" class="ARCKHÉ-ico-todo">○</span><span aria-hidden="true" class="ARCKHÉ-ico-done">●</span>
+<span class="ARCKHÉ-label-todo">Marcar como leído</span><span class="ARCKHÉ-label-done">Leído ✓</span>
 </button>
 </div>
 </section>
 <!-- TOPICO 5 -->
-<section class="mb-16" data-inema-topic="modulo-6-1#topico-5" id="topico-5">
+<section class="mb-16" data-ARCKHÉ-topic="modulo-6-1#topico-5" id="topico-5">
 <div class="flex items-center space-x-4 mb-6">
 <span class="flex items-center justify-center w-12 h-12 rounded-full bg-rose-500/20 text-rose-400 font-bold text-xl flex-shrink-0">5</span>
 <h2 class="text-2xl font-bold">🎚️ Modos de aprendizaje</h2>
 </div>
-<p class="text-neutral-300 mb-6 leading-relaxed" data-inema-block="m61-t5-p1">Un niño de 5 años a la hora de dormir y ese mismo niño peleándose con las tablas de multiplicar el miércoles por la tarde necesitan <strong>tutores diferentes</strong>. La solución no es crear tres bots, sino darle al mismo bot <strong class="text-rose-400">modos</strong> intercambiables: "modo de cuento", "modo de tarea", "modo de curiosidad". Cada modo es una <strong class="text-rose-400">persona</strong> diferente, y tú alternas entre ellas sin tocar el código.</p>
+<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHÉ-block="m61-t5-p1">Un niño de 5 años a la hora de dormir y ese mismo niño peleándose con las tablas de multiplicar el miércoles por la tarde necesitan <strong>tutores diferentes</strong>. La solución no es crear tres bots, sino darle al mismo bot <strong class="text-rose-400">modos</strong> intercambiables: "modo de cuento", "modo de tarea", "modo de curiosidad". Cada modo es una <strong class="text-rose-400">persona</strong> diferente, y tú alternas entre ellas sin tocar el código.</p>
 <div class="bg-primary/10 rounded-xl border border-primary/30 p-5 mb-6">
 <p class="text-sm text-neutral-300"><strong class="text-primary">¿Eres nuevo aquí?</strong> Una <strong>persona</strong> y es una «forma de ser» que adopta el bot. Es como un actor que se cambia de vestuario: por debajo sigue siendo el mismo cerebro, pero cambian el tono, el vocabulario y el objetivo. Cambiar de persona = cambiar qué archivo de «alma» (soul) está activo en esa conversación.</p>
 </div>
@@ -572,7 +572,7 @@ MATERIA: <ex.: 4o="" ano="" do="" matematica="">
 <div class="flex-1 bg-dark-800 rounded-xl p-5 border border-dark-600"><h4 class="font-semibold text-neutral-100 mb-1">Modo curiosidad</h4><p class="text-sm text-neutral-400">Para el «¿por qué el cielo es azul?». Explora contigo, te hace preguntas y celebra la curiosidad.</p></div>
 </div>
 </div>
-<p class="text-neutral-300 mb-6 leading-relaxed" data-inema-block="m61-t5-p2">El modo también ajusta el nivel a <strong>edad</strong>: la misma pregunta sobre fracciones se convierte en «la mitad de una pizza» para un pequeño y en «1/2 + 1/4» para uno mayor. Eso es lo que los educadores llaman <strong class="text-rose-400">scaffolding</strong> (andamiaje): el tutor brinda apoyo en la medida necesaria y lo va retirando a medida que el niño crece. El modo correcto coloca el andamiaje a la altura adecuada.</p>
+<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHÉ-block="m61-t5-p2">El modo también ajusta el nivel a <strong>edad</strong>: la misma pregunta sobre fracciones se convierte en «la mitad de una pizza» para un pequeño y en «1/2 + 1/4» para uno mayor. Eso es lo que los educadores llaman <strong class="text-rose-400">scaffolding</strong> (andamiaje): el tutor brinda apoyo en la medida necesaria y lo va retirando a medida que el niño crece. El modo correcto coloca el andamiaje a la altura adecuada.</p>
 <h3 class="text-sm font-semibold text-neutral-400 uppercase tracking-wide mb-3">Conceptos clave</h3>
 <div class="grid sm:grid-cols-2 gap-3 mb-6">
 <div class="bg-dark-800 rounded-lg border border-dark-600 p-4"><span class="text-rose-400 font-semibold text-sm">Modo / personaje</span><p class="text-sm text-neutral-400 mt-1">Una «forma de ser» intercambiable del mismo bot.</p></div>
@@ -581,19 +581,19 @@ MATERIA: <ex.: 4o="" ano="" do="" matematica="">
 <div class="bg-dark-800 rounded-lg border border-dark-600 p-4"><span class="text-rose-400 font-semibold text-sm">Scaffolding (andamiaje)</span><p class="text-sm text-neutral-400 mt-1">Apoyo en la medida justa, que se retira a medida que el niño avanza.</p></div>
 </div>
 <div class="flex justify-start">
-<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-rose-500/20 border border-rose-500/30 text-rose-400 hover:bg-rose-500/30 transition-colors" data-inema-read-toggle="" type="button">
-<span aria-hidden="true" class="inema-ico-todo">○</span><span aria-hidden="true" class="inema-ico-done">●</span>
-<span class="inema-label-todo">Marcar como leído</span><span class="inema-label-done">Leído ✓</span>
+<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-rose-500/20 border border-rose-500/30 text-rose-400 hover:bg-rose-500/30 transition-colors" data-ARCKHÉ-read-toggle="" type="button">
+<span aria-hidden="true" class="ARCKHÉ-ico-todo">○</span><span aria-hidden="true" class="ARCKHÉ-ico-done">●</span>
+<span class="ARCKHÉ-label-todo">Marcar como leído</span><span class="ARCKHÉ-label-done">Leído ✓</span>
 </button>
 </div>
 </section>
 <!-- TOPICO 6 -->
-<section class="mb-16" data-inema-topic="modulo-6-1#topico-6" id="topico-6">
+<section class="mb-16" data-ARCKHÉ-topic="modulo-6-1#topico-6" id="topico-6">
 <div class="flex items-center space-x-4 mb-6">
 <span class="flex items-center justify-center w-12 h-12 rounded-full bg-rose-500/20 text-rose-400 font-bold text-xl flex-shrink-0">6</span>
 <h2 class="text-2xl font-bold">🪜 El error como escalón</h2>
 </div>
-<p class="text-neutral-300 mb-6 leading-relaxed" data-inema-block="m61-t6-p1">El último pilar es el más delicado: qué hace el tutor cuando el niño <strong>se equivoca</strong>. Un buen tutor humano sabe que el error no es el final del camino: es un <strong class="text-rose-400">escalón</strong> de él. Nunca humilla, nunca dice «¡incorrecto!» sin más y nunca, de repente, da la respuesta correcta para «salvar» al niño. Lo recibe con calidez, encuentra lo que ya está bien en su razonamiento y lo guía desde el punto en que se trabó.</p>
+<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHÉ-block="m61-t6-p1">El último pilar es el más delicado: qué hace el tutor cuando el niño <strong>se equivoca</strong>. Un buen tutor humano sabe que el error no es el final del camino: es un <strong class="text-rose-400">escalón</strong> de él. Nunca humilla, nunca dice «¡incorrecto!» sin más y nunca, de repente, da la respuesta correcta para «salvar» al niño. Lo recibe con calidez, encuentra lo que ya está bien en su razonamiento y lo guía desde el punto en que se trabó.</p>
 <div class="grid grid-cols-1 md:grid-cols-2 gap-6 mb-6">
 <div class="bg-emerald-900/20 rounded-xl border border-emerald-500/30 p-6">
 <h4 class="font-bold text-emerald-400 mb-4">✓ El tutor que ayuda</h4>
@@ -618,16 +618,16 @@ MATERIA: <ex.: 4o="" ano="" do="" matematica="">
 <h3 class="text-lg font-semibold text-red-400 mb-3 flex items-center"><span class="mr-2">⚠️</span> El error que debes evitar en el diseño</h3>
 <p class="text-neutral-300 text-sm">Por defecto, un modelo de IA <strong>adora complacer</strong> — si el niño insiste: «¡Solo dame la respuesta!», tiende a ceder. Por eso, la regla «nunca entregues todo listo» debe estar <strong>escrita y firme</strong> en soul.md/agents.md. Sin esa restricción explícita, el tutor socrático se desmorona ante el primer «por favooor».</p>
 </div>
-<p class="text-neutral-300 mb-6 leading-relaxed" data-inema-block="m61-t6-p2">Tratar el error como un escalón también construye algo más grande que las matemáticas: <strong class="text-rose-400">valor para intentarlo</strong>. El niño que aprende que es seguro equivocarse se arriesga más, pregunta más y se rinde menos. Quizás ese sea el regalo más duradero de un buen tutor, y cabe entero en una regla de soul.md.</p>
+<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHÉ-block="m61-t6-p2">Tratar el error como un escalón también construye algo más grande que las matemáticas: <strong class="text-rose-400">valor para intentarlo</strong>. El niño que aprende que es seguro equivocarse se arriesga más, pregunta más y se rinde menos. Quizás ese sea el regalo más duradero de un buen tutor, y cabe entero en una regla de soul.md.</p>
 <!-- CHECAGEM LEVE -->
-<div class="inema-check mt-8 bg-dark-800 border border-dark-600 rounded-xl p-6" data-inema-check="modulo-6-1#q1">
+<div class="ARCKHÉ-check mt-8 bg-dark-800 border border-dark-600 rounded-xl p-6" data-ARCKHÉ-check="modulo-6-1#q1">
 <p class="font-medium mb-4">Autoevaluación (opcional): el niño pide "dame ya la respuesta de 9x6". ¿Qué hace un tutor socrático?</p>
-<div class="inema-check-options space-y-2">
-<button class="block w-full text-left px-4 py-2 rounded-lg bg-dark-700 border border-dark-600 hover:bg-dark-600 transition-colors text-sm" data-inema-check-option="0" type="button">Responde «54» de inmediato: al fin y al cabo, el niño lo pidió.</button>
-<button class="block w-full text-left px-4 py-2 rounded-lg bg-dark-700 border border-dark-600 hover:bg-dark-600 transition-colors text-sm" data-inema-check-option="1" type="button">Devuelve una pregunta que ayuda ("¿ya sabes cuánto es 9x3? ¿Y si duplicamos?") y solo confirma después de que lo intentes.</button>
-<button class="block w-full text-left px-4 py-2 rounded-lg bg-dark-700 border border-dark-600 hover:bg-dark-600 transition-colors text-sm" data-inema-check-option="2" type="button">Dice "incorrecto, piénsalo mejor" y espera en silencio.</button>
+<div class="ARCKHÉ-check-options space-y-2">
+<button class="block w-full text-left px-4 py-2 rounded-lg bg-dark-700 border border-dark-600 hover:bg-dark-600 transition-colors text-sm" data-ARCKHÉ-check-option="0" type="button">Responde «54» de inmediato: al fin y al cabo, el niño lo pidió.</button>
+<button class="block w-full text-left px-4 py-2 rounded-lg bg-dark-700 border border-dark-600 hover:bg-dark-600 transition-colors text-sm" data-ARCKHÉ-check-option="1" type="button">Devuelve una pregunta que ayuda ("¿ya sabes cuánto es 9x3? ¿Y si duplicamos?") y solo confirma después de que lo intentes.</button>
+<button class="block w-full text-left px-4 py-2 rounded-lg bg-dark-700 border border-dark-600 hover:bg-dark-600 transition-colors text-sm" data-ARCKHÉ-check-option="2" type="button">Dice "incorrecto, piénsalo mejor" y espera en silencio.</button>
 </div>
-<div aria-live="polite" class="mt-4 text-sm" data-inema-check-feedback="" role="status"></div>
+<div aria-live="polite" class="mt-4 text-sm" data-ARCKHÉ-check-feedback="" role="status"></div>
 </div>
 <h3 class="text-sm font-semibold text-neutral-400 uppercase tracking-wide mb-3 mt-8">Conceptos clave</h3>
 <div class="grid sm:grid-cols-2 gap-3 mb-6">
@@ -637,9 +637,9 @@ MATERIA: <ex.: 4o="" ano="" do="" matematica="">
 <div class="bg-dark-800 rounded-lg border border-dark-600 p-4"><span class="text-rose-400 font-semibold text-sm">Valor para intentarlo</span><p class="text-sm text-neutral-400 mt-1">Equivocarse con seguridad hace que el niño se arriesgue más.</p></div>
 </div>
 <div class="flex justify-start mt-6">
-<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-rose-500/20 border border-rose-500/30 text-rose-400 hover:bg-rose-500/30 transition-colors" data-inema-read-toggle="" type="button">
-<span aria-hidden="true" class="inema-ico-todo">○</span><span aria-hidden="true" class="inema-ico-done">●</span>
-<span class="inema-label-todo">Marcar como leído</span><span class="inema-label-done">Leído ✓</span>
+<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-rose-500/20 border border-rose-500/30 text-rose-400 hover:bg-rose-500/30 transition-colors" data-ARCKHÉ-read-toggle="" type="button">
+<span aria-hidden="true" class="ARCKHÉ-ico-todo">○</span><span aria-hidden="true" class="ARCKHÉ-ico-done">●</span>
+<span class="ARCKHÉ-label-todo">Marcar como leído</span><span class="ARCKHÉ-label-done">Leído ✓</span>
 </button>
 </div>
 </section>
@@ -670,7 +670,7 @@ MATERIA: <ex.: 4o="" ano="" do="" matematica="">
 <footer class="border-t border-dark-600 py-8 mt-8">
 <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 text-center text-neutral-500 text-sm space-y-2">
 <p>🤖 Jarvis — Tu sistema operativo de IA</p>
-<p>Curso abierto · <a class="text-sky-400 hover:text-sky-300" href="https://inema.club" rel="noopener" target="_blank">INEMA.CLUB</a> · 2026</p>
+<p>Curso abierto · <a class="text-sky-400 hover:text-sky-300" href="https://ARCKHÉ AI" rel="noopener" target="_blank">ARCKHÉ AI</a> · 2026</p>
 </div>
 </footer>
 <!-- Scripts nucleo v1 -->
@@ -687,7 +687,7 @@ MATERIA: <ex.: 4o="" ano="" do="" matematica="">
       const tt=document.getElementById('theme-toggle'), di=document.getElementById('theme-toggle-dark-icon'), li=document.getElementById('theme-toggle-light-icon'), html=document.documentElement;
       function sync(){ if(html.classList.contains('dark')){ li.classList.remove('hidden'); di.classList.add('hidden'); } else { di.classList.remove('hidden'); li.classList.add('hidden'); } }
       sync();
-      if(tt) tt.addEventListener('click', ()=>{ html.classList.toggle('dark'); localStorage.setItem('theme', html.classList.contains('dark')?'dark':'light'); if(window.INEMA&&INEMA.setPref){ INEMA.setPref('theme', html.classList.contains('dark')?'inema-dark':'claro'); } sync(); });
+      if(tt) tt.addEventListener('click', ()=>{ html.classList.toggle('dark'); localStorage.setItem('theme', html.classList.contains('dark')?'dark':'light'); if(window.ARCKHÉ&&ARCKHÉ.setPref){ ARCKHÉ.setPref('theme', html.classList.contains('dark')?'ARCKHÉ-dark':'claro'); } sync(); });
     })();
     function openModal(id){ const m=document.getElementById(id); if(m){ m.classList.remove('hidden'); document.body.style.overflow='hidden'; } }
     function closeModal(){ document.querySelectorAll('.modal').forEach(m=>m.classList.add('hidden')); document.body.style.overflow='auto'; }
@@ -696,14 +696,14 @@ MATERIA: <ex.: 4o="" ano="" do="" matematica="">
 <!-- Camada de aprendizagem -->
 <script src="../../../assets/learn.js"></script>
 <script>
-    if (window.INEMA && typeof window.INEMA.init === 'function') { window.INEMA.init(); }
+    if (window.ARCKHÉ && typeof window.ARCKHÉ.init === 'function') { window.ARCKHÉ.init(); }
     document.addEventListener('click', function(e){
-      var r = e.target.closest('[data-inema-resume]');
-      if (r && window.INEMA && INEMA.resume) { e.preventDefault(); INEMA.resume(); }
+      var r = e.target.closest('[data-ARCKHÉ-resume]');
+      if (r && window.ARCKHÉ && ARCKHÉ.resume) { e.preventDefault(); ARCKHÉ.resume(); }
     });
     document.addEventListener('DOMContentLoaded', function(){
-      if (window.INEMA && INEMA.registerCheck) {
-        INEMA.registerCheck('modulo-6-1#q1', {
+      if (window.ARCKHÉ && ARCKHÉ.registerCheck) {
+        ARCKHÉ.registerCheck('modulo-6-1#q1', {
           answer: 1,
           explain: {
             0: 'Esse e o chatbot comum — entregar a resposta na hora mata a oportunidade de a crianca pensar.',

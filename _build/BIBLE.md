@@ -1,6 +1,6 @@
-# BIBLE — Curso "Jarvis: Seu Sistema Operacional de IA" (INEMA.CLUB, formato-curso-v2)
+# BIBLE — Curso "Jarvis: Seu Sistema Operacional de IA" (ARCKHÉ AI, formato-curso-v2)
 
-Fonte única de verdade para construir CADA página. courseId = `jarvis`. Emoji = 🤖. Público = **LEIGOS** (PT-BR). Tom = direto, caloroso, didático; **define cada termo técnico na 1ª vez** (estilo "Novo aqui?"). Dark premium INEMA. Tudo self-contained (Tailwind CDN + learn.css/js por caminho relativo).
+Fonte única de verdade para construir CADA página. courseId = `jarvis`. Emoji = 🤖. Público = **LEIGOS** (PT-BR). Tom = direto, caloroso, didático; **define cada termo técnico na 1ª vez** (estilo "Novo aqui?"). Dark premium ARCKHÉ. Tudo self-contained (Tailwind CDN + learn.css/js por caminho relativo).
 
 ---
 
@@ -16,8 +16,8 @@ Toda página de trilha/módulo = **HEAD-inner.html** (do `_build/`) + seu `<main
 
 ### Regras v2 que NêO podem ser violadas (checklist resumido)
 - Botões `justify-start` (esquerda). Tópicos com **número em círculo**, nunca seta.
-- Índice de trilha: header com badge+stats; **"Mapa da trilha"** (grid de cards-âncora `#modulo-X-Y`, header `justify-between` X.Y/duraçêo, emoji, subtítulo PUNCHY 3-5 palavras); h2 `Conteudo detalhado`; cards de módulo com **6 tópicos expansíveis** (cada um com 3 seções: "O que é / Por que aprender / Conceitos-chave") + botões `Ver em Modal` (iframe) e `Ver Completo`. Cada card de módulo tem `id="modulo-X-Y"` e `data-inema-module="X-Y" data-inema-track="N"`.
-- Módulo: breadcrumb; header (badge MODULO X.Y + título `text-3xl/4xl` + stats); **6 `<section id="topico-N" data-inema-topic="modulo-X-Y#topico-N">`**, cada uma: número em círculo grande (w-12 h-12) + h2 `text-2xl`; parágrafos com `data-inema-block="mX-Y-tN-pK"`; **VARIEDADE** de boxes (conceito gradiente, dados azul, dica primary, grid ✓/✗ emerald/red, timeline, alerta red, "Novo aqui?" glossário); termina com grid "Conceitos-chave" (4 mini-cards) + **botêo marcar-como-lido** (copie verbatim do exemplar). Resumo final com checklist + próximo módulo + CTAs.
+- Índice de trilha: header com badge+stats; **"Mapa da trilha"** (grid de cards-âncora `#modulo-X-Y`, header `justify-between` X.Y/duraçêo, emoji, subtítulo PUNCHY 3-5 palavras); h2 `Conteudo detalhado`; cards de módulo com **6 tópicos expansíveis** (cada um com 3 seções: "O que é / Por que aprender / Conceitos-chave") + botões `Ver em Modal` (iframe) e `Ver Completo`. Cada card de módulo tem `id="modulo-X-Y"` e `data-ARCKHÉ-module="X-Y" data-ARCKHÉ-track="N"`.
+- Módulo: breadcrumb; header (badge MODULO X.Y + título `text-3xl/4xl` + stats); **6 `<section id="topico-N" data-ARCKHÉ-topic="modulo-X-Y#topico-N">`**, cada uma: número em círculo grande (w-12 h-12) + h2 `text-2xl`; parágrafos com `data-ARCKHÉ-block="mX-Y-tN-pK"`; **VARIEDADE** de boxes (conceito gradiente, dados azul, dica primary, grid ✓/✗ emerald/red, timeline, alerta red, "Novo aqui?" glossário); termina com grid "Conceitos-chave" (4 mini-cards) + **botêo marcar-como-lido** (copie verbatim do exemplar). Resumo final com checklist + próximo módulo + CTAs.
 - **≥1 SVG futurista inline por módulo** (cor da trilha + ciano, defs com id prefixado `mXY-…`, `role="img"`+`aria-label`, painel `rounded-2xl border border-COR-500/30 bg-dark-900/40`, legenda que ENSINA). Use mais de 1 quando ajudar. Índice de trilha: **1 hero SVG**.
 - **Visual-first:** cada conceito-chave ganha apoio visual + legenda. Módulos práticos: **≥1 exemplo copy-run REAL** (code box `font-mono`, com objetivo + bloco colável + como verificar; parta variável = `<isto-voce-troca>`).
 - 500–800 linhas por módulo, sem template repetido 6×.

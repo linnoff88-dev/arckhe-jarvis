@@ -4,31 +4,31 @@
 <head>
 <meta charset="utf-8"/>
 <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
-<meta content="jarvis" name="inema-course"/>
-<title>Module 2.2 — The family at home: OpenClaw, GravityClaw, Hermes, and Intelecto | Jarvis · INEMA.CLUB</title>
+<meta content="jarvis" name="ARCKHÉ-course"/>
+<title>Module 2.2 — The family at home: OpenClaw, GravityClaw, Hermes, and Intelecto | Jarvis · ARCKHÉ AI</title>
 <meta content="Get to know the five systems in the course ecosystem—OpenClaw, GravityClaw, Intelecto, Antidote, and Hermes—and what each teaches about building a Jarvis that is safe, lean, and that you truly understand." name="description"/>
 <!-- ANTI-FOUC: bloqueante, ANTES do Tailwind. Default dark no erro. -->
 <script>
   (function () {
     try {
       var html = document.documentElement;
-      var DEF = { theme: 'inema-dark', font: 'inter', fontScale: 100, lineWidth: 68, leading: 1.7, accent: 'emerald' };
+      var DEF = { theme: 'ARCKHÉ-dark', font: 'inter', fontScale: 100, lineWidth: 68, leading: 1.7, accent: 'emerald' };
       function clone(o){var r={};for(var x in o)r[x]=o[x];return r;}
       var p = clone(DEF);
       try {
-        var raw = localStorage.getItem('inema.prefs');
+        var raw = localStorage.getItem('ARCKHÉ.prefs');
         if (raw) { var parsed = JSON.parse(raw); if (parsed && typeof parsed==='object'){ for (var k in DEF) if (parsed[k]!=null) p[k]=parsed[k]; } }
-        else { var legacy = localStorage.getItem('theme'); if (legacy==='light') p.theme='claro'; else if (legacy==='dark') p.theme='inema-dark'; }
+        else { var legacy = localStorage.getItem('theme'); if (legacy==='light') p.theme='claro'; else if (legacy==='dark') p.theme='ARCKHÉ-dark'; }
       } catch (e) { p = clone(DEF); }
-      var THEMES = { 'inema-dark':{dark:true,attr:null,cs:'dark'},'claro':{dark:false,attr:null,cs:'light'},'sepia':{dark:false,attr:'sepia',cs:'light'},'foco':{dark:null,attr:'foco',cs:null},'contraste':{dark:true,attr:'contraste',cs:'dark'} };
-      var t = THEMES[p.theme] || THEMES['inema-dark'];
+      var THEMES = { 'ARCKHÉ-dark':{dark:true,attr:null,cs:'dark'},'claro':{dark:false,attr:null,cs:'light'},'sepia':{dark:false,attr:'sepia',cs:'light'},'foco':{dark:null,attr:'foco',cs:null},'contraste':{dark:true,attr:'contraste',cs:'dark'} };
+      var t = THEMES[p.theme] || THEMES['ARCKHÉ-dark'];
       if (t.dark===true) html.classList.add('dark'); else if (t.dark===false) html.classList.remove('dark');
       if (t.attr) html.setAttribute('data-theme', t.attr); else html.removeAttribute('data-theme');
       html.style.colorScheme = (t.cs ? t.cs : (html.classList.contains('dark') ? 'dark' : 'light'));
       html.setAttribute('data-font', p.font || 'inter');
       html.setAttribute('data-accent', p.accent || 'emerald');
       var s = html.style, scale = (+p.fontScale || 100);
-      s.setProperty('--inema-font-scale', (scale/100).toString());
+      s.setProperty('--ARCKHÉ-font-scale', (scale/100).toString());
       s.setProperty('font-size', scale + '%');
       s.setProperty('--measure', (+p.lineWidth || 68) + 'ch');
       s.setProperty('--lh-body', (+p.leading || 1.7).toString());
@@ -42,7 +42,7 @@
   })();
   </script>
 <!-- MANIFESTO do curso (IDENTICO em TODA pagina) -->
-<script data-inema-manifest="" type="application/json">
+<script data-ARCKHÉ-manifest="" type="application/json">
   {
     "course": "jarvis",
     "tracks": [
@@ -171,8 +171,8 @@
       .wf-a:nth-child(4){animation-delay:.75s} .wf-a:nth-child(5){animation-delay:1s}
     }
   </style>
-<link href="https://inematds.github.io/jarvis/curso/trilha2/modulo-2-2.html" hreflang="pt-BR" rel="alternate"/><link href="https://inematds.github.io/jarvis/en/curso/trilha2/modulo-2-2.html" hreflang="en" rel="alternate"/><link href="https://inematds.github.io/jarvis/es/curso/trilha2/modulo-2-2.html" hreflang="es" rel="alternate"/></head>
-<body class="bg-dark-900 text-neutral-100 min-h-screen"><div class="inema-lang" style="position:fixed;right:14px;bottom:14px;z-index:9999;display:flex;gap:2px;padding:4px;border-radius:10px;background:rgba(12,12,16,.82);border:1px solid rgba(226,162,59,.45);font:600 12px/1 Sora,Inter,system-ui,sans-serif;backdrop-filter:blur(8px)" translate="no"><a href="../../../curso/trilha2/modulo-2-2.html" hreflang="pt-BR" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#e9e9ee">PT</a><a href="modulo-2-2.html" hreflang="en" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#1a1206;background:#E2A23B">EN</a><a href="../../../es/curso/trilha2/modulo-2-2.html" hreflang="es" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#e9e9ee">ES</a></div>
+<link href="https://linnoff88-dev.github.io/arckhe-/curso/trilha2/modulo-2-2.html" hreflang="pt-BR" rel="alternate"/><link href="https://linnoff88-dev.github.io/arckhe-/en/curso/trilha2/modulo-2-2.html" hreflang="en" rel="alternate"/><link href="https://linnoff88-dev.github.io/arckhe-/es/curso/trilha2/modulo-2-2.html" hreflang="es" rel="alternate"/></head>
+<body class="bg-dark-900 text-neutral-100 min-h-screen"><div class="ARCKHÉ-lang" style="position:fixed;right:14px;bottom:14px;z-index:9999;display:flex;gap:2px;padding:4px;border-radius:10px;background:rgba(12,12,16,.82);border:1px solid rgba(226,162,59,.45);font:600 12px/1 Sora,Inter,system-ui,sans-serif;backdrop-filter:blur(8px)" translate="no"><a href="../../../curso/trilha2/modulo-2-2.html" hreflang="pt-BR" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#e9e9ee">PT</a><a href="modulo-2-2.html" hreflang="en" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#1a1206;background:#E2A23B">EN</a><a href="../../../es/curso/trilha2/modulo-2-2.html" hreflang="es" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#e9e9ee">ES</a></div>
 <a class="skip sr-only focus:not-sr-only focus:absolute focus:z-50 focus:top-2 focus:left-2 focus:px-4 focus:py-2 focus:bg-primary focus:text-dark-900 focus:rounded-lg" href="#conteudo">Skip to content</a>
 <!-- NAVIGATION (completo, identico em todas as paginas) -->
 <nav class="sticky top-0 z-50 bg-dark-900/95 backdrop-blur-sm border-b border-dark-600">
@@ -184,7 +184,7 @@
 <span class="font-bold text-lg hidden sm:inline">Jarvis</span>
 </a>
 <span class="text-neutral-600">|</span>
-<a class="text-sky-400 hover:text-sky-300 text-sm font-medium" href="https://inema.club" rel="noopener" target="_blank">INEMA.CLUB</a>
+<a class="text-sky-400 hover:text-sky-300 text-sm font-medium" href="https://ARCKHÉ AI" rel="noopener" target="_blank">ARCKHÉ AI</a>
 </div>
 <div class="flex items-center space-x-1 sm:space-x-2">
 <a class="px-3 py-1.5 rounded-lg text-sm font-semibold text-neutral-400 hover:text-emerald-400 hover:bg-emerald-500/10 transition-colors" href="../trilha1/index.html" id="nav-t1">
@@ -205,57 +205,57 @@
 <a class="px-3 py-1.5 rounded-lg text-sm font-semibold text-neutral-400 hover:text-rose-400 hover:bg-rose-500/10 transition-colors" href="../trilha6/index.html" id="nav-t6">
 <span class="sm:hidden">T6</span><span class="hidden sm:inline">Children</span>
 </a>
-<button class="inline-flex items-center gap-1.5 px-2.5 py-1.5 rounded-lg text-neutral-300 hover:text-neutral-100 hover:bg-dark-700 transition-colors text-sm" data-inema-journey-open="" title="My journey" type="button">
+<button class="inline-flex items-center gap-1.5 px-2.5 py-1.5 rounded-lg text-neutral-300 hover:text-neutral-100 hover:bg-dark-700 transition-colors text-sm" data-ARCKHÉ-journey-open="" title="My journey" type="button">
 <span aria-hidden="true">◷</span><span class="hidden md:inline">Journey</span>
-<span class="inema-journey-badge hidden" data-count="0" data-inema-journey-badge=""></span>
+<span class="ARCKHÉ-journey-badge hidden" data-count="0" data-ARCKHÉ-journey-badge=""></span>
 </button>
 <div class="relative">
-<button aria-expanded="false" class="inline-flex items-center gap-1.5 px-2.5 py-1.5 rounded-lg text-neutral-300 hover:text-neutral-100 hover:bg-dark-700 transition-colors text-sm" data-inema-appearance-toggle="[data-inema-appearance]" title="Appearance" type="button">
+<button aria-expanded="false" class="inline-flex items-center gap-1.5 px-2.5 py-1.5 rounded-lg text-neutral-300 hover:text-neutral-100 hover:bg-dark-700 transition-colors text-sm" data-ARCKHÉ-appearance-toggle="[data-ARCKHÉ-appearance]" title="Appearance" type="button">
 <span aria-hidden="true">◑</span><span class="hidden md:inline">Appearance</span>
 </button>
-<div class="inema-appearance-pop hidden absolute right-0 mt-2 w-72 p-4 rounded-xl bg-dark-800 border border-dark-600 shadow-2xl z-50 space-y-3 text-left" data-inema-appearance="">
+<div class="ARCKHÉ-appearance-pop hidden absolute right-0 mt-2 w-72 p-4 rounded-xl bg-dark-800 border border-dark-600 shadow-2xl z-50 space-y-3 text-left" data-ARCKHÉ-appearance="">
 <div>
 <p class="text-xs text-neutral-400 mb-1.5">Theme</p>
-<div class="inema-segment flex flex-wrap gap-1.5">
-<button class="px-2.5 py-1 rounded-md bg-dark-700 border border-dark-600 text-xs" data-inema-set-theme="inema-dark">Dark</button>
-<button class="px-2.5 py-1 rounded-md bg-dark-700 border border-dark-600 text-xs" data-inema-set-theme="claro">Clear</button>
-<button class="px-2.5 py-1 rounded-md bg-dark-700 border border-dark-600 text-xs" data-inema-set-theme="sepia">Sepia</button>
-<button class="px-2.5 py-1 rounded-md bg-dark-700 border border-dark-600 text-xs" data-inema-set-theme="foco">Focus</button>
-<button class="px-2.5 py-1 rounded-md bg-dark-700 border border-dark-600 text-xs" data-inema-set-theme="contraste">High contrast</button>
+<div class="ARCKHÉ-segment flex flex-wrap gap-1.5">
+<button class="px-2.5 py-1 rounded-md bg-dark-700 border border-dark-600 text-xs" data-ARCKHÉ-set-theme="ARCKHÉ-dark">Dark</button>
+<button class="px-2.5 py-1 rounded-md bg-dark-700 border border-dark-600 text-xs" data-ARCKHÉ-set-theme="claro">Clear</button>
+<button class="px-2.5 py-1 rounded-md bg-dark-700 border border-dark-600 text-xs" data-ARCKHÉ-set-theme="sepia">Sepia</button>
+<button class="px-2.5 py-1 rounded-md bg-dark-700 border border-dark-600 text-xs" data-ARCKHÉ-set-theme="foco">Focus</button>
+<button class="px-2.5 py-1 rounded-md bg-dark-700 border border-dark-600 text-xs" data-ARCKHÉ-set-theme="contraste">High contrast</button>
 </div>
 </div>
 <div>
 <p class="text-xs text-neutral-400 mb-1.5">Source</p>
-<div class="inema-segment flex flex-wrap gap-1.5">
-<button class="px-2.5 py-1 rounded-md bg-dark-700 border border-dark-600 text-xs" data-inema-set-font="inter">Inter</button>
-<button class="px-2.5 py-1 rounded-md bg-dark-700 border border-dark-600 text-xs" data-inema-set-font="system">System</button>
-<button class="px-2.5 py-1 rounded-md bg-dark-700 border border-dark-600 text-xs" data-inema-set-font="leitura">Reading</button>
+<div class="ARCKHÉ-segment flex flex-wrap gap-1.5">
+<button class="px-2.5 py-1 rounded-md bg-dark-700 border border-dark-600 text-xs" data-ARCKHÉ-set-font="inter">Inter</button>
+<button class="px-2.5 py-1 rounded-md bg-dark-700 border border-dark-600 text-xs" data-ARCKHÉ-set-font="system">System</button>
+<button class="px-2.5 py-1 rounded-md bg-dark-700 border border-dark-600 text-xs" data-ARCKHÉ-set-font="leitura">Reading</button>
 </div>
 </div>
 <div>
 <p class="text-xs text-neutral-400 mb-1.5">Size</p>
-<div class="inema-segment flex flex-wrap gap-1.5">
-<button class="px-2.5 py-1 rounded-md bg-dark-700 border border-dark-600 text-xs" data-inema-set-fontscale="100">A</button>
-<button class="px-2.5 py-1 rounded-md bg-dark-700 border border-dark-600 text-xs" data-inema-set-fontscale="112">A+</button>
-<button class="px-2.5 py-1 rounded-md bg-dark-700 border border-dark-600 text-xs" data-inema-set-fontscale="125">A++</button>
+<div class="ARCKHÉ-segment flex flex-wrap gap-1.5">
+<button class="px-2.5 py-1 rounded-md bg-dark-700 border border-dark-600 text-xs" data-ARCKHÉ-set-fontscale="100">A</button>
+<button class="px-2.5 py-1 rounded-md bg-dark-700 border border-dark-600 text-xs" data-ARCKHÉ-set-fontscale="112">A+</button>
+<button class="px-2.5 py-1 rounded-md bg-dark-700 border border-dark-600 text-xs" data-ARCKHÉ-set-fontscale="125">A++</button>
 </div>
 </div>
 <div>
 <p class="text-xs text-neutral-400 mb-1.5">Subtext</p>
-<div class="inema-segment flex flex-wrap gap-1.5">
-<button class="px-2.5 py-1 rounded-md bg-dark-700 border border-dark-600 text-xs" data-inema-set-leading="1.45">Compact</button>
-<button class="px-2.5 py-1 rounded-md bg-dark-700 border border-dark-600 text-xs" data-inema-set-leading="1.7">Comfortable</button>
+<div class="ARCKHÉ-segment flex flex-wrap gap-1.5">
+<button class="px-2.5 py-1 rounded-md bg-dark-700 border border-dark-600 text-xs" data-ARCKHÉ-set-leading="1.45">Compact</button>
+<button class="px-2.5 py-1 rounded-md bg-dark-700 border border-dark-600 text-xs" data-ARCKHÉ-set-leading="1.7">Comfortable</button>
 </div>
 </div>
 <div>
 <p class="text-xs text-neutral-400 mb-1.5">Accent</p>
-<div class="inema-accent-grid flex flex-wrap gap-2">
-<button class="w-6 h-6 rounded-full bg-emerald-500 border border-dark-600" data-inema-set-accent="emerald" title="Emerald"></button>
-<button class="w-6 h-6 rounded-full bg-blue-500 border border-dark-600" data-inema-set-accent="blue" title="Blue"></button>
-<button class="w-6 h-6 rounded-full bg-purple-500 border border-dark-600" data-inema-set-accent="purple" title="Purple"></button>
-<button class="w-6 h-6 rounded-full bg-amber-500 border border-dark-600" data-inema-set-accent="amber" title="Amber"></button>
-<button class="w-6 h-6 rounded-full bg-teal-500 border border-dark-600" data-inema-set-accent="teal" title="Teal"></button>
-<button class="w-6 h-6 rounded-full bg-rose-500 border border-dark-600" data-inema-set-accent="rose" title="Rose"></button>
+<div class="ARCKHÉ-accent-grid flex flex-wrap gap-2">
+<button class="w-6 h-6 rounded-full bg-emerald-500 border border-dark-600" data-ARCKHÉ-set-accent="emerald" title="Emerald"></button>
+<button class="w-6 h-6 rounded-full bg-blue-500 border border-dark-600" data-ARCKHÉ-set-accent="blue" title="Blue"></button>
+<button class="w-6 h-6 rounded-full bg-purple-500 border border-dark-600" data-ARCKHÉ-set-accent="purple" title="Purple"></button>
+<button class="w-6 h-6 rounded-full bg-amber-500 border border-dark-600" data-ARCKHÉ-set-accent="amber" title="Amber"></button>
+<button class="w-6 h-6 rounded-full bg-teal-500 border border-dark-600" data-ARCKHÉ-set-accent="teal" title="Teal"></button>
+<button class="w-6 h-6 rounded-full bg-rose-500 border border-dark-600" data-ARCKHÉ-set-accent="rose" title="Rose"></button>
 </div>
 </div>
 </div>
@@ -291,31 +291,31 @@
 <div class="lg:flex lg:gap-10">
 <!-- TOC sticky -->
 <aside class="lg:w-56 lg:flex-shrink-0 mb-8 lg:mb-0">
-<nav aria-label="Page index" class="lg:sticky lg:top-20" data-inema-toc="">
-<p class="text-sm text-neutral-400 mb-2">Section <span class="inema-toc-pos" data-inema-section-counter="">1</span> out of 6</p>
+<nav aria-label="Page index" class="lg:sticky lg:top-20" data-ARCKHÉ-toc="">
+<p class="text-sm text-neutral-400 mb-2">Section <span class="ARCKHÉ-toc-pos" data-ARCKHÉ-section-counter="">1</span> out of 6</p>
 <ol class="space-y-1 text-sm">
-<li><a class="inema-toc-link block py-1 px-2 rounded text-neutral-400 hover:text-blue-400" href="#topico-1">1. OpenClaw, the original</a></li>
-<li><a class="inema-toc-link block py-1 px-2 rounded text-neutral-400 hover:text-blue-400" href="#topico-2">2. GravityClaw, lean and secure</a></li>
-<li><a class="inema-toc-link block py-1 px-2 rounded text-neutral-400 hover:text-blue-400" href="#topico-3">3. Intellect, the anti-framework</a></li>
-<li><a class="inema-toc-link block py-1 px-2 rounded text-neutral-400 hover:text-blue-400" href="#topico-4">4. Antidote</a></li>
-<li><a class="inema-toc-link block py-1 px-2 rounded text-neutral-400 hover:text-blue-400" href="#topico-5">5. Hermes / claude-hermes-os</a></li>
-<li><a class="inema-toc-link block py-1 px-2 rounded text-neutral-400 hover:text-blue-400" href="#topico-6">6. The safety lesson</a></li>
+<li><a class="ARCKHÉ-toc-link block py-1 px-2 rounded text-neutral-400 hover:text-blue-400" href="#topico-1">1. OpenClaw, the original</a></li>
+<li><a class="ARCKHÉ-toc-link block py-1 px-2 rounded text-neutral-400 hover:text-blue-400" href="#topico-2">2. GravityClaw, lean and secure</a></li>
+<li><a class="ARCKHÉ-toc-link block py-1 px-2 rounded text-neutral-400 hover:text-blue-400" href="#topico-3">3. Intellect, the anti-framework</a></li>
+<li><a class="ARCKHÉ-toc-link block py-1 px-2 rounded text-neutral-400 hover:text-blue-400" href="#topico-4">4. Antidote</a></li>
+<li><a class="ARCKHÉ-toc-link block py-1 px-2 rounded text-neutral-400 hover:text-blue-400" href="#topico-5">5. Hermes / claude-hermes-os</a></li>
+<li><a class="ARCKHÉ-toc-link block py-1 px-2 rounded text-neutral-400 hover:text-blue-400" href="#topico-6">6. The safety lesson</a></li>
 </ol>
-<div aria-label="Module 2.2 progress" aria-valuemax="100" aria-valuemin="0" class="mt-4" data-inema-meter="modulo:2-2" role="progressbar">
-<div class="inema-bar h-1.5 rounded-full bg-dark-700 overflow-hidden mb-1"><div class="inema-bar__fill h-full bg-blue-500" data-inema-meter-fill="" style="width:0%"></div></div>
-<span class="text-xs text-neutral-500"><span data-inema-meter-frac="">0 of 6</span> · <span data-inema-meter-pct="">0%</span></span>
+<div aria-label="Module 2.2 progress" aria-valuemax="100" aria-valuemin="0" class="mt-4" data-ARCKHÉ-meter="modulo:2-2" role="progressbar">
+<div class="ARCKHÉ-bar h-1.5 rounded-full bg-dark-700 overflow-hidden mb-1"><div class="ARCKHÉ-bar__fill h-full bg-blue-500" data-ARCKHÉ-meter-fill="" style="width:0%"></div></div>
+<span class="text-xs text-neutral-500"><span data-ARCKHÉ-meter-frac="">0 of 6</span> · <span data-ARCKHÉ-meter-pct="">0%</span></span>
 </div>
 </nav>
 </aside>
-<div class="lg:flex-1 min-w-0 inema-prose">
+<div class="lg:flex-1 min-w-0 ARCKHÉ-prose">
 <!-- TOPICO 1 -->
-<section class="mb-16" data-inema-topic="modulo-2-2#topico-1" id="topico-1">
+<section class="mb-16" data-ARCKHÉ-topic="modulo-2-2#topico-1" id="topico-1">
 <div class="flex items-center space-x-4 mb-6">
 <span class="flex items-center justify-center w-12 h-12 rounded-full bg-blue-500/20 text-blue-400 font-bold text-xl flex-shrink-0">1</span>
 <h2 class="text-2xl font-bold">🦾 OpenClaw, the original</h2>
 </div>
-<p class="text-neutral-300 mb-6 leading-relaxed" data-inema-block="m22-t1-p1">Every family has an older sibling who paved the way—and here it’s called <strong class="text-blue-400">OpenClaw</strong>. Released in early 2026, it became a phenomenon: it surpassed <strong>250 thousand stars on GitHub</strong> (a “star” is the equivalent of a like from developers), proving that many people wanted the same thing — a personal AI assistant that chats, remembers, and acts, running under your control instead of inside a company’s closed chatbot.</p>
-<p class="text-neutral-300 mb-6 leading-relaxed" data-inema-block="m22-t1-p2">OpenClaw delivered practically everything you can imagine in a “Jarvis”: multiple <strong>channels</strong> (the ways to talk to it — Telegram, web, voice), the <strong>tool loop</strong> (the cycle where the assistant decides to call a tool, reads the result, and continues), memory, voice, and a huge catalog of <strong>700+ community skills</strong> (ready-made recipes anyone could download). There was even <strong>heartbeat</strong> — an automatic "heartbeat" that makes the agent wake up on its own from time to time for scheduled tasks. Ambitious and complete. The problem wasn’t the vision; it was the price it demanded.</p>
+<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHÉ-block="m22-t1-p1">Every family has an older sibling who paved the way—and here it’s called <strong class="text-blue-400">OpenClaw</strong>. Released in early 2026, it became a phenomenon: it surpassed <strong>250 thousand stars on GitHub</strong> (a “star” is the equivalent of a like from developers), proving that many people wanted the same thing — a personal AI assistant that chats, remembers, and acts, running under your control instead of inside a company’s closed chatbot.</p>
+<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHÉ-block="m22-t1-p2">OpenClaw delivered practically everything you can imagine in a “Jarvis”: multiple <strong>channels</strong> (the ways to talk to it — Telegram, web, voice), the <strong>tool loop</strong> (the cycle where the assistant decides to call a tool, reads the result, and continues), memory, voice, and a huge catalog of <strong>700+ community skills</strong> (ready-made recipes anyone could download). There was even <strong>heartbeat</strong> — an automatic "heartbeat" that makes the agent wake up on its own from time to time for scheduled tasks. Ambitious and complete. The problem wasn’t the vision; it was the price it demanded.</p>
 <div class="bg-blue-900/20 rounded-xl border border-blue-500/30 p-6 mb-6">
 <h3 class="text-lg font-semibold text-blue-400 mb-3 flex items-center"><span class="mr-2">📊</span> OpenClaw in numbers</h3>
 <ul class="space-y-2 text-neutral-300 text-sm">
@@ -341,20 +341,20 @@
 <div class="bg-dark-800 rounded-lg border border-dark-600 p-4"><span class="text-blue-400 font-semibold text-sm">Clutter</span><p class="text-sm text-neutral-400 mt-1">100K+ lines and up to US$5K/month — power with high costs and risks.</p></div>
 </div>
 <div class="flex justify-start">
-<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-blue-500/20 border border-blue-500/30 text-blue-400 hover:bg-blue-500/30 transition-colors" data-inema-read-toggle="" type="button">
-<span aria-hidden="true" class="inema-ico-todo">○</span><span aria-hidden="true" class="inema-ico-done">●</span>
-<span class="inema-label-todo">Mark as read</span><span class="inema-label-done">Read ✓</span>
+<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-blue-500/20 border border-blue-500/30 text-blue-400 hover:bg-blue-500/30 transition-colors" data-ARCKHÉ-read-toggle="" type="button">
+<span aria-hidden="true" class="ARCKHÉ-ico-todo">○</span><span aria-hidden="true" class="ARCKHÉ-ico-done">●</span>
+<span class="ARCKHÉ-label-todo">Mark as read</span><span class="ARCKHÉ-label-done">Read ✓</span>
 </button>
 </div>
 </section>
 <!-- TOPICO 2 -->
-<section class="mb-16" data-inema-topic="modulo-2-2#topico-2" id="topico-2">
+<section class="mb-16" data-ARCKHÉ-topic="modulo-2-2#topico-2" id="topico-2">
 <div class="flex items-center space-x-4 mb-6">
 <span class="flex items-center justify-center w-12 h-12 rounded-full bg-blue-500/20 text-blue-400 font-bold text-xl flex-shrink-0">2</span>
 <h2 class="text-2xl font-bold">🛡️ GravityClaw, lean and secure</h2>
 </div>
-<p class="text-neutral-300 mb-6 leading-relaxed" data-inema-block="m22-t2-p1">If OpenClaw was the ambitious, exposed sibling, <strong class="text-blue-400">GravityClaw</strong> and the concise, careful answer. It's a <strong>reimplementation</strong> (a ground-up rewrite of the same idea) built in TypeScript, with a motto that sums it all up: <em>"a lean, secure, and fully understood personal agent"</em>. "Lean" means streamlined — only what's necessary. And "fully understood" is the most important part: code small enough for you to read and understand every piece yourself.</p>
-<p class="text-neutral-300 mb-6 leading-relaxed" data-inema-block="m22-t2-p2">GravityClaw’s first major decision was to close the door that sank OpenClaw: <strong>Telegram only</strong>, and because <strong>long polling</strong>. Long polling is a technique where YOUR program calls the Telegram server to ask, "Any new messages?", instead of opening a web server and waiting for the world to knock on your door. The practical effect: <strong class="text-blue-400">zero open ports</strong> on the internet—those 42.665 exposed instances simply can't happen here.</p>
+<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHÉ-block="m22-t2-p1">If OpenClaw was the ambitious, exposed sibling, <strong class="text-blue-400">GravityClaw</strong> and the concise, careful answer. It's a <strong>reimplementation</strong> (a ground-up rewrite of the same idea) built in TypeScript, with a motto that sums it all up: <em>"a lean, secure, and fully understood personal agent"</em>. "Lean" means streamlined — only what's necessary. And "fully understood" is the most important part: code small enough for you to read and understand every piece yourself.</p>
+<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHÉ-block="m22-t2-p2">GravityClaw’s first major decision was to close the door that sank OpenClaw: <strong>Telegram only</strong>, and because <strong>long polling</strong>. Long polling is a technique where YOUR program calls the Telegram server to ask, "Any new messages?", instead of opening a web server and waiting for the world to knock on your door. The practical effect: <strong class="text-blue-400">zero open ports</strong> on the internet—those 42.665 exposed instances simply can't happen here.</p>
 <div class="rounded-2xl border border-blue-500/30 bg-dark-900/40 p-3 sm:p-4 mb-6 overflow-hidden">
 <svg aria-label="Comparison: OpenClaw opens a web server exposed to the entire internet; GravityClaw uses long polling, with no ports, communicating only with Telegram" class="w-full h-auto" role="img" viewbox="0 0 980 240">
 <defs>
@@ -388,7 +388,7 @@
 </svg>
 <p class="text-xs text-neutral-400 mt-1 px-1">On the left, OpenClaw <span class="text-red-400">opens a door</span> and the entire internet can reach it; on the right, GravityClaw <span class="text-blue-400">only connects to Telegram</span> asking whether a message has arrived — no one can initiate a connection with it. Same function, opposite risk.</p>
 </div>
-<p class="text-neutral-300 mb-6 leading-relaxed" data-inema-block="m22-t2-p3">The second decision was about tools. Instead of the stranger’s skill catalog that contaminated OpenClaw, GravityClaw is <strong>MCP only</strong>. MCP (Model Context Protocol) is an open standard created by Anthropic for connecting tools to agents — think of it as the "USB for AI tools": each integration is a standardized connector and <strong>auditable</strong> (that you can inspect). The rest is consistent with the philosophy: cost <strong>fixed</strong> (about US$200) or running locally, and is built <em>brick-by-brick</em> — brick by brick, with each piece tested before the next.</p>
+<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHÉ-block="m22-t2-p3">The second decision was about tools. Instead of the stranger’s skill catalog that contaminated OpenClaw, GravityClaw is <strong>MCP only</strong>. MCP (Model Context Protocol) is an open standard created by Anthropic for connecting tools to agents — think of it as the "USB for AI tools": each integration is a standardized connector and <strong>auditable</strong> (that you can inspect). The rest is consistent with the philosophy: cost <strong>fixed</strong> (about US$200) or running locally, and is built <em>brick-by-brick</em> — brick by brick, with each piece tested before the next.</p>
 <div class="grid grid-cols-1 md:grid-cols-2 gap-6 mb-6">
 <div class="bg-emerald-900/20 rounded-xl border border-emerald-500/30 p-6">
 <h4 class="font-bold text-emerald-400 mb-4">✓ What GravityClaw chooses</h4>
@@ -417,19 +417,19 @@
 <div class="bg-dark-800 rounded-lg border border-dark-600 p-4"><span class="text-blue-400 font-semibold text-sm">Brick-by-brick</span><p class="text-sm text-neutral-400 mt-1">Build brick by brick, understanding every piece.</p></div>
 </div>
 <div class="flex justify-start">
-<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-blue-500/20 border border-blue-500/30 text-blue-400 hover:bg-blue-500/30 transition-colors" data-inema-read-toggle="" type="button">
-<span aria-hidden="true" class="inema-ico-todo">○</span><span aria-hidden="true" class="inema-ico-done">●</span>
-<span class="inema-label-todo">Mark as read</span><span class="inema-label-done">Read ✓</span>
+<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-blue-500/20 border border-blue-500/30 text-blue-400 hover:bg-blue-500/30 transition-colors" data-ARCKHÉ-read-toggle="" type="button">
+<span aria-hidden="true" class="ARCKHÉ-ico-todo">○</span><span aria-hidden="true" class="ARCKHÉ-ico-done">●</span>
+<span class="ARCKHÉ-label-todo">Mark as read</span><span class="ARCKHÉ-label-done">Read ✓</span>
 </button>
 </div>
 </section>
 <!-- TOPICO 3 -->
-<section class="mb-16" data-inema-topic="modulo-2-2#topico-3" id="topico-3">
+<section class="mb-16" data-ARCKHÉ-topic="modulo-2-2#topico-3" id="topico-3">
 <div class="flex items-center space-x-4 mb-6">
 <span class="flex items-center justify-center w-12 h-12 rounded-full bg-blue-500/20 text-blue-400 font-bold text-xl flex-shrink-0">3</span>
 <h2 class="text-2xl font-bold">🪶 Intellect, the anti-framework</h2>
 </div>
-<p class="text-neutral-300 mb-6 leading-relaxed" data-inema-block="m22-t3-p1">If GravityClaw is lean, the <strong class="text-blue-400">Intellect</strong> takes “less is more” to the extreme. It calls itself <strong>anti-framework</strong>: while a framework is a large, generic structure that you adopt in its entirety (and rarely read), Intelecto is the opposite — about <strong>3,000 lines of Python</strong>, without Docker, without a web dashboard, without layers that hide how things work. The thesis is provocative: <em>code you understand is worth more than code you clone and never read</em>.</p>
+<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHÉ-block="m22-t3-p1">If GravityClaw is lean, the <strong class="text-blue-400">Intellect</strong> takes “less is more” to the extreme. It calls itself <strong>anti-framework</strong>: while a framework is a large, generic structure that you adopt in its entirety (and rarely read), Intelecto is the opposite — about <strong>3,000 lines of Python</strong>, without Docker, without a web dashboard, without layers that hide how things work. The thesis is provocative: <em>code you understand is worth more than code you clone and never read</em>.</p>
 <div class="bg-gradient-to-br from-blue-900/30 to-dark-800 rounded-xl border border-blue-500/30 p-6 mb-6">
 <h3 class="text-lg font-semibold text-blue-400 mb-3 flex items-center"><span class="mr-2">🧩</span> The Intellect’s choices</h3>
 <p class="text-neutral-300 mb-4 text-sm">Every project decision moves toward simplicity and control:</p>
@@ -440,7 +440,7 @@
 <li class="flex items-start gap-2"><span class="text-blue-400 mt-1">•</span><span><strong>Brain:</strong> cloud (via OpenRouter) or local (via Ollama), your choice.</span></li>
 </ul>
 </div>
-<p class="text-neutral-300 mb-6 leading-relaxed" data-inema-block="m22-t3-p2">It's worth unpacking two points. Memory uses <strong>SQLite FTS5 with BM25</strong>: SQLite is a database that fits in a single file; FTS5 is its “full-text search” module; and BM25 is the classic formula that ranks results by relevance (the same idea behind a search engine). In other words: it quickly finds the right note among thousands, without an external service. Its personality lives in <strong>readable files</strong>: o <strong>SOUL.md</strong> stores who it is (values, tone of voice); the <strong>AGENTS.md</strong>, what it always/never does; and the <strong>USER</strong>, who you are. You edit the assistant’s “soul” in a text editor, without programming.</p>
+<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHÉ-block="m22-t3-p2">It's worth unpacking two points. Memory uses <strong>SQLite FTS5 with BM25</strong>: SQLite is a database that fits in a single file; FTS5 is its “full-text search” module; and BM25 is the classic formula that ranks results by relevance (the same idea behind a search engine). In other words: it quickly finds the right note among thousands, without an external service. Its personality lives in <strong>readable files</strong>: o <strong>SOUL.md</strong> stores who it is (values, tone of voice); the <strong>AGENTS.md</strong>, what it always/never does; and the <strong>USER</strong>, who you are. You edit the assistant’s “soul” in a text editor, without programming.</p>
 <div class="bg-primary/10 rounded-xl border border-primary/30 p-5 mb-6">
 <p class="text-sm text-neutral-300"><strong class="text-primary">New here?</strong> A "framework" is a ready-made, general-purpose software structure that you adopt in its entirety. "SQLite" is a lightweight database stored in a single file. "OpenRouter" is a portal that provides access to several cloud models with a single key; "Ollama" is the program that runs models on YOUR computer for free. "SOUL.md" is simply a text file containing the assistant's personality.</p>
 </div>
@@ -452,20 +452,20 @@
 <div class="bg-dark-800 rounded-lg border border-dark-600 p-4"><span class="text-blue-400 font-semibold text-sm">Cloud or local</span><p class="text-sm text-neutral-400 mt-1">OpenRouter (cloud) or Ollama (local), interchangeable without rewriting.</p></div>
 </div>
 <div class="flex justify-start">
-<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-blue-500/20 border border-blue-500/30 text-blue-400 hover:bg-blue-500/30 transition-colors" data-inema-read-toggle="" type="button">
-<span aria-hidden="true" class="inema-ico-todo">○</span><span aria-hidden="true" class="inema-ico-done">●</span>
-<span class="inema-label-todo">Mark as read</span><span class="inema-label-done">Read ✓</span>
+<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-blue-500/20 border border-blue-500/30 text-blue-400 hover:bg-blue-500/30 transition-colors" data-ARCKHÉ-read-toggle="" type="button">
+<span aria-hidden="true" class="ARCKHÉ-ico-todo">○</span><span aria-hidden="true" class="ARCKHÉ-ico-done">●</span>
+<span class="ARCKHÉ-label-todo">Mark as read</span><span class="ARCKHÉ-label-done">Read ✓</span>
 </button>
 </div>
 </section>
 <!-- TOPICO 4 -->
-<section class="mb-16" data-inema-topic="modulo-2-2#topico-4" id="topico-4">
+<section class="mb-16" data-ARCKHÉ-topic="modulo-2-2#topico-4" id="topico-4">
 <div class="flex items-center space-x-4 mb-6">
 <span class="flex items-center justify-center w-12 h-12 rounded-full bg-blue-500/20 text-blue-400 font-bold text-xl flex-shrink-0">4</span>
 <h2 class="text-2xl font-bold">💊 Antidote</h2>
 </div>
-<p class="text-neutral-300 mb-6 leading-relaxed" data-inema-block="m22-t4-p1">O <strong class="text-blue-400">Antidote</strong> and it’s a close relative of Intelecto—the same project, the same stack, at an even leaner stage. Think of it as a "distilled" version of the same idea. Two features make it interesting for anyone just starting out: it <strong>generates a file <code class="text-blue-400 font-mono text-xs">.md</code></strong> that is 100% <strong>tool-agnostic</strong>, and it <strong>comes with a step-by-step build guide</strong>.</p>
-<p class="text-neutral-300 mb-6 leading-relaxed" data-inema-block="m22-t4-p2"><strong>Tool-agnostic</strong> means "not dependent on a specific tool." Antidote produces a description of your assistant as an ordinary text document (<code class="text-blue-400 font-mono text-xs">.md</code>, in Markdown format) — and this same file can be used inside Codex, Gemini, Cursor, or any other AI environment. Instead of tying you to one program, it gives you a portable recipe that travels across platforms.</p>
+<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHÉ-block="m22-t4-p1">O <strong class="text-blue-400">Antidote</strong> and it’s a close relative of Intelecto—the same project, the same stack, at an even leaner stage. Think of it as a "distilled" version of the same idea. Two features make it interesting for anyone just starting out: it <strong>generates a file <code class="text-blue-400 font-mono text-xs">.md</code></strong> that is 100% <strong>tool-agnostic</strong>, and it <strong>comes with a step-by-step build guide</strong>.</p>
+<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHÉ-block="m22-t4-p2"><strong>Tool-agnostic</strong> means "not dependent on a specific tool." Antidote produces a description of your assistant as an ordinary text document (<code class="text-blue-400 font-mono text-xs">.md</code>, in Markdown format) — and this same file can be used inside Codex, Gemini, Cursor, or any other AI environment. Instead of tying you to one program, it gives you a portable recipe that travels across platforms.</p>
 <div class="space-y-4 mb-6">
 <div class="flex items-start space-x-4">
 <div class="flex-shrink-0 w-10 h-10 rounded-full bg-blue-500/20 flex items-center justify-center"><span class="text-blue-400 font-bold">1</span></div>
@@ -492,19 +492,19 @@
 <div class="bg-dark-800 rounded-lg border border-dark-600 p-4"><span class="text-blue-400 font-semibold text-sm">Build guide</span><p class="text-sm text-neutral-400 mt-1">Step-by-step documentation for building from scratch.</p></div>
 </div>
 <div class="flex justify-start">
-<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-blue-500/20 border border-blue-500/30 text-blue-400 hover:bg-blue-500/30 transition-colors" data-inema-read-toggle="" type="button">
-<span aria-hidden="true" class="inema-ico-todo">○</span><span aria-hidden="true" class="inema-ico-done">●</span>
-<span class="inema-label-todo">Mark as read</span><span class="inema-label-done">Read ✓</span>
+<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-blue-500/20 border border-blue-500/30 text-blue-400 hover:bg-blue-500/30 transition-colors" data-ARCKHÉ-read-toggle="" type="button">
+<span aria-hidden="true" class="ARCKHÉ-ico-todo">○</span><span aria-hidden="true" class="ARCKHÉ-ico-done">●</span>
+<span class="ARCKHÉ-label-todo">Mark as read</span><span class="ARCKHÉ-label-done">Read ✓</span>
 </button>
 </div>
 </section>
 <!-- TOPICO 5 -->
-<section class="mb-16" data-inema-topic="modulo-2-2#topico-5" id="topico-5">
+<section class="mb-16" data-ARCKHÉ-topic="modulo-2-2#topico-5" id="topico-5">
 <div class="flex items-center space-x-4 mb-6">
 <span class="flex items-center justify-center w-12 h-12 rounded-full bg-blue-500/20 text-blue-400 font-bold text-xl flex-shrink-0">5</span>
 <h2 class="text-2xl font-bold">🪽 Hermes / claude-hermes-os</h2>
 </div>
-<p class="text-neutral-300 mb-6 leading-relaxed" data-inema-block="m22-t5-p1">Be careful not to confuse them: there are <strong>two</strong> projects with similar names, and they do different things. The <strong class="text-blue-400">Hermes</strong> and it’s a self-hosted agent ("self-hosted" = hosted and run by you) with the brand <em>"one brain, many mouths"</em> — a single AI core talking through several channels and able to use several models. The <strong class="text-blue-400">claude-hermes-os</strong> and it’s something else: a <strong>read-only local dashboard</strong> (read-only) what you already have, without acting on your behalf.</p>
+<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHÉ-block="m22-t5-p1">Be careful not to confuse them: there are <strong>two</strong> projects with similar names, and they do different things. The <strong class="text-blue-400">Hermes</strong> and it’s a self-hosted agent ("self-hosted" = hosted and run by you) with the brand <em>"one brain, many mouths"</em> — a single AI core talking through several channels and able to use several models. The <strong class="text-blue-400">claude-hermes-os</strong> and it’s something else: a <strong>read-only local dashboard</strong> (read-only) what you already have, without acting on your behalf.</p>
 <div class="grid grid-cols-1 md:grid-cols-2 gap-6 mb-6">
 <div class="bg-blue-900/20 rounded-xl border border-blue-500/30 p-6">
 <h4 class="font-bold text-blue-400 mb-3 flex items-center"><span class="mr-2">🪽</span> Hermes (the agent)</h4>
@@ -525,7 +525,7 @@
 </ul>
 </div>
 </div>
-<p class="text-neutral-300 mb-6 leading-relaxed" data-inema-block="m22-t5-p2">The hallmark <em>"one brain, many mouths"</em> deserves attention because it's easy to misunderstand. It doesn't mean several models voting together on a response. It means that the <strong>AI engine is interchangeable</strong>: you can plug in an inexpensive local model for simple tasks and a powerful cloud model for difficult ones—and the same Hermes speaks through Telegram, web, or voice (the “mouths”). One core, many outputs. And it’s the <strong>"Dream"</strong> of the dashboard is a charming detail: a routine that reviews and refines the recipes (skills) you used every day, as if the system "slept and organized what it had learned."</p>
+<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHÉ-block="m22-t5-p2">The hallmark <em>"one brain, many mouths"</em> deserves attention because it's easy to misunderstand. It doesn't mean several models voting together on a response. It means that the <strong>AI engine is interchangeable</strong>: you can plug in an inexpensive local model for simple tasks and a powerful cloud model for difficult ones—and the same Hermes speaks through Telegram, web, or voice (the “mouths”). One core, many outputs. And it’s the <strong>"Dream"</strong> of the dashboard is a charming detail: a routine that reviews and refines the recipes (skills) you used every day, as if the system "slept and organized what it had learned."</p>
 <div class="bg-primary/10 rounded-xl border border-primary/30 p-5 mb-6">
 <p class="text-sm text-neutral-300"><strong class="text-primary">New here?</strong> “Self-hosted” = runs on your own server/computer, under your control. “Read-only” = only observes, never changes anything. “Whitelist” (we’ll cover this in the next section) is the list of who has permission — only those people are served; everyone else is ignored. And “cron” is a scheduler that triggers tasks at set times (e.g., a summary every day at 7 a.m.).</p>
 </div>
@@ -537,19 +537,19 @@
 <div class="bg-dark-800 rounded-lg border border-dark-600 p-4"><span class="text-blue-400 font-semibold text-sm">"Dream"</span><p class="text-sm text-neutral-400 mt-1">Daily self-improvement of skills on the dashboard.</p></div>
 </div>
 <div class="flex justify-start">
-<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-blue-500/20 border border-blue-500/30 text-blue-400 hover:bg-blue-500/30 transition-colors" data-inema-read-toggle="" type="button">
-<span aria-hidden="true" class="inema-ico-todo">○</span><span aria-hidden="true" class="inema-ico-done">●</span>
-<span class="inema-label-todo">Mark as read</span><span class="inema-label-done">Read ✓</span>
+<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-blue-500/20 border border-blue-500/30 text-blue-400 hover:bg-blue-500/30 transition-colors" data-ARCKHÉ-read-toggle="" type="button">
+<span aria-hidden="true" class="ARCKHÉ-ico-todo">○</span><span aria-hidden="true" class="ARCKHÉ-ico-done">●</span>
+<span class="ARCKHÉ-label-todo">Mark as read</span><span class="ARCKHÉ-label-done">Read ✓</span>
 </button>
 </div>
 </section>
 <!-- TOPICO 6 -->
-<section class="mb-16" data-inema-topic="modulo-2-2#topico-6" id="topico-6">
+<section class="mb-16" data-ARCKHÉ-topic="modulo-2-2#topico-6" id="topico-6">
 <div class="flex items-center space-x-4 mb-6">
 <span class="flex items-center justify-center w-12 h-12 rounded-full bg-blue-500/20 text-blue-400 font-bold text-xl flex-shrink-0">6</span>
 <h2 class="text-2xl font-bold">🔐 The security lesson</h2>
 </div>
-<p class="text-neutral-300 mb-6 leading-relaxed" data-inema-block="m22-t6-p1">If you remember only one thing from this module, remember this: the family’s two biggest disasters came from <strong>security</strong>, not intelligence. OpenClaw didn’t fail because it was “stupid” — it failed because <strong class="text-blue-400">expose a port</strong> (42,665 open instances) and by <strong class="text-blue-400">trusting code from a stranger</strong> (341 malicious skills). At heart, all GravityClaw, Intelecto, and Antidote did differently was close these two gaps.</p>
+<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHÉ-block="m22-t6-p1">If you remember only one thing from this module, remember this: the family’s two biggest disasters came from <strong>security</strong>, not intelligence. OpenClaw didn’t fail because it was “stupid” — it failed because <strong class="text-blue-400">expose a port</strong> (42,665 open instances) and by <strong class="text-blue-400">trusting code from a stranger</strong> (341 malicious skills). At heart, all GravityClaw, Intelecto, and Antidote did differently was close these two gaps.</p>
 <div class="rounded-2xl border border-blue-500/30 bg-dark-900/40 p-3 sm:p-4 mb-6 overflow-hidden">
 <svg aria-label="The two OpenClaw gaps—an open port and a stranger's skill—and the four pillars of a safe approach: no open ports, MCP only, local-first, and a whitelist" class="w-full h-auto" role="img" viewbox="0 0 980 230">
 <defs>
@@ -576,20 +576,20 @@
 </svg>
 <p class="text-xs text-neutral-400 mt-1 px-1">On the left, the <span class="text-red-400">two holes</span> that brought down OpenClaw; on the right, the four safeguards of the <span class="text-blue-400">safe path</span>. <strong>Without ports</strong> e <strong>local-first</strong> close off exposure; <strong>MCP only</strong> e <strong>whitelist</strong> close off blind trust. Notice: none require genius—they require discipline.</p>
 </div>
-<p class="text-neutral-300 mb-6 leading-relaxed" data-inema-block="m22-t6-p2">The fourth safeguard, the <strong>whitelist</strong>, and it's the simplest and most underrated. It's a list of who can use the assistant — usually just YOUR Telegram identifier. Any message from someone else is silently ignored. It's the difference between an assistant that serves only you and one that, through carelessness, serves the entire internet.</p>
+<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHÉ-block="m22-t6-p2">The fourth safeguard, the <strong>whitelist</strong>, and it's the simplest and most underrated. It's a list of who can use the assistant — usually just YOUR Telegram identifier. Any message from someone else is silently ignored. It's the difference between an assistant that serves only you and one that, through carelessness, serves the entire internet.</p>
 <div class="bg-red-900/20 rounded-xl border border-red-500/30 p-6 mb-6">
 <h3 class="text-lg font-semibold text-red-400 mb-3 flex items-center"><span class="mr-2">⚠️</span> The mistake not to repeat</h3>
 <p class="text-neutral-300 text-sm">Building a powerful, exciting Jarvis—and it's exactly in that excitement that carelessness creeps in. "Leave it exposed just for testing," "I downloaded this skill that seemed useful": those were the phrases that resulted in 42.665 open ports and 341 poisoned recipes. Security isn't an advanced module to leave for later; it's the foundation, from the very first brick.</p>
 </div>
 <!-- CHECAGEM LEVE -->
-<div class="inema-check mt-8 mb-6 bg-dark-800 border border-dark-600 rounded-xl p-6" data-inema-check="modulo-2-2#q1">
+<div class="ARCKHÉ-check mt-8 mb-6 bg-dark-800 border border-dark-600 rounded-xl p-6" data-ARCKHÉ-check="modulo-2-2#q1">
 <p class="font-medium mb-4">Self-check (optional): Which sentence sums up the family's safety lesson?</p>
-<div class="inema-check-options space-y-2">
-<button class="block w-full text-left px-4 py-2 rounded-lg bg-dark-700 border border-dark-600 hover:bg-dark-600 transition-colors text-sm" data-inema-check-option="0" type="button">OpenClaw failed because the AI model was too weak.</button>
-<button class="block w-full text-left px-4 py-2 rounded-lg bg-dark-700 border border-dark-600 hover:bg-dark-600 transition-colors text-sm" data-inema-check-option="1" type="button">The gaps were security-related (an exposed port + a stranger's skill); the safe approach is no open ports, MCP only, local-first, and a whitelist.</button>
-<button class="block w-full text-left px-4 py-2 rounded-lg bg-dark-700 border border-dark-600 hover:bg-dark-600 transition-colors text-sm" data-inema-check-option="2" type="button">The more community skills you install, the safer the assistant becomes.</button>
+<div class="ARCKHÉ-check-options space-y-2">
+<button class="block w-full text-left px-4 py-2 rounded-lg bg-dark-700 border border-dark-600 hover:bg-dark-600 transition-colors text-sm" data-ARCKHÉ-check-option="0" type="button">OpenClaw failed because the AI model was too weak.</button>
+<button class="block w-full text-left px-4 py-2 rounded-lg bg-dark-700 border border-dark-600 hover:bg-dark-600 transition-colors text-sm" data-ARCKHÉ-check-option="1" type="button">The gaps were security-related (an exposed port + a stranger's skill); the safe approach is no open ports, MCP only, local-first, and a whitelist.</button>
+<button class="block w-full text-left px-4 py-2 rounded-lg bg-dark-700 border border-dark-600 hover:bg-dark-600 transition-colors text-sm" data-ARCKHÉ-check-option="2" type="button">The more community skills you install, the safer the assistant becomes.</button>
 </div>
-<div aria-live="polite" class="mt-4 text-sm" data-inema-check-feedback="" role="status"></div>
+<div aria-live="polite" class="mt-4 text-sm" data-ARCKHÉ-check-feedback="" role="status"></div>
 </div>
 <h3 class="text-sm font-semibold text-neutral-400 uppercase tracking-wide mb-3">Key concepts</h3>
 <div class="grid sm:grid-cols-2 gap-3 mb-6">
@@ -599,9 +599,9 @@
 <div class="bg-dark-800 rounded-lg border border-dark-600 p-4"><span class="text-blue-400 font-semibold text-sm">Whitelist</span><p class="text-sm text-neutral-400 mt-1">Only your ID is served; everyone else is silently ignored.</p></div>
 </div>
 <div class="flex justify-start mt-6">
-<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-blue-500/20 border border-blue-500/30 text-blue-400 hover:bg-blue-500/30 transition-colors" data-inema-read-toggle="" type="button">
-<span aria-hidden="true" class="inema-ico-todo">○</span><span aria-hidden="true" class="inema-ico-done">●</span>
-<span class="inema-label-todo">Mark as read</span><span class="inema-label-done">Read ✓</span>
+<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-blue-500/20 border border-blue-500/30 text-blue-400 hover:bg-blue-500/30 transition-colors" data-ARCKHÉ-read-toggle="" type="button">
+<span aria-hidden="true" class="ARCKHÉ-ico-todo">○</span><span aria-hidden="true" class="ARCKHÉ-ico-done">●</span>
+<span class="ARCKHÉ-label-todo">Mark as read</span><span class="ARCKHÉ-label-done">Read ✓</span>
 </button>
 </div>
 </section>
@@ -632,7 +632,7 @@
 <footer class="border-t border-dark-600 py-8 mt-8">
 <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 text-center text-neutral-500 text-sm space-y-2">
 <p>🤖 Jarvis — Your AI Operating System</p>
-<p>Open course · <a class="text-sky-400 hover:text-sky-300" href="https://inema.club" rel="noopener" target="_blank">INEMA.CLUB</a> · 2026</p>
+<p>Open course · <a class="text-sky-400 hover:text-sky-300" href="https://ARCKHÉ AI" rel="noopener" target="_blank">ARCKHÉ AI</a> · 2026</p>
 </div>
 </footer>
 <!-- Scripts nucleo v1 -->
@@ -649,7 +649,7 @@
       const tt=document.getElementById('theme-toggle'), di=document.getElementById('theme-toggle-dark-icon'), li=document.getElementById('theme-toggle-light-icon'), html=document.documentElement;
       function sync(){ if(html.classList.contains('dark')){ li.classList.remove('hidden'); di.classList.add('hidden'); } else { di.classList.remove('hidden'); li.classList.add('hidden'); } }
       sync();
-      if(tt) tt.addEventListener('click', ()=>{ html.classList.toggle('dark'); localStorage.setItem('theme', html.classList.contains('dark')?'dark':'light'); if(window.INEMA&&INEMA.setPref){ INEMA.setPref('theme', html.classList.contains('dark')?'inema-dark':'claro'); } sync(); });
+      if(tt) tt.addEventListener('click', ()=>{ html.classList.toggle('dark'); localStorage.setItem('theme', html.classList.contains('dark')?'dark':'light'); if(window.ARCKHÉ&&ARCKHÉ.setPref){ ARCKHÉ.setPref('theme', html.classList.contains('dark')?'ARCKHÉ-dark':'claro'); } sync(); });
     })();
     function openModal(id){ const m=document.getElementById(id); if(m){ m.classList.remove('hidden'); document.body.style.overflow='hidden'; } }
     function closeModal(){ document.querySelectorAll('.modal').forEach(m=>m.classList.add('hidden')); document.body.style.overflow='auto'; }
@@ -658,14 +658,14 @@
 <!-- Camada de aprendizagem -->
 <script src="../../../assets/learn.js"></script>
 <script>
-    if (window.INEMA && typeof window.INEMA.init === 'function') { window.INEMA.init(); }
+    if (window.ARCKHÉ && typeof window.ARCKHÉ.init === 'function') { window.ARCKHÉ.init(); }
     document.addEventListener('click', function(e){
-      var r = e.target.closest('[data-inema-resume]');
-      if (r && window.INEMA && INEMA.resume) { e.preventDefault(); INEMA.resume(); }
+      var r = e.target.closest('[data-ARCKHÉ-resume]');
+      if (r && window.ARCKHÉ && ARCKHÉ.resume) { e.preventDefault(); ARCKHÉ.resume(); }
     });
     document.addEventListener('DOMContentLoaded', function(){
-      if (window.INEMA && INEMA.registerCheck) {
-        INEMA.registerCheck('modulo-2-2#q1', {
+      if (window.ARCKHÉ && ARCKHÉ.registerCheck) {
+        ARCKHÉ.registerCheck('modulo-2-2#q1', {
           answer: 1,
           explain: {
             0: 'Nao — o modelo de IA do OpenClaw era capaz; o que falhou foi a seguranca (exposicao e confianca em codigo de estranho).',

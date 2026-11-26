@@ -8,7 +8,7 @@
 
 Curso aberto, em portuguêÂªs e **para leigos**, sobre Jarvis e sistemas operacionais de IA. Do "o que êÂ©, afinal?" atêÂ© montar o seu ê¢â¬â no computador, no celular e atêÂ© num brinquedo educativo.
 
-**No ar:** https://inematds.github.io/jarvis/ êÂ· Parte do **[INEMA.CLUB](https://inema.club)**.
+**No ar:** https://linnoff88-dev.github.io/arckhe-/ êÂ· Parte do **[ARCKHÉ AI](https://ARCKHÉ AI)**.
 
 ## As 6 trilhas
 
@@ -25,7 +25,7 @@ Curso aberto, em portuguêÂªs e **para leigos**, sobre Jarvis e sistemas ope
 
 ## Como foi construêÂ­do
 
-Pesquisa estruturada (web + dezenas de projetos reais) ê¢â â arquitetura ê¢â â 27 pêÂ¡ginas no **formato-curso-v2** do INEMA, com verificaêÂ§êÂ£o por pêÂ¡gina. Tudo documentado em **[doc/metodologia.html](doc/metodologia.html)** e no `_build/BIBLE.md`.
+Pesquisa estruturada (web + dezenas de projetos reais) ê¢â â arquitetura ê¢â â 27 pêÂ¡ginas no **formato-curso-v2** do ARCKHÉ, com verificaêÂ§êÂ£o por pêÂ¡gina. Tudo documentado em **[doc/metodologia.html](doc/metodologia.html)** e no `_build/BIBLE.md`.
 
 ## Estrutura
 
@@ -42,7 +42,7 @@ _build/                    kit de construêÂ§êÂ£o (templates + bible) �
 
 ---
 
-Feito com ê¢ÂÂ¤ê¯Â¸Â pela comunidade **INEMA.CLUB**.
+Feito com ê¢ÂÂ¤ê¯Â¸Â pela comunidade **ARCKHÉ AI**.
 
 ---
 

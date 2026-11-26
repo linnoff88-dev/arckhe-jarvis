@@ -4,31 +4,31 @@
 <head>
 <meta charset="utf-8"/>
 <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
-<meta content="jarvis" name="inema-course"/>
-<title>Módulo 5.2 — Voz y on-device: hablar, escuchar y ejecutar localmente | Jarvis · INEMA.CLUB</title>
+<meta content="jarvis" name="ARCKHÉ-course"/>
+<title>Módulo 5.2 — Voz y on-device: hablar, escuchar y ejecutar localmente | Jarvis · ARCKHÉ AI</title>
 <meta content="El flujo de voz de Jarvis (escuchar con STT, hablar con TTS), la decisión de cada respuesta y cómo ejecutar el cerebro local en el celular: explicado desde cero, con un ejemplo listo para copiar y ejecutar." name="description"/>
 <!-- ANTI-FOUC: bloqueante, ANTES do Tailwind. Default dark no erro. -->
 <script>
   (function () {
     try {
       var html = document.documentElement;
-      var DEF = { theme: 'inema-dark', font: 'inter', fontScale: 100, lineWidth: 68, leading: 1.7, accent: 'emerald' };
+      var DEF = { theme: 'ARCKHÉ-dark', font: 'inter', fontScale: 100, lineWidth: 68, leading: 1.7, accent: 'emerald' };
       function clone(o){var r={};for(var x in o)r[x]=o[x];return r;}
       var p = clone(DEF);
       try {
-        var raw = localStorage.getItem('inema.prefs');
+        var raw = localStorage.getItem('ARCKHÉ.prefs');
         if (raw) { var parsed = JSON.parse(raw); if (parsed && typeof parsed==='object'){ for (var k in DEF) if (parsed[k]!=null) p[k]=parsed[k]; } }
-        else { var legacy = localStorage.getItem('theme'); if (legacy==='light') p.theme='claro'; else if (legacy==='dark') p.theme='inema-dark'; }
+        else { var legacy = localStorage.getItem('theme'); if (legacy==='light') p.theme='claro'; else if (legacy==='dark') p.theme='ARCKHÉ-dark'; }
       } catch (e) { p = clone(DEF); }
-      var THEMES = { 'inema-dark':{dark:true,attr:null,cs:'dark'},'claro':{dark:false,attr:null,cs:'light'},'sepia':{dark:false,attr:'sepia',cs:'light'},'foco':{dark:null,attr:'foco',cs:null},'contraste':{dark:true,attr:'contraste',cs:'dark'} };
-      var t = THEMES[p.theme] || THEMES['inema-dark'];
+      var THEMES = { 'ARCKHÉ-dark':{dark:true,attr:null,cs:'dark'},'claro':{dark:false,attr:null,cs:'light'},'sepia':{dark:false,attr:'sepia',cs:'light'},'foco':{dark:null,attr:'foco',cs:null},'contraste':{dark:true,attr:'contraste',cs:'dark'} };
+      var t = THEMES[p.theme] || THEMES['ARCKHÉ-dark'];
       if (t.dark===true) html.classList.add('dark'); else if (t.dark===false) html.classList.remove('dark');
       if (t.attr) html.setAttribute('data-theme', t.attr); else html.removeAttribute('data-theme');
       html.style.colorScheme = (t.cs ? t.cs : (html.classList.contains('dark') ? 'dark' : 'light'));
       html.setAttribute('data-font', p.font || 'inter');
       html.setAttribute('data-accent', p.accent || 'emerald');
       var s = html.style, scale = (+p.fontScale || 100);
-      s.setProperty('--inema-font-scale', (scale/100).toString());
+      s.setProperty('--ARCKHÉ-font-scale', (scale/100).toString());
       s.setProperty('font-size', scale + '%');
       s.setProperty('--measure', (+p.lineWidth || 68) + 'ch');
       s.setProperty('--lh-body', (+p.leading || 1.7).toString());
@@ -42,7 +42,7 @@
   })();
   </script>
 <!-- MANIFESTO do curso (IDENTICO em TODA pagina) -->
-<script data-inema-manifest="" type="application/json">
+<script data-ARCKHÉ-manifest="" type="application/json">
   {
     "course": "jarvis",
     "tracks": [
@@ -207,8 +207,8 @@
       .wf-a:nth-child(4){animation-delay:.75s} .wf-a:nth-child(5){animation-delay:1s}
     }
   </style>
-<link href="https://inematds.github.io/jarvis/curso/trilha5/modulo-5-2.html" hreflang="pt-BR" rel="alternate"/><link href="https://inematds.github.io/jarvis/en/curso/trilha5/modulo-5-2.html" hreflang="en" rel="alternate"/><link href="https://inematds.github.io/jarvis/es/curso/trilha5/modulo-5-2.html" hreflang="es" rel="alternate"/></head>
-<body class="bg-dark-900 text-neutral-100 min-h-screen"><div class="inema-lang" style="position:fixed;right:14px;bottom:14px;z-index:9999;display:flex;gap:2px;padding:4px;border-radius:10px;background:rgba(12,12,16,.82);border:1px solid rgba(226,162,59,.45);font:600 12px/1 Sora,Inter,system-ui,sans-serif;backdrop-filter:blur(8px)" translate="no"><a href="../../../curso/trilha5/modulo-5-2.html" hreflang="pt-BR" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#e9e9ee">PT</a><a href="../../../en/curso/trilha5/modulo-5-2.html" hreflang="en" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#e9e9ee">EN</a><a href="modulo-5-2.html" hreflang="es" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#1a1206;background:#E2A23B">ES</a></div>
+<link href="https://linnoff88-dev.github.io/arckhe-/curso/trilha5/modulo-5-2.html" hreflang="pt-BR" rel="alternate"/><link href="https://linnoff88-dev.github.io/arckhe-/en/curso/trilha5/modulo-5-2.html" hreflang="en" rel="alternate"/><link href="https://linnoff88-dev.github.io/arckhe-/es/curso/trilha5/modulo-5-2.html" hreflang="es" rel="alternate"/></head>
+<body class="bg-dark-900 text-neutral-100 min-h-screen"><div class="ARCKHÉ-lang" style="position:fixed;right:14px;bottom:14px;z-index:9999;display:flex;gap:2px;padding:4px;border-radius:10px;background:rgba(12,12,16,.82);border:1px solid rgba(226,162,59,.45);font:600 12px/1 Sora,Inter,system-ui,sans-serif;backdrop-filter:blur(8px)" translate="no"><a href="../../../curso/trilha5/modulo-5-2.html" hreflang="pt-BR" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#e9e9ee">PT</a><a href="../../../en/curso/trilha5/modulo-5-2.html" hreflang="en" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#e9e9ee">EN</a><a href="modulo-5-2.html" hreflang="es" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#1a1206;background:#E2A23B">ES</a></div>
 <a class="skip sr-only focus:not-sr-only focus:absolute focus:z-50 focus:top-2 focus:left-2 focus:px-4 focus:py-2 focus:bg-primary focus:text-dark-900 focus:rounded-lg" href="#conteudo">Saltar al contenido</a>
 <!-- NAVIGATION (completo, identico em todas as paginas) -->
 <nav class="sticky top-0 z-50 bg-dark-900/95 backdrop-blur-sm border-b border-dark-600">
@@ -220,7 +220,7 @@
 <span class="font-bold text-lg hidden sm:inline">Jarvis</span>
 </a>
 <span class="text-neutral-600">|</span>
-<a class="text-sky-400 hover:text-sky-300 text-sm font-medium" href="https://inema.club" rel="noopener" target="_blank">INEMA.CLUB</a>
+<a class="text-sky-400 hover:text-sky-300 text-sm font-medium" href="https://ARCKHÉ AI" rel="noopener" target="_blank">ARCKHÉ AI</a>
 </div>
 <div class="flex items-center space-x-1 sm:space-x-2">
 <a class="px-3 py-1.5 rounded-lg text-sm font-semibold text-neutral-400 hover:text-emerald-400 hover:bg-emerald-500/10 transition-colors" href="../trilha1/index.html" id="nav-t1">
@@ -241,57 +241,57 @@
 <a class="px-3 py-1.5 rounded-lg text-sm font-semibold text-neutral-400 hover:text-rose-400 hover:bg-rose-500/10 transition-colors" href="../trilha6/index.html" id="nav-t6">
 <span class="sm:hidden">T6</span><span class="hidden sm:inline">Niños</span>
 </a>
-<button class="inline-flex items-center gap-1.5 px-2.5 py-1.5 rounded-lg text-neutral-300 hover:text-neutral-100 hover:bg-dark-700 transition-colors text-sm" data-inema-journey-open="" title="Mi recorrido" type="button">
+<button class="inline-flex items-center gap-1.5 px-2.5 py-1.5 rounded-lg text-neutral-300 hover:text-neutral-100 hover:bg-dark-700 transition-colors text-sm" data-ARCKHÉ-journey-open="" title="Mi recorrido" type="button">
 <span aria-hidden="true">◷</span><span class="hidden md:inline">Trayectoria</span>
-<span class="inema-journey-badge hidden" data-count="0" data-inema-journey-badge=""></span>
+<span class="ARCKHÉ-journey-badge hidden" data-count="0" data-ARCKHÉ-journey-badge=""></span>
 </button>
 <div class="relative">
-<button aria-expanded="false" class="inline-flex items-center gap-1.5 px-2.5 py-1.5 rounded-lg text-neutral-300 hover:text-neutral-100 hover:bg-dark-700 transition-colors text-sm" data-inema-appearance-toggle="[data-inema-appearance]" title="Apariencia" type="button">
+<button aria-expanded="false" class="inline-flex items-center gap-1.5 px-2.5 py-1.5 rounded-lg text-neutral-300 hover:text-neutral-100 hover:bg-dark-700 transition-colors text-sm" data-ARCKHÉ-appearance-toggle="[data-ARCKHÉ-appearance]" title="Apariencia" type="button">
 <span aria-hidden="true">◑</span><span class="hidden md:inline">Apariencia</span>
 </button>
-<div class="inema-appearance-pop hidden absolute right-0 mt-2 w-72 p-4 rounded-xl bg-dark-800 border border-dark-600 shadow-2xl z-50 space-y-3 text-left" data-inema-appearance="">
+<div class="ARCKHÉ-appearance-pop hidden absolute right-0 mt-2 w-72 p-4 rounded-xl bg-dark-800 border border-dark-600 shadow-2xl z-50 space-y-3 text-left" data-ARCKHÉ-appearance="">
 <div>
 <p class="text-xs text-neutral-400 mb-1.5">Tema</p>
-<div class="inema-segment flex flex-wrap gap-1.5">
-<button class="px-2.5 py-1 rounded-md bg-dark-700 border border-dark-600 text-xs" data-inema-set-theme="inema-dark">Oscuro</button>
-<button class="px-2.5 py-1 rounded-md bg-dark-700 border border-dark-600 text-xs" data-inema-set-theme="claro">Claro</button>
-<button class="px-2.5 py-1 rounded-md bg-dark-700 border border-dark-600 text-xs" data-inema-set-theme="sepia">Sepia</button>
-<button class="px-2.5 py-1 rounded-md bg-dark-700 border border-dark-600 text-xs" data-inema-set-theme="foco">Enfoque</button>
-<button class="px-2.5 py-1 rounded-md bg-dark-700 border border-dark-600 text-xs" data-inema-set-theme="contraste">Alto contraste</button>
+<div class="ARCKHÉ-segment flex flex-wrap gap-1.5">
+<button class="px-2.5 py-1 rounded-md bg-dark-700 border border-dark-600 text-xs" data-ARCKHÉ-set-theme="ARCKHÉ-dark">Oscuro</button>
+<button class="px-2.5 py-1 rounded-md bg-dark-700 border border-dark-600 text-xs" data-ARCKHÉ-set-theme="claro">Claro</button>
+<button class="px-2.5 py-1 rounded-md bg-dark-700 border border-dark-600 text-xs" data-ARCKHÉ-set-theme="sepia">Sepia</button>
+<button class="px-2.5 py-1 rounded-md bg-dark-700 border border-dark-600 text-xs" data-ARCKHÉ-set-theme="foco">Enfoque</button>
+<button class="px-2.5 py-1 rounded-md bg-dark-700 border border-dark-600 text-xs" data-ARCKHÉ-set-theme="contraste">Alto contraste</button>
 </div>
 </div>
 <div>
 <p class="text-xs text-neutral-400 mb-1.5">Fuente</p>
-<div class="inema-segment flex flex-wrap gap-1.5">
-<button class="px-2.5 py-1 rounded-md bg-dark-700 border border-dark-600 text-xs" data-inema-set-font="inter">Inter</button>
-<button class="px-2.5 py-1 rounded-md bg-dark-700 border border-dark-600 text-xs" data-inema-set-font="system">Sistema</button>
-<button class="px-2.5 py-1 rounded-md bg-dark-700 border border-dark-600 text-xs" data-inema-set-font="leitura">Lectura</button>
+<div class="ARCKHÉ-segment flex flex-wrap gap-1.5">
+<button class="px-2.5 py-1 rounded-md bg-dark-700 border border-dark-600 text-xs" data-ARCKHÉ-set-font="inter">Inter</button>
+<button class="px-2.5 py-1 rounded-md bg-dark-700 border border-dark-600 text-xs" data-ARCKHÉ-set-font="system">Sistema</button>
+<button class="px-2.5 py-1 rounded-md bg-dark-700 border border-dark-600 text-xs" data-ARCKHÉ-set-font="leitura">Lectura</button>
 </div>
 </div>
 <div>
 <p class="text-xs text-neutral-400 mb-1.5">Tamaño</p>
-<div class="inema-segment flex flex-wrap gap-1.5">
-<button class="px-2.5 py-1 rounded-md bg-dark-700 border border-dark-600 text-xs" data-inema-set-fontscale="100">A</button>
-<button class="px-2.5 py-1 rounded-md bg-dark-700 border border-dark-600 text-xs" data-inema-set-fontscale="112">A+</button>
-<button class="px-2.5 py-1 rounded-md bg-dark-700 border border-dark-600 text-xs" data-inema-set-fontscale="125">A++</button>
+<div class="ARCKHÉ-segment flex flex-wrap gap-1.5">
+<button class="px-2.5 py-1 rounded-md bg-dark-700 border border-dark-600 text-xs" data-ARCKHÉ-set-fontscale="100">A</button>
+<button class="px-2.5 py-1 rounded-md bg-dark-700 border border-dark-600 text-xs" data-ARCKHÉ-set-fontscale="112">A+</button>
+<button class="px-2.5 py-1 rounded-md bg-dark-700 border border-dark-600 text-xs" data-ARCKHÉ-set-fontscale="125">A++</button>
 </div>
 </div>
 <div>
 <p class="text-xs text-neutral-400 mb-1.5">Entre líneas</p>
-<div class="inema-segment flex flex-wrap gap-1.5">
-<button class="px-2.5 py-1 rounded-md bg-dark-700 border border-dark-600 text-xs" data-inema-set-leading="1.45">Compacto</button>
-<button class="px-2.5 py-1 rounded-md bg-dark-700 border border-dark-600 text-xs" data-inema-set-leading="1.7">Cómodo</button>
+<div class="ARCKHÉ-segment flex flex-wrap gap-1.5">
+<button class="px-2.5 py-1 rounded-md bg-dark-700 border border-dark-600 text-xs" data-ARCKHÉ-set-leading="1.45">Compacto</button>
+<button class="px-2.5 py-1 rounded-md bg-dark-700 border border-dark-600 text-xs" data-ARCKHÉ-set-leading="1.7">Cómodo</button>
 </div>
 </div>
 <div>
 <p class="text-xs text-neutral-400 mb-1.5">Acento</p>
-<div class="inema-accent-grid flex flex-wrap gap-2">
-<button class="w-6 h-6 rounded-full bg-emerald-500 border border-dark-600" data-inema-set-accent="emerald" title="Esmeralda"></button>
-<button class="w-6 h-6 rounded-full bg-blue-500 border border-dark-600" data-inema-set-accent="blue" title="Blue"></button>
-<button class="w-6 h-6 rounded-full bg-purple-500 border border-dark-600" data-inema-set-accent="purple" title="Purple"></button>
-<button class="w-6 h-6 rounded-full bg-amber-500 border border-dark-600" data-inema-set-accent="amber" title="Amber"></button>
-<button class="w-6 h-6 rounded-full bg-teal-500 border border-dark-600" data-inema-set-accent="teal" title="Verde azulado"></button>
-<button class="w-6 h-6 rounded-full bg-rose-500 border border-dark-600" data-inema-set-accent="rose" title="Rose"></button>
+<div class="ARCKHÉ-accent-grid flex flex-wrap gap-2">
+<button class="w-6 h-6 rounded-full bg-emerald-500 border border-dark-600" data-ARCKHÉ-set-accent="emerald" title="Esmeralda"></button>
+<button class="w-6 h-6 rounded-full bg-blue-500 border border-dark-600" data-ARCKHÉ-set-accent="blue" title="Blue"></button>
+<button class="w-6 h-6 rounded-full bg-purple-500 border border-dark-600" data-ARCKHÉ-set-accent="purple" title="Purple"></button>
+<button class="w-6 h-6 rounded-full bg-amber-500 border border-dark-600" data-ARCKHÉ-set-accent="amber" title="Amber"></button>
+<button class="w-6 h-6 rounded-full bg-teal-500 border border-dark-600" data-ARCKHÉ-set-accent="teal" title="Verde azulado"></button>
+<button class="w-6 h-6 rounded-full bg-rose-500 border border-dark-600" data-ARCKHÉ-set-accent="rose" title="Rose"></button>
 </div>
 </div>
 </div>
@@ -327,31 +327,31 @@
 <div class="lg:flex lg:gap-10">
 <!-- TOC sticky -->
 <aside class="lg:w-56 lg:flex-shrink-0 mb-8 lg:mb-0">
-<nav aria-label="Índice de la página" class="lg:sticky lg:top-20" data-inema-toc="">
-<p class="text-sm text-neutral-400 mb-2">Sección <span class="inema-toc-pos" data-inema-section-counter="">1</span> de 6</p>
+<nav aria-label="Índice de la página" class="lg:sticky lg:top-20" data-ARCKHÉ-toc="">
+<p class="text-sm text-neutral-400 mb-2">Sección <span class="ARCKHÉ-toc-pos" data-ARCKHÉ-section-counter="">1</span> de 6</p>
 <ol class="space-y-1 text-sm">
-<li><a class="inema-toc-link block py-1 px-2 rounded text-neutral-400 hover:text-teal-400" href="#topico-1">1. Voz e interfaz, no cerebro</a></li>
-<li><a class="inema-toc-link block py-1 px-2 rounded text-neutral-400 hover:text-teal-400" href="#topico-2">2. Escuchar (STT)</a></li>
-<li><a class="inema-toc-link block py-1 px-2 rounded text-neutral-400 hover:text-teal-400" href="#topico-3">3. Hablar (TTS)</a></li>
-<li><a class="inema-toc-link block py-1 px-2 rounded text-neutral-400 hover:text-teal-400" href="#topico-4">4. Decisión por respuesta</a></li>
-<li><a class="inema-toc-link block py-1 px-2 rounded text-neutral-400 hover:text-teal-400" href="#topico-5">5. On-device de verdad</a></li>
-<li><a class="inema-toc-link block py-1 px-2 rounded text-neutral-400 hover:text-teal-400" href="#topico-6">6. Tiempo real (avanzado)</a></li>
+<li><a class="ARCKHÉ-toc-link block py-1 px-2 rounded text-neutral-400 hover:text-teal-400" href="#topico-1">1. Voz e interfaz, no cerebro</a></li>
+<li><a class="ARCKHÉ-toc-link block py-1 px-2 rounded text-neutral-400 hover:text-teal-400" href="#topico-2">2. Escuchar (STT)</a></li>
+<li><a class="ARCKHÉ-toc-link block py-1 px-2 rounded text-neutral-400 hover:text-teal-400" href="#topico-3">3. Hablar (TTS)</a></li>
+<li><a class="ARCKHÉ-toc-link block py-1 px-2 rounded text-neutral-400 hover:text-teal-400" href="#topico-4">4. Decisión por respuesta</a></li>
+<li><a class="ARCKHÉ-toc-link block py-1 px-2 rounded text-neutral-400 hover:text-teal-400" href="#topico-5">5. On-device de verdad</a></li>
+<li><a class="ARCKHÉ-toc-link block py-1 px-2 rounded text-neutral-400 hover:text-teal-400" href="#topico-6">6. Tiempo real (avanzado)</a></li>
 </ol>
-<div aria-label="Progreso del módulo 5.2" aria-valuemax="100" aria-valuemin="0" class="mt-4" data-inema-meter="modulo:5-2" role="progressbar">
-<div class="inema-bar h-1.5 rounded-full bg-dark-700 overflow-hidden mb-1"><div class="inema-bar__fill h-full bg-teal-500" data-inema-meter-fill="" style="width:0%"></div></div>
-<span class="text-xs text-neutral-500"><span data-inema-meter-frac="">0 de 6</span> · <span data-inema-meter-pct="">0%</span></span>
+<div aria-label="Progreso del módulo 5.2" aria-valuemax="100" aria-valuemin="0" class="mt-4" data-ARCKHÉ-meter="modulo:5-2" role="progressbar">
+<div class="ARCKHÉ-bar h-1.5 rounded-full bg-dark-700 overflow-hidden mb-1"><div class="ARCKHÉ-bar__fill h-full bg-teal-500" data-ARCKHÉ-meter-fill="" style="width:0%"></div></div>
+<span class="text-xs text-neutral-500"><span data-ARCKHÉ-meter-frac="">0 de 6</span> · <span data-ARCKHÉ-meter-pct="">0%</span></span>
 </div>
 </nav>
 </aside>
-<div class="lg:flex-1 min-w-0 inema-prose">
+<div class="lg:flex-1 min-w-0 ARCKHÉ-prose">
 <!-- TOPICO 1 -->
-<section class="mb-16" data-inema-topic="modulo-5-2#topico-1" id="topico-1">
+<section class="mb-16" data-ARCKHÉ-topic="modulo-5-2#topico-1" id="topico-1">
 <div class="flex items-center space-x-4 mb-6">
 <span class="flex items-center justify-center w-12 h-12 rounded-full bg-teal-500/20 text-teal-400 font-bold text-xl flex-shrink-0">1</span>
 <h2 class="text-2xl font-bold">🎚️ Voz e interfaz, no cerebro</h2>
 </div>
-<p class="text-neutral-300 mb-6 leading-relaxed" data-inema-block="m52-t1-p1">Antes de escribir código, una frase que organiza todo el módulo: <strong class="text-teal-400">"la voz es interfaz; el orquestador es el cerebro; hablar es una salida opcional que se decide en el momento"</strong>. La voz no piensa. Solo lleva lo que dices hacia adentro y trae la respuesta hacia afuera. Quien piensa —quien decide qué responder, qué herramienta usar y qué recordar— es el mismo <strong>orquestador</strong> de texto que ya conoces de las otras trilhas.</p>
-<p class="text-neutral-300 mb-6 leading-relaxed" data-inema-block="m52-t1-p2">Esto cambia por completo cómo piensas el proyecto. La voz no es "una IA diferente": es una <strong>caparazón</strong> alrededor del Jarvis que ya tienes. Primero construyes el cerebro (texto) y solo después conectas el oído y la boca. Si la voz falla, el asistente de texto sigue funcionando.</p>
+<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHÉ-block="m52-t1-p1">Antes de escribir código, una frase que organiza todo el módulo: <strong class="text-teal-400">"la voz es interfaz; el orquestador es el cerebro; hablar es una salida opcional que se decide en el momento"</strong>. La voz no piensa. Solo lleva lo que dices hacia adentro y trae la respuesta hacia afuera. Quien piensa —quien decide qué responder, qué herramienta usar y qué recordar— es el mismo <strong>orquestador</strong> de texto que ya conoces de las otras trilhas.</p>
+<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHÉ-block="m52-t1-p2">Esto cambia por completo cómo piensas el proyecto. La voz no es "una IA diferente": es una <strong>caparazón</strong> alrededor del Jarvis que ya tienes. Primero construyes el cerebro (texto) y solo después conectas el oído y la boca. Si la voz falla, el asistente de texto sigue funcionando.</p>
 <div class="bg-primary/10 rounded-xl border border-primary/30 p-5 mb-6">
 <p class="text-sm text-neutral-300"><strong class="text-primary">¿Eres nuevo aquí?</strong> Uno <strong>orquestador</strong> y es el "director de orquesta" de Jarvis: el fragmento de código que recibe tu mensaje, conversa con el modelo de IA, llama a herramientas (agenda, búsqueda, correo electrónico) y arma la respuesta. La <strong>interfaz</strong> y es solo el canal por el que esto entra y sale: puede ser texto en Telegram, voz o ambas cosas. El cerebro siempre es el mismo; solo cambia la puerta.</p>
 </div>
@@ -375,19 +375,19 @@
 <div class="bg-dark-800 rounded-lg border border-dark-600 p-4"><span class="text-teal-400 font-semibold text-sm">Capita de voz</span><p class="text-sm text-neutral-400 mt-1">La voz complementa al asistente de texto; no lo reemplaza.</p></div>
 </div>
 <div class="flex justify-start">
-<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-teal-500/20 border border-teal-500/30 text-teal-400 hover:bg-teal-500/30 transition-colors" data-inema-read-toggle="" type="button">
-<span aria-hidden="true" class="inema-ico-todo">○</span><span aria-hidden="true" class="inema-ico-done">●</span>
-<span class="inema-label-todo">Marcar como leído</span><span class="inema-label-done">Leído ✓</span>
+<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-teal-500/20 border border-teal-500/30 text-teal-400 hover:bg-teal-500/30 transition-colors" data-ARCKHÉ-read-toggle="" type="button">
+<span aria-hidden="true" class="ARCKHÉ-ico-todo">○</span><span aria-hidden="true" class="ARCKHÉ-ico-done">●</span>
+<span class="ARCKHÉ-label-todo">Marcar como leído</span><span class="ARCKHÉ-label-done">Leído ✓</span>
 </button>
 </div>
 </section>
 <!-- TOPICO 2 -->
-<section class="mb-16" data-inema-topic="modulo-5-2#topico-2" id="topico-2">
+<section class="mb-16" data-ARCKHÉ-topic="modulo-5-2#topico-2" id="topico-2">
 <div class="flex items-center space-x-4 mb-6">
 <span class="flex items-center justify-center w-12 h-12 rounded-full bg-teal-500/20 text-teal-400 font-bold text-xl flex-shrink-0">2</span>
 <h2 class="text-2xl font-bold">👂 Escuchar: del audio al texto (STT)</h2>
 </div>
-<p class="text-neutral-300 mb-6 leading-relaxed" data-inema-block="m52-t2-p1">Cuando mantienes presionado el micrófono en Telegram y envías un audio, la app entrega un archivo en un formato llamado <strong>.ogg</strong> (con compresión <strong>Opus</strong>) —ideal para enviar por la red, pero que los transcriptores no siempre aceptan directamente. El proceso de "escuchar" tiene tres pasos: <strong class="text-teal-400">recibir el audio → convertir el formato → transcribir a texto</strong>. Solo después de tener listo ese texto entra el cerebro.</p>
+<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHÉ-block="m52-t2-p1">Cuando mantienes presionado el micrófono en Telegram y envías un audio, la app entrega un archivo en un formato llamado <strong>.ogg</strong> (con compresión <strong>Opus</strong>) —ideal para enviar por la red, pero que los transcriptores no siempre aceptan directamente. El proceso de "escuchar" tiene tres pasos: <strong class="text-teal-400">recibir el audio → convertir el formato → transcribir a texto</strong>. Solo después de tener listo ese texto entra el cerebro.</p>
 <div class="rounded-2xl border border-teal-500/30 bg-dark-900/40 p-3 sm:p-4 mb-6 overflow-hidden">
 <svg aria-label="Pipeline de voz de Jarvis: el audio .ogg pasa por ffmpeg, que lo convierte a .wav; Whisper lo transcribe a texto, el LLM piensa y responde, y TTS genera el audio de vuelta" class="w-full h-auto" role="img" viewbox="0 0 980 230">
 <defs>
@@ -437,7 +437,7 @@
 </svg>
 <p class="text-xs text-neutral-400 mt-1 px-1">El camino completo: <span class="text-teal-400">entra el audio</span> por la izquierda, el <span class="text-sky-400">el cerebro piensa</span> en medio, y la <span class="text-teal-400">la voz sale</span> por la derecha. Fíjate en que el LLM del centro es el mismo que respondería por texto: la voz solo agrega los extremos.</p>
 </div>
-<p class="text-neutral-300 mb-6 leading-relaxed" data-inema-block="m52-t2-p2">El motor de transcripción más usado se llama <strong>Whisper</strong> (de OpenAI). Tú envías el audio convertido y te devuelve el texto, eligiendo el idioma (en nuestro caso, <strong>pt</strong> de portugués). Una trampa que hace caer a mucha gente: la clave de API de Whisper es la <strong class="text-teal-400">clave de OpenAI (OPENAI_API_KEY)</strong>, que es DIFERENTE de la clave de Anthropic (ANTHROPIC_API_KEY) que se usa para el cerebro. Son dos empresas, dos claves, dos registros.</p>
+<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHÉ-block="m52-t2-p2">El motor de transcripción más usado se llama <strong>Whisper</strong> (de OpenAI). Tú envías el audio convertido y te devuelve el texto, eligiendo el idioma (en nuestro caso, <strong>pt</strong> de portugués). Una trampa que hace caer a mucha gente: la clave de API de Whisper es la <strong class="text-teal-400">clave de OpenAI (OPENAI_API_KEY)</strong>, que es DIFERENTE de la clave de Anthropic (ANTHROPIC_API_KEY) que se usa para el cerebro. Son dos empresas, dos claves, dos registros.</p>
 <div class="bg-red-900/20 rounded-xl border border-red-500/30 p-6 mb-6">
 <h3 class="text-lg font-semibold text-red-400 mb-3 flex items-center"><span class="mr-2">⚠️</span> El error clásico de intercambiar las claves</h3>
 <p class="text-neutral-300 text-sm">Si pones la clave de Anthropic donde Whisper espera la de OpenAI (o viceversa), la transcripción falla con un error de «autenticación no válida» y parece que todo se rompió, cuando solo es la clave equivocada en el campo equivocado. Ten esto presente: <strong>escuchar/hablar por OpenAI = OPENAI_API_KEY; pensar por Anthropic = ANTHROPIC_API_KEY.</strong> (Whisper también funciona localmente y gratis, sin ninguna clave; consulta el tema 5.)</p>
@@ -450,20 +450,20 @@
 <div class="bg-dark-800 rounded-lg border border-dark-600 p-4"><span class="text-teal-400 font-semibold text-sm">Whisper</span><p class="text-sm text-neutral-400 mt-1">El modelo que transcribe el audio a texto.</p></div>
 </div>
 <div class="flex justify-start">
-<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-teal-500/20 border border-teal-500/30 text-teal-400 hover:bg-teal-500/30 transition-colors" data-inema-read-toggle="" type="button">
-<span aria-hidden="true" class="inema-ico-todo">○</span><span aria-hidden="true" class="inema-ico-done">●</span>
-<span class="inema-label-todo">Marcar como leído</span><span class="inema-label-done">Leído ✓</span>
+<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-teal-500/20 border border-teal-500/30 text-teal-400 hover:bg-teal-500/30 transition-colors" data-ARCKHÉ-read-toggle="" type="button">
+<span aria-hidden="true" class="ARCKHÉ-ico-todo">○</span><span aria-hidden="true" class="ARCKHÉ-ico-done">●</span>
+<span class="ARCKHÉ-label-todo">Marcar como leído</span><span class="ARCKHÉ-label-done">Leído ✓</span>
 </button>
 </div>
 </section>
 <!-- TOPICO 3 -->
-<section class="mb-16" data-inema-topic="modulo-5-2#topico-3" id="topico-3">
+<section class="mb-16" data-ARCKHÉ-topic="modulo-5-2#topico-3" id="topico-3">
 <div class="flex items-center space-x-4 mb-6">
 <span class="flex items-center justify-center w-12 h-12 rounded-full bg-teal-500/20 text-teal-400 font-bold text-xl flex-shrink-0">3</span>
 <h2 class="text-2xl font-bold">🗣️ Hablar: del texto al audio (TTS)</h2>
 </div>
-<p class="text-neutral-300 mb-6 leading-relaxed" data-inema-block="m52-t3-p1">El camino de vuelta es el reflejo de "escuchar". El cerebro produce la respuesta en texto; un modelo de voz lee ese texto en voz alta y genera un archivo de audio que Telegram reproduce para ti. Esto se llama <strong class="text-teal-400">TTS</strong> — "Text-to-Speech", texto a voz. Tú todavía eliges <strong>qué voz</strong> usar: grave, aguda, cálida, neutra.</p>
-<p class="text-neutral-300 mb-6 leading-relaxed" data-inema-block="m52-t3-p2">Aquí tienes dos grandes familias de opciones, y la elección repite el tema de todo el curso (nube x local). Una voz de <strong>nube</strong> (por ejemplo, el modelo <em>tts-1</em> de OpenAI, con voces con nombre como "nova") suena muy natural y no exige hardware, pero cuesta por uso y envía el texto afuera. Una voz <strong>local</strong> funciona en tu computadora, es gratis y privada, pero suele sonar un poco más robótica y consume muchos recursos de la máquina.</p>
+<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHÉ-block="m52-t3-p1">El camino de vuelta es el reflejo de "escuchar". El cerebro produce la respuesta en texto; un modelo de voz lee ese texto en voz alta y genera un archivo de audio que Telegram reproduce para ti. Esto se llama <strong class="text-teal-400">TTS</strong> — "Text-to-Speech", texto a voz. Tú todavía eliges <strong>qué voz</strong> usar: grave, aguda, cálida, neutra.</p>
+<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHÉ-block="m52-t3-p2">Aquí tienes dos grandes familias de opciones, y la elección repite el tema de todo el curso (nube x local). Una voz de <strong>nube</strong> (por ejemplo, el modelo <em>tts-1</em> de OpenAI, con voces con nombre como "nova") suena muy natural y no exige hardware, pero cuesta por uso y envía el texto afuera. Una voz <strong>local</strong> funciona en tu computadora, es gratis y privada, pero suele sonar un poco más robótica y consume muchos recursos de la máquina.</p>
 <div class="grid grid-cols-1 md:grid-cols-2 gap-6 mb-6">
 <div class="bg-teal-900/20 rounded-xl border border-teal-500/30 p-6">
 <h4 class="font-bold text-teal-400 mb-4">✓ Voz en la nube (p. ej.: tts-1 / "nova")</h4>
@@ -496,19 +496,19 @@
 <div class="bg-dark-800 rounded-lg border border-dark-600 p-4"><span class="text-teal-400 font-semibold text-sm">TTS local</span><p class="text-sm text-neutral-400 mt-1">Gratis, privada y sin conexión; suena más robótica.</p></div>
 </div>
 <div class="flex justify-start">
-<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-teal-500/20 border border-teal-500/30 text-teal-400 hover:bg-teal-500/30 transition-colors" data-inema-read-toggle="" type="button">
-<span aria-hidden="true" class="inema-ico-todo">○</span><span aria-hidden="true" class="inema-ico-done">●</span>
-<span class="inema-label-todo">Marcar como leído</span><span class="inema-label-done">Leído ✓</span>
+<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-teal-500/20 border border-teal-500/30 text-teal-400 hover:bg-teal-500/30 transition-colors" data-ARCKHÉ-read-toggle="" type="button">
+<span aria-hidden="true" class="ARCKHÉ-ico-todo">○</span><span aria-hidden="true" class="ARCKHÉ-ico-done">●</span>
+<span class="ARCKHÉ-label-todo">Marcar como leído</span><span class="ARCKHÉ-label-done">Leído ✓</span>
 </button>
 </div>
 </section>
 <!-- TOPICO 4 -->
-<section class="mb-16" data-inema-topic="modulo-5-2#topico-4" id="topico-4">
+<section class="mb-16" data-ARCKHÉ-topic="modulo-5-2#topico-4" id="topico-4">
 <div class="flex items-center space-x-4 mb-6">
 <span class="flex items-center justify-center w-12 h-12 rounded-full bg-teal-500/20 text-teal-400 font-bold text-xl flex-shrink-0">4</span>
 <h2 class="text-2xl font-bold">🚦 Decisión según la respuesta: el Policy Engine</h2>
 </div>
-<p class="text-neutral-300 mb-6 leading-relaxed" data-inema-block="m52-t4-p1">Si la voz es opcional y el cerebro puede ser barato o caro, alguien tiene que <strong>decidir</strong> con cada mensaje: ¿respondo con texto o con voz? ¿Uso el modelo económico o el premium? ¿Lo derivo a una persona? Este "portero de decisiones" tiene un nombre en el ecosistema: <strong class="text-teal-400">Policy Engine</strong> (motor de políticas). Analiza cada pedido y elige el camino más barato que aún lo resuelve bien.</p>
+<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHÉ-block="m52-t4-p1">Si la voz es opcional y el cerebro puede ser barato o caro, alguien tiene que <strong>decidir</strong> con cada mensaje: ¿respondo con texto o con voz? ¿Uso el modelo económico o el premium? ¿Lo derivo a una persona? Este "portero de decisiones" tiene un nombre en el ecosistema: <strong class="text-teal-400">Policy Engine</strong> (motor de políticas). Analiza cada pedido y elige el camino más barato que aún lo resuelve bien.</p>
 <div class="rounded-2xl border border-teal-500/30 bg-dark-900/40 p-3 sm:p-4 mb-6 overflow-hidden">
 <svg aria-label="Policy Engine recibe una solicitud y decide tres cosas: canal de respuesta, texto o voz; modelo económico o premium; y si escalar el caso a una persona" class="w-full h-auto" role="img" viewbox="0 0 980 240">
 <defs>
@@ -548,7 +548,7 @@
 </svg>
 <p class="text-xs text-neutral-400 mt-1 px-1">O <span class="text-teal-400">Policy Engine</span> revisa cada solicitud y decide tres cosas: por dónde responder (<span class="text-teal-400">texto o voz</span>), con qué <span class="text-sky-400">modelo (barato o premium)</span> y si necesitas un <span class="text-rose-400">humano</span>. Resultado: la respuesta correcta, al costo adecuado.</p>
 </div>
-<p class="text-neutral-300 mb-6 leading-relaxed" data-inema-block="m52-t4-p2">La lógica es puro sentido común económico. «¿Qué hora es?» no necesita el modelo más caro del mundo ni una voz producida: texto breve, modelo barato y listo. En cambio, «ayúdame a reescribir este correo difícil para mi jefe» merece el cerebro premium. Decidir en cada respuesta, y no de una vez para siempre, es lo que mantiene bajo el costo sin perder calidad donde importa.</p>
+<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHÉ-block="m52-t4-p2">La lógica es puro sentido común económico. «¿Qué hora es?» no necesita el modelo más caro del mundo ni una voz producida: texto breve, modelo barato y listo. En cambio, «ayúdame a reescribir este correo difícil para mi jefe» merece el cerebro premium. Decidir en cada respuesta, y no de una vez para siempre, es lo que mantiene bajo el costo sin perder calidad donde importa.</p>
 <h3 class="text-sm font-semibold text-neutral-400 uppercase tracking-wide mb-3">Conceptos clave</h3>
 <div class="grid sm:grid-cols-2 gap-3 mb-6">
 <div class="bg-dark-800 rounded-lg border border-dark-600 p-4"><span class="text-teal-400 font-semibold text-sm">Policy Engine</span><p class="text-sm text-neutral-400 mt-1">El “portero” que decide el camino de cada mensaje.</p></div>
@@ -557,19 +557,19 @@
 <div class="bg-dark-800 rounded-lg border border-dark-600 p-4"><span class="text-teal-400 font-semibold text-sm">Escalar a una persona</span><p class="text-sm text-neutral-400 mt-1">Los casos delicados se derivan a una persona de verdad.</p></div>
 </div>
 <div class="flex justify-start">
-<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-teal-500/20 border border-teal-500/30 text-teal-400 hover:bg-teal-500/30 transition-colors" data-inema-read-toggle="" type="button">
-<span aria-hidden="true" class="inema-ico-todo">○</span><span aria-hidden="true" class="inema-ico-done">●</span>
-<span class="inema-label-todo">Marcar como leído</span><span class="inema-label-done">Leído ✓</span>
+<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-teal-500/20 border border-teal-500/30 text-teal-400 hover:bg-teal-500/30 transition-colors" data-ARCKHÉ-read-toggle="" type="button">
+<span aria-hidden="true" class="ARCKHÉ-ico-todo">○</span><span aria-hidden="true" class="ARCKHÉ-ico-done">●</span>
+<span class="ARCKHÉ-label-todo">Marcar como leído</span><span class="ARCKHÉ-label-done">Leído ✓</span>
 </button>
 </div>
 </section>
 <!-- TOPICO 5 -->
-<section class="mb-16" data-inema-topic="modulo-5-2#topico-5" id="topico-5">
+<section class="mb-16" data-ARCKHÉ-topic="modulo-5-2#topico-5" id="topico-5">
 <div class="flex items-center space-x-4 mb-6">
 <span class="flex items-center justify-center w-12 h-12 rounded-full bg-teal-500/20 text-teal-400 font-bold text-xl flex-shrink-0">5</span>
 <h2 class="text-2xl font-bold">🏠 On-device de verdad: el cerebro local con Ollama</h2>
 </div>
-<p class="text-neutral-300 mb-6 leading-relaxed" data-inema-block="m52-t5-p1">Hasta aquí el cerebro vivía en la nube. Pero puedes poner el motor de IA dentro de casa, en tu propia computadora. La herramienta estándar para eso se llama <strong class="text-teal-400">Ollama</strong>: instalas, descargas un modelo abierto y responde — gratis, privado y sin conexión. El término para esto es <strong>en el dispositivo</strong>: la inteligencia funciona en el dispositivo, no en un servidor distante.</p>
+<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHÉ-block="m52-t5-p1">Hasta aquí el cerebro vivía en la nube. Pero puedes poner el motor de IA dentro de casa, en tu propia computadora. La herramienta estándar para eso se llama <strong class="text-teal-400">Ollama</strong>: instalas, descargas un modelo abierto y responde — gratis, privado y sin conexión. El término para esto es <strong>en el dispositivo</strong>: la inteligencia funciona en el dispositivo, no en un servidor distante.</p>
 <div class="bg-blue-900/20 rounded-xl border border-blue-500/30 p-6 mb-6">
 <h3 class="text-lg font-semibold text-blue-400 mb-3 flex items-center"><span class="mr-2">📊</span> Qué modelo cabe en tu hardware (regla de la RAM)</h3>
 <p class="text-neutral-300 text-sm mb-3">Los modelos se miden en <strong>"B"</strong> (miles de millones de parámetros: el «tamaño del cerebro»). Más grande = más inteligente, pero exige más recursos. La regla práctica usa tu <strong>RAM</strong> (la memoria de trabajo de la computadora):</p>
@@ -579,7 +579,7 @@
 <li class="flex items-start gap-2"><span class="text-blue-400">•</span><span>Sin tarjeta gráfica (solo <strong>CPU</strong>): funciona, pero es lento — <strong>30 a 60 segundos</strong> por respuesta. Una <strong>GPU</strong> (tarjeta gráfica) o la nube aceleran mucho.</span></li>
 </ul>
 </div>
-<p class="text-neutral-300 mb-6 leading-relaxed" data-inema-block="m52-t5-p2">La belleza del diseño del curso es que cambiar el cerebro de la nube al entorno local no implica reescribir Jarvis. Modificas un archivo de configuración llamado <strong>.env</strong> (donde están las «claves y ajustes» del proyecto) y apunta el proveedor a Ollama. El resto del sistema —canales, memoria, voz— ni se da cuenta. Esto es el <strong class="text-teal-400">hot-swap</strong>: cambiar el motor sin desarmar el auto.</p>
+<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHÉ-block="m52-t5-p2">La belleza del diseño del curso es que cambiar el cerebro de la nube al entorno local no implica reescribir Jarvis. Modificas un archivo de configuración llamado <strong>.env</strong> (donde están las «claves y ajustes» del proyecto) y apunta el proveedor a Ollama. El resto del sistema —canales, memoria, voz— ni se da cuenta. Esto es el <strong class="text-teal-400">hot-swap</strong>: cambiar el motor sin desarmar el auto.</p>
 <!-- COPY-RUN -->
 <div class="code-box bg-dark-900 rounded-xl border border-teal-500/30 overflow-hidden mb-6">
 <div class="flex items-center justify-between px-4 py-2 bg-teal-900/30 border-b border-teal-500/30">
@@ -629,19 +629,19 @@ OLLAMA_HOST=http://localhost:11434
 <div class="bg-dark-800 rounded-lg border border-dark-600 p-4"><span class="text-teal-400 font-semibold text-sm">Hot-swap (.env)</span><p class="text-sm text-neutral-400 mt-1">Cambiar de nube a local tocando solo la configuración.</p></div>
 </div>
 <div class="flex justify-start">
-<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-teal-500/20 border border-teal-500/30 text-teal-400 hover:bg-teal-500/30 transition-colors" data-inema-read-toggle="" type="button">
-<span aria-hidden="true" class="inema-ico-todo">○</span><span aria-hidden="true" class="inema-ico-done">●</span>
-<span class="inema-label-todo">Marcar como leído</span><span class="inema-label-done">Leído ✓</span>
+<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-teal-500/20 border border-teal-500/30 text-teal-400 hover:bg-teal-500/30 transition-colors" data-ARCKHÉ-read-toggle="" type="button">
+<span aria-hidden="true" class="ARCKHÉ-ico-todo">○</span><span aria-hidden="true" class="ARCKHÉ-ico-done">●</span>
+<span class="ARCKHÉ-label-todo">Marcar como leído</span><span class="ARCKHÉ-label-done">Leído ✓</span>
 </button>
 </div>
 </section>
 <!-- TOPICO 6 -->
-<section class="mb-16" data-inema-topic="modulo-5-2#topico-6" id="topico-6">
+<section class="mb-16" data-ARCKHÉ-topic="modulo-5-2#topico-6" id="topico-6">
 <div class="flex items-center space-x-4 mb-6">
 <span class="flex items-center justify-center w-12 h-12 rounded-full bg-teal-500/20 text-teal-400 font-bold text-xl flex-shrink-0">6</span>
 <h2 class="text-2xl font-bold">📞 Tiempo real (avanzado): del mensaje de voz a la llamada</h2>
 </div>
-<p class="text-neutral-300 mb-6 leading-relaxed" data-inema-block="m52-t6-p1">Todo lo que vimos hasta aquí es voz <strong>asíncrona</strong>: envías un audio, esperas y recibes otro audio. Es como intercambiar mensajes de voz por WhatsApp. El siguiente sueño es la voz <strong>en tiempo real</strong> — una <strong class="text-teal-400">llamada telefónica</strong> de verdad con Jarvis, donde hablas y responde casi al instante, e incluso puedes interrumpirlo. Esa es la cima de la montaña, y conviene ajustar las expectativas: todavía es difícil.</p>
+<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHÉ-block="m52-t6-p1">Todo lo que vimos hasta aquí es voz <strong>asíncrona</strong>: envías un audio, esperas y recibes otro audio. Es como intercambiar mensajes de voz por WhatsApp. El siguiente sueño es la voz <strong>en tiempo real</strong> — una <strong class="text-teal-400">llamada telefónica</strong> de verdad con Jarvis, donde hablas y responde casi al instante, e incluso puedes interrumpirlo. Esa es la cima de la montaña, y conviene ajustar las expectativas: todavía es difícil.</p>
 <div class="space-y-4 mb-6">
 <div class="flex items-start space-x-4">
 <div class="flex-shrink-0 w-10 h-10 rounded-full bg-teal-500/20 flex items-center justify-center"><span class="text-teal-400 font-bold">v1</span></div>
@@ -665,19 +665,19 @@ OLLAMA_HOST=http://localhost:11434
 <p class="text-neutral-300 text-sm">Sube la escalera un peldaño a la vez: primero un texto sólido, después voz asíncrona, y solo considera el tiempo real cuando lo demás esté bien resuelto. No <strong>Módulo 5-3</strong> vas a armar tu Jarvis de bolsillo de principio a fin — bot, cerebro, memoria, skill y voz — usando exactamente las piezas de este módulo.</p>
 </div>
 <!-- CHECAGEM LEVE -->
-<div class="inema-check mt-8 bg-dark-800 border border-dark-600 rounded-xl p-6" data-inema-check="modulo-5-2#q1">
+<div class="ARCKHÉ-check mt-8 bg-dark-800 border border-dark-600 rounded-xl p-6" data-ARCKHÉ-check="modulo-5-2#q1">
 <p class="font-medium mb-4">Autoevaluación (opcional): en el flujo de voz, ¿quién REALMENTE piensa y decide la respuesta?</p>
-<div class="inema-check-options space-y-2">
-<button class="block w-full text-left px-4 py-2 rounded-lg bg-dark-700 border border-dark-600 hover:bg-dark-600 transition-colors text-sm" data-inema-check-option="0" type="button">Whisper (STT), que es lo que entiende lo que quisiste decir.</button>
-<button class="block w-full text-left px-4 py-2 rounded-lg bg-dark-700 border border-dark-600 hover:bg-dark-600 transition-colors text-sm" data-inema-check-option="1" type="button">El orquestador (el LLM en el centro): la voz solo lleva el habla hacia dentro y la respuesta hacia fuera.</button>
-<button class="block w-full text-left px-4 py-2 rounded-lg bg-dark-700 border border-dark-600 hover:bg-dark-600 transition-colors text-sm" data-inema-check-option="2" type="button">El TTS, porque es la parte que de verdad te habla.</button>
+<div class="ARCKHÉ-check-options space-y-2">
+<button class="block w-full text-left px-4 py-2 rounded-lg bg-dark-700 border border-dark-600 hover:bg-dark-600 transition-colors text-sm" data-ARCKHÉ-check-option="0" type="button">Whisper (STT), que es lo que entiende lo que quisiste decir.</button>
+<button class="block w-full text-left px-4 py-2 rounded-lg bg-dark-700 border border-dark-600 hover:bg-dark-600 transition-colors text-sm" data-ARCKHÉ-check-option="1" type="button">El orquestador (el LLM en el centro): la voz solo lleva el habla hacia dentro y la respuesta hacia fuera.</button>
+<button class="block w-full text-left px-4 py-2 rounded-lg bg-dark-700 border border-dark-600 hover:bg-dark-600 transition-colors text-sm" data-ARCKHÉ-check-option="2" type="button">El TTS, porque es la parte que de verdad te habla.</button>
 </div>
-<div aria-live="polite" class="mt-4 text-sm" data-inema-check-feedback="" role="status"></div>
+<div aria-live="polite" class="mt-4 text-sm" data-ARCKHÉ-check-feedback="" role="status"></div>
 </div>
 <div class="flex justify-start mt-6">
-<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-teal-500/20 border border-teal-500/30 text-teal-400 hover:bg-teal-500/30 transition-colors" data-inema-read-toggle="" type="button">
-<span aria-hidden="true" class="inema-ico-todo">○</span><span aria-hidden="true" class="inema-ico-done">●</span>
-<span class="inema-label-todo">Marcar como leído</span><span class="inema-label-done">Leído ✓</span>
+<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-teal-500/20 border border-teal-500/30 text-teal-400 hover:bg-teal-500/30 transition-colors" data-ARCKHÉ-read-toggle="" type="button">
+<span aria-hidden="true" class="ARCKHÉ-ico-todo">○</span><span aria-hidden="true" class="ARCKHÉ-ico-done">●</span>
+<span class="ARCKHÉ-label-todo">Marcar como leído</span><span class="ARCKHÉ-label-done">Leído ✓</span>
 </button>
 </div>
 </section>
@@ -708,7 +708,7 @@ OLLAMA_HOST=http://localhost:11434
 <footer class="border-t border-dark-600 py-8 mt-8">
 <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 text-center text-neutral-500 text-sm space-y-2">
 <p>🤖 Jarvis — Tu sistema operativo de IA</p>
-<p>Curso abierto · <a class="text-sky-400 hover:text-sky-300" href="https://inema.club" rel="noopener" target="_blank">INEMA.CLUB</a> · 2026</p>
+<p>Curso abierto · <a class="text-sky-400 hover:text-sky-300" href="https://ARCKHÉ AI" rel="noopener" target="_blank">ARCKHÉ AI</a> · 2026</p>
 </div>
 </footer>
 <!-- Scripts nucleo v1 -->
@@ -725,7 +725,7 @@ OLLAMA_HOST=http://localhost:11434
       const tt=document.getElementById('theme-toggle'), di=document.getElementById('theme-toggle-dark-icon'), li=document.getElementById('theme-toggle-light-icon'), html=document.documentElement;
       function sync(){ if(html.classList.contains('dark')){ li.classList.remove('hidden'); di.classList.add('hidden'); } else { di.classList.remove('hidden'); li.classList.add('hidden'); } }
       sync();
-      if(tt) tt.addEventListener('click', ()=>{ html.classList.toggle('dark'); localStorage.setItem('theme', html.classList.contains('dark')?'dark':'light'); if(window.INEMA&&INEMA.setPref){ INEMA.setPref('theme', html.classList.contains('dark')?'inema-dark':'claro'); } sync(); });
+      if(tt) tt.addEventListener('click', ()=>{ html.classList.toggle('dark'); localStorage.setItem('theme', html.classList.contains('dark')?'dark':'light'); if(window.ARCKHÉ&&ARCKHÉ.setPref){ ARCKHÉ.setPref('theme', html.classList.contains('dark')?'ARCKHÉ-dark':'claro'); } sync(); });
     })();
     function openModal(id){ const m=document.getElementById(id); if(m){ m.classList.remove('hidden'); document.body.style.overflow='hidden'; } }
     function closeModal(){ document.querySelectorAll('.modal').forEach(m=>m.classList.add('hidden')); document.body.style.overflow='auto'; }
@@ -734,14 +734,14 @@ OLLAMA_HOST=http://localhost:11434
 <!-- Camada de aprendizagem -->
 <script src="../../../assets/learn.js"></script>
 <script>
-    if (window.INEMA && typeof window.INEMA.init === 'function') { window.INEMA.init(); }
+    if (window.ARCKHÉ && typeof window.ARCKHÉ.init === 'function') { window.ARCKHÉ.init(); }
     document.addEventListener('click', function(e){
-      var r = e.target.closest('[data-inema-resume]');
-      if (r && window.INEMA && INEMA.resume) { e.preventDefault(); INEMA.resume(); }
+      var r = e.target.closest('[data-ARCKHÉ-resume]');
+      if (r && window.ARCKHÉ && ARCKHÉ.resume) { e.preventDefault(); ARCKHÉ.resume(); }
     });
     document.addEventListener('DOMContentLoaded', function(){
-      if (window.INEMA && INEMA.registerCheck) {
-        INEMA.registerCheck('modulo-5-2#q1', {
+      if (window.ARCKHÉ && ARCKHÉ.registerCheck) {
+        ARCKHÉ.registerCheck('modulo-5-2#q1', {
           answer: 1,
           explain: {
             0: 'Quase — o Whisper so transforma seu audio em texto. Ele nao decide a resposta.',
