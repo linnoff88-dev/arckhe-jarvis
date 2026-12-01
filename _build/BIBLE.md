@@ -24,7 +24,7 @@ Toda página de trilha/módulo = **HEAD-inner.html** (do `_build/`) + seu `<main
 
 ### Cores por trilha
 T1 Fundamentos=**emerald** 🌱 · T2 Panorama=**blue** 🗺️ · T3 Anatomia=**purple** 🧬 · T4 Construir=**amber** 🛠️ · T5 Celular=**teal** 📱 · T6 Crianças=**rose** 🧸.
-SVG: primária=cor da trilha; secundária=ciano `#38bdf8`. Paleta SVG por trilha — emerald `#34d399`/`#10b981`/fill`#0e2018`; blue `#60a5fa`/`#3b82f6`/`#0e1622`; purple `#c084fc`/`#a855f7`/`#1a1230`; amber `#fbbf24`/`#f59e0b`/`#1f1604`; teal `#2dd4bf`/`#14b8a6`/`#0c1f1c`; rose `#fb7185`/`#f43f5e`/`#2a0f16`. Glow `feGaussianBlur stdDeviation="1.8"` só na caixa-foco; `stroke-width="2"`; títulos `font-weight="600"`.
+SVG: primária=cor da trilha; secundária=ciano `#697B93`. Paleta SVG por trilha — emerald `#34d399`/`#10b981`/fill`#0e2018`; blue `#60a5fa`/`#3b82f6`/`#0e1622`; purple `#c084fc`/`#a855f7`/`#1a1230`; amber `#fbbf24`/`#f59e0b`/`#1f1604`; teal `#2dd4bf`/`#14b8a6`/`#0c1f1c`; rose `#fb7185`/`#f43f5e`/`#2a0f16`. Glow `feGaussianBlur stdDeviation="1.8"` só na caixa-foco; `stroke-width="2"`; títulos `font-weight="600"`.
 
 ---
 
