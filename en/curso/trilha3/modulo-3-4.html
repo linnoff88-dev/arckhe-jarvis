@@ -211,7 +211,8 @@
     html:not(.dark) .codebox-shell .text-neutral-300 { color: #cbd5e1; }
     html:not(.dark) .codebox-shell .text-neutral-400 { color: #94a3b8; }
   </style>
-<link href="https://linnoff88-dev.github.io/arckhe-/curso/trilha3/modulo-3-4.html" hreflang="pt-BR" rel="alternate"/><link href="https://linnoff88-dev.github.io/arckhe-/en/curso/trilha3/modulo-3-4.html" hreflang="en" rel="alternate"/><link href="https://linnoff88-dev.github.io/arckhe-/es/curso/trilha3/modulo-3-4.html" hreflang="es" rel="alternate"/></head>
+<link href="https://linnoff88-dev.github.io/arckhe-/curso/trilha3/modulo-3-4.html" hreflang="pt-BR" rel="alternate"/><link href="https://linnoff88-dev.github.io/arckhe-/en/curso/trilha3/modulo-3-4.html" hreflang="en" rel="alternate"/><link href="https://linnoff88-dev.github.io/arckhe-/es/curso/trilha3/modulo-3-4.html" hreflang="es" rel="alternate"/>  <meta name="viewport" content="width=device-width, initial-scale=1">
+</head>
 <body class="bg-dark-900 text-neutral-100 min-h-screen"><div class="ARCKHÉ-lang" style="position:fixed;right:14px;bottom:14px;z-index:9999;display:flex;gap:2px;padding:4px;border-radius:10px;background:rgba(12,12,16,.82);border:1px solid rgba(226,162,59,.45);font:600 12px/1 Sora,Inter,system-ui,sans-serif;backdrop-filter:blur(8px)" translate="no"><a href="../../../curso/trilha3/modulo-3-4.html" hreflang="pt-BR" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#e9e9ee">PT</a><a href="modulo-3-4.html" hreflang="en" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#1a1206;background:#E2A23B">EN</a><a href="../../../es/curso/trilha3/modulo-3-4.html" hreflang="es" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#e9e9ee">ES</a></div>
 <a class="skip sr-only focus:not-sr-only focus:absolute focus:z-50 focus:top-2 focus:left-2 focus:px-4 focus:py-2 focus:bg-primary focus:text-dark-900 focus:rounded-lg" href="#conteudo">Skip to content</a>
 <!-- NAVIGATION (completo, identico em todas as paginas) -->
@@ -560,8 +561,8 @@
 <p class="text-sm text-neutral-300 mb-3"><strong class="text-neutral-100">Objective:</strong> create a minimal, portable skill — a <code class="text-purple-400">SKILL.md</code> with a header (name + description) and the recipe steps. Then we generate the version for another program with polyskill.</p>
 <p class="text-xs text-neutral-400 mb-2">1) Create the folder and paste the content below into the file <code class="text-purple-400">SKILL.md</code> (swap the parts <code class="text-purple-400">&lt;...&gt;</code>):</p>
 <div class="codebox codebox-shell bg-dark-900 rounded-lg border border-dark-600 p-4 text-sm overflow-x-auto mb-4">
-<pre class="text-neutral-100 leading-relaxed">mkdir -p ~/.jarvis/skills/<span class="text-purple-400">&lt;nome-da-skill&gt;</span>
-cat &gt; ~/.jarvis/skills/<span class="text-purple-400">&lt;nome-da-skill&gt;</span>/SKILL.md &lt;&lt;'EOF'
+<pre class="text-neutral-100 leading-relaxed">mkdir -p ~/.arckhe-jarvis/skills/<span class="text-purple-400">&lt;nome-da-skill&gt;</span>
+cat &gt; ~/.arckhe-jarvis/skills/<span class="text-purple-400">&lt;nome-da-skill&gt;</span>/SKILL.md &lt;&lt;'EOF'
 <span class="text-neutral-400">---</span>
 <span class="text-sky-400">name</span>: <span class="text-purple-400">&lt;resumo-do-dia&gt;</span>
 <span class="text-sky-400">description</span>: <span class="text-neutral-300">Use quando eu pedir um resumo do meu dia. Le a agenda</span>
@@ -579,10 +580,10 @@ EOF</pre>
 </div>
 <p class="text-xs text-neutral-400 mb-2">2) (Optional) Generate the version for another program from this single source:</p>
 <div class="codebox codebox-shell bg-dark-900 rounded-lg border border-dark-600 p-4 text-sm overflow-x-auto mb-4">
-<pre class="text-neutral-100 leading-relaxed">polyskill build ~/.jarvis/skills/<span class="text-purple-400">&lt;nome-da-skill&gt;</span> --target codex</pre>
+<pre class="text-neutral-100 leading-relaxed">polyskill build ~/.arckhe-jarvis/skills/<span class="text-purple-400">&lt;nome-da-skill&gt;</span> --target codex</pre>
 </div>
 <div class="bg-purple-900/20 border border-purple-500/30 rounded-lg p-3">
-<p class="text-xs text-neutral-300"><strong class="text-purple-400">How to check:</strong> run <code class="text-purple-400">cat ~/.jarvis/skills/&lt;nome-da-skill&gt;/SKILL.md</code> and make sure the file opens with <code>---</code>, has <code>name:</code> e <code>description:</code>, and then the numbered steps. In your Jarvis, ask "give me the summary of the day" — if it follows the 4 steps in order, the skill was recognized. If you ran step 2, check that a version appeared in the polyskill output folder for the target <code>codex</code>.</p>
+<p class="text-xs text-neutral-300"><strong class="text-purple-400">How to check:</strong> run <code class="text-purple-400">cat ~/.arckhe-jarvis/skills/&lt;nome-da-skill&gt;/SKILL.md</code> and make sure the file opens with <code>---</code>, has <code>name:</code> e <code>description:</code>, and then the numbered steps. In your Jarvis, ask "give me the summary of the day" — if it follows the 4 steps in order, the skill was recognized. If you ran step 2, check that a version appeared in the polyskill output folder for the target <code>codex</code>.</p>
 </div>
 <p class="text-[11px] text-neutral-500 mt-3">Teaching note: command names (<code>polyskill</code>) and paths are illustrative of the concept—the important thing is the file format (header between <code>---</code> + steps). The spec is the format; the program just reads it.</p>
 </div>
