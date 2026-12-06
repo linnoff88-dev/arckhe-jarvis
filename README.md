@@ -4,7 +4,7 @@
 
 Curso aberto, em português e **para leigos**, sobre Jarvis e sistemas operacionais de IA. Do "o que é, afinal?" até montar o seu — no computador, no celular e até num brinquedo educativo.
 
-**No ar:** https://linnoff88-dev.github.io/arckhe-jarvis/ · Parte do **[ARCKHÉ AI](https://linnoff88-dev.github.io/arckhe-jarvis)**.
+**No ar:** https://linnoff88-dev.github.io/arckhe-jarvis/ · Parte do **[ARCKHÉ AI](https://linnoff88-dev.github.io/arckhe-jarvis/)**.
 
 ## As 6 trilhas
 
